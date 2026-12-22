@@ -1,0 +1,2031 @@
+Customer ID,Age,Gender,City,Occupation,Annual Income,Spending Score,Total Spend,Purchases,Preferred Category,Membership,Signup Date
+CUST-1033,25.0,Female,Delhi,Salaried,1071500.0,47,94250.0,5,Health & Beauty,Silver,2023-10-12
+CUST-2070,47.0,Male,Bengaluru,Self-employed,708200.0,43,63280.0,9,Home & Kitchen,Silver,2025-06-10
+CUST-1152,28.0,Male,Mumbai,Homemaker,300300.0,35,16240.0,7,Groceries,Basic,2021-10-16
+CUST-1798,27.0,Female,Mumbai,Student,183900.0,33,10590.0,5,Home & Kitchen,Basic,2025-04-17
+CUST-2139,19.0,Female,Bengaluru,Student,125200.0,28,7080.0,6,Fashion,Basic,2023-12-26
+CUST-1505,30.0,Female,Delhi,Self-employed,,12,9550.0,5,Home & Kitchen,Basic,2023-03-05
+CUST-1271,19.0,Male,Visakhapatnam,Salaried,558200.0,46,32600.0,4,Electronics,Basic,2021-10-02
+CUST-2386,,Female,Hyderabad,Salaried,647400.0,61,72410.0,7,Fashion,Silver,2023-06-22
+CUST-1345,19.0,female ,MUMBAI ,Student,150000.0,19,5740.0,2,Home & Kitchen,Basic,2024-09-30
+CUST-1069,25.0,Male,Hyderabad,Salaried,983000.0,74,139480.0,5,Electronics,Gold,2025-12-04
+CUST-2340,39.0,Male,Hyderabad,Salaried,1120600.0,17,17200.0,3,Electronics,Basic,2023-06-19
+CUST-1369,42.0,Male,Visakhapatnam,Business,1173600.0,62,121900.0,10,Electronics,Gold,2021-12-29
+CUST-2620,24.0,Male,Visakhapatnam,Business,971000.0,76,144200.0,15,Fashion,Gold,2024-04-27
+CUST-1042,21.0,Female,Hyderabad,Student,91000.0,26,4490.0,4,Fashion,Basic,2024-01-03
+CUST-1216,31.0,Female,VISAKHAPATNAM ,Salaried,532700.0,32,27560.0,2,Electronics,Basic,2024-03-13
+CUST-2134,26.0,Female,Bengaluru,Salaried,553500.0,50,46830.0,14,Fashion,Basic,2021-03-05
+CUST-1100,31.0,Male,Vijayawada,Salaried,798200.0,69,107180.0,4,Fashion,Silver,2022-12-07
+CUST-2010,35.0,M,Visakhapatnam,Salaried,847600.0,61,102460.0,9,Electronics,Silver,2022-07-23
+CUST-1877,57.0,Female,Delhi,Homemaker,143800.0,30,8700.0,9,Electronics,Basic,2022-01-01
+CUST-1828,62.0,Female,Hyderabad,Salaried,1128800.0,66,141370.0,15,Home & Kitchen,Gold,2022-11-02
+CUST-1476,21.0,Male,Visakhapatnam,Student,136100.0,30,4890.0,9,Health & Beauty,Basic,2022-06-29
+CUST-1610,44.0,Female,Bengaluru,Salaried,802800.0,74,90890.0,5,Health & Beauty,Silver,2025-01-28
+CUST-1646,39.0,Male,Hyderabad,Homemaker,236400.0,29,10510.0,5,Home & Kitchen,Basic,2024-08-14
+CUST-1913,27.0,Female,Mumbai,Salaried,1286800.0,75,142720.0,17,Fashion,Gold,2024-06-08
+CUST-1073,33.0,Female,Chennai,Salaried,989800.0,26,28650.0,6,Electronics,Basic,2023-08-31
+CUST-1217,34.0,Other,Visakhapatnam,Salaried,696900.0,46,48910.0,9,Fashion,Basic,2024-09-22
+CUST-1533,34.0,Male,Mumbai,Student,167100.0,37,9180.0,5,Groceries,Basic,2024-01-26
+CUST-1477,18.0,female ,Hyderabad,Student,119500.0,16,2470.0,5,Electronics,Basic,2021-05-10
+CUST-1041,35.0,Female,Visakhapatnam,Self-employed,967000.0,62,114530.0,17,Health & Beauty,Silver,2025-04-25
+CUST-1261,43.0,female ,Hyderabad,Homemaker,277700.0,49,30300.0,12,Electronics,Basic,2021-12-06
+CUST-1752,31.0,Female,Vijayawada,Self-employed,544600.0,62,59360.0,15,Health & Beauty,Basic,2025-09-02
+CUST-1472,40.0,Male,Bengaluru,Homemaker,335700.0,39,27620.0,6,Home & Kitchen,Basic,2024-04-17
+CUST-2022,18.0,Female,DELHI ,Student,86100.0,39,3480.0,9,Electronics,Basic,2021-11-09
+CUST-2478,30.0,Male,BENGALURU ,Salaried,728400.0,64,67430.0,6,Home & Kitchen,Silver,2021-05-15
+CUST-1576,20.0,Female,Bengaluru,Student,94100.0,12,1670.0,4,Groceries,Basic,2024-08-10
+CUST-1570,18.0,Female,MUMBAI ,Salaried,318200.0,49,28870.0,6,Electronics,Basic,2022-05-15
+CUST-2585,48.0,female ,Visakhapatnam,Self-employed,,48,101070.0,12,Groceries,Silver,2025-09-14
+CUST-2182,33.0,M,Hyderabad,Salaried,895900.0,59,74310.0,14,Home & Kitchen,Silver,2022-04-10
+CUST-1605,30.0,Female,Chennai,Salaried,613800.0,67,75150.0,9,Fashion,Silver,2021-09-20
+CUST-1402,30.0,Male,Hyderabad,Self-employed,1080200.0,48,69110.0,10,Fashion,Silver,2022-12-08
+CUST-1985,32.0,Female,Visakhapatnam,Student,122700.0,27,4640.0,5,Groceries,Basic,2021-06-26
+CUST-2358,32.0,Female,Hyderabad,Salaried,445500.0,49,28010.0,9,Home & Kitchen,Basic,2025-09-13
+CUST-1130,25.0,Female,CHENNAI ,Business,1006300.0,90,150860.0,17,Fashion,Gold,2024-10-28
+CUST-1980,24.0,Male,Bengaluru,Salaried,590100.0,45,51780.0,4,Groceries,Basic,2025-04-02
+CUST-1127,43.0,Female,Vijayawada,Salaried,1349000.0,42,75400.0,9,Fashion,Silver,2024-10-21
+CUST-2233,47.0,Male,Delhi,Self-employed,,40,27730.0,8,Home & Kitchen,Basic,2021-04-20
+CUST-1430,33.0,Male,Visakhapatnam,Salaried,910500.0,59,81020.0,7,Home & Kitchen,Silver,2021-01-08
+CUST-2438,29.0,Female,Hyderabad,Business,731600.0,67,83910.0,13,Health & Beauty,Silver,2021-05-15
+CUST-2172,27.0,Male,Mumbai,Salaried,624800.0,45,38360.0,10,Electronics,Basic,2021-07-20
+CUST-1544,30.0,Male,Vijayawada,Salaried,946300.0,62,114510.0,8,Groceries,Silver,2023-08-29
+CUST-2641,25.0,Male,Vijayawada,Homemaker,285600.0,23,9280.0,5,Health & Beauty,Basic,2022-04-07
+CUST-2261,39.0,Female,Bengaluru,Self-employed,815200.0,25,50370.0,6,Health & Beauty,Basic,2022-07-07
+CUST-1135,50.0,Female,VIJAYAWADA ,Salaried,656100.0,37,29420.0,7,Groceries,Basic,2024-09-05
+CUST-1329,56.0,Female,Bengaluru,Salaried,1247500.0,39,92840.0,9,Home & Kitchen,Silver,2022-09-05
+CUST-1810,18.0,M,Bengaluru,Student,73200.0,25,3370.0,6,Health & Beauty,Basic,2021-08-25
+CUST-2543,29.0,Female,Vijayawada,Homemaker,195700.0,58,21620.0,11,Groceries,Basic,2021-04-09
+CUST-1074,48.0,Male,Visakhapatnam,Self-employed,999900.0,67,114450.0,16,Health & Beauty,Silver,2021-04-04
+CUST-1728,18.0,Female,Delhi,Salaried,516200.0,56,30860.0,7,Fashion,Basic,2021-05-16
+CUST-1458,34.0,Female,Hyderabad,Self-employed,764100.0,37,35490.0,7,Health & Beauty,Basic,2023-02-11
+CUST-1937,44.0,Male,BENGALURU ,Business,1072200.0,41,81370.0,8,Fashion,Silver,2024-12-16
+CUST-1671,35.0,Male,Delhi,Salaried,436300.0,38,28500.0,5,Groceries,Basic,2024-12-20
+CUST-1279,33.0,Male,Bengaluru,Homemaker,341500.0,22,16080.0,7,Electronics,Basic,2023-12-01
+CUST-2420,26.0,Male,Hyderabad,Self-employed,955600.0,59,82210.0,13,Fashion,Silver,2023-04-03
+CUST-2901,35.0,Female,Hyderabad,Self-employed,619700.0,46,64260.0,12,Groceries,Silver,2024-05-14
+CUST-1825,26.0,Female,Hyderabad,Salaried,669600.0,57,77940.0,10,Fashion,Silver,2025-05-13
+CUST-1447,31.0,Male,Hyderabad,Self-employed,508100.0,68,61770.0,8,Fashion,Basic,2025-08-06
+CUST-1363,35.0,Female,Chennai,Salaried,709100.0,50,60180.0,8,Electronics,Basic,2025-11-28
+CUST-1834,,Female,Bengaluru,Self-employed,660500.0,69,67640.0,14,Health & Beauty,Silver,2025-05-06
+CUST-1921,42.0,Female,Hyderabad,Self-employed,613400.0,58,55670.0,8,Home & Kitchen,Basic,2022-11-16
+CUST-1977,24.0,Female,Chennai,Salaried,812400.0,53,97050.0,6,Health & Beauty,Silver,2024-07-24
+CUST-1229,24.0,Male,BENGALURU ,Salaried,777000.0,40,37480.0,6,Health & Beauty,Basic,2025-07-23
+CUST-1635,32.0,Male,Hyderabad,Homemaker,290500.0,69,40510.0,9,Fashion,Basic,2024-05-24
+CUST-2331,42.0,Male,CHENNAI ,Salaried,1360300.0,52,70450.0,5,Home & Kitchen,Silver,2021-09-21
+CUST-2821,21.0,M,Chennai,Self-employed,503000.0,58,36780.0,7,Electronics,Basic,2023-12-30
+CUST-2729,18.0,Male,Mumbai,Student,132700.0,23,4860.0,4,Fashion,Basic,2025-06-27
+CUST-2722,38.0,Female,Bengaluru,Homemaker,180700.0,43,18170.0,8,Health & Beauty,Basic,2021-05-07
+CUST-2243,50.0,female ,Mumbai,Salaried,1296900.0,39,84320.0,8,Groceries,Silver,2021-08-13
+CUST-2557,21.0,Female,Hyderabad,Salaried,,46,63210.0,10,Health & Beauty,Silver,2024-03-02
+CUST-2280,27.0,Female,Delhi,Salaried,930900.0,64,93180.0,9,Home & Kitchen,Silver,2024-03-02
+CUST-2129,36.0,Female,Delhi,Homemaker,,68,29400.0,11,Home & Kitchen,Basic,2021-01-10
+CUST-2860,45.0,Male,Mumbai,Self-employed,429700.0,62,41840.0,9,Home & Kitchen,Basic,2022-11-17
+CUST-2973,26.0,Female,Chennai,Salaried,498900.0,87,62610.0,11,Groceries,Silver,2025-11-21
+CUST-1188,38.0,female ,Mumbai,Salaried,493100.0,66,53320.0,9,Home & Kitchen,Basic,2021-11-30
+CUST-1171,39.0,Female,Hyderabad,Business,1037700.0,62,136310.0,7,Health & Beauty,Gold,2023-09-06
+CUST-1899,22.0,M,Hyderabad,Student,141800.0,21,5140.0,4,Electronics,Basic,2025-01-16
+CUST-1038,28.0,Male,Visakhapatnam,Salaried,619500.0,62,61590.0,10,Groceries,Basic,2023-09-27
+CUST-2457,51.0,Male,Vijayawada,Business,1008000.0,90,158190.0,20,Home & Kitchen,Gold,2021-06-02
+CUST-2552,18.0,Female,CHENNAI ,Student,145000.0,44,7920.0,8,Fashion,Basic,2025-11-24
+CUST-1625,34.0,Male,Vijayawada,Homemaker,317300.0,51,33740.0,5,Electronics,Basic,2023-08-20
+CUST-1526,37.0,Female,Visakhapatnam,Self-employed,727700.0,63,96290.0,11,Health & Beauty,Silver,2021-12-04
+CUST-1757,30.0,Female,Chennai,Salaried,446300.0,40,34050.0,12,Groceries,Basic,2023-03-27
+CUST-1060,36.0,Male,Bengaluru,Homemaker,161200.0,61,13520.0,11,Home & Kitchen,Basic,2024-06-14
+CUST-2679,43.0,female ,Hyderabad,Business,1215600.0,57,94550.0,8,Fashion,Silver,2021-04-05
+CUST-2141,54.0,Female,Visakhapatnam,Salaried,976700.0,47,74940.0,7,Groceries,Silver,2023-02-07
+CUST-1500,31.0,Male,Bengaluru,Homemaker,377100.0,44,29840.0,9,Electronics,Basic,2025-11-03
+CUST-1851,28.0,Male,Mumbai,Salaried,870900.0,45,93900.0,6,Home & Kitchen,Silver,2022-03-20
+CUST-2983,34.0,Female,Visakhapatnam,Salaried,959100.0,41,48390.0,6,Health & Beauty,Basic,2023-01-26
+CUST-1670,23.0,Female,Bengaluru,Salaried,785000.0,85,131780.0,8,Health & Beauty,Gold,2022-06-07
+CUST-2887,40.0,Female,Visakhapatnam,Self-employed,937600.0,66,121290.0,9,Home & Kitchen,Gold,2023-08-18
+CUST-1696,45.0,female ,Hyderabad,Salaried,736200.0,73,69790.0,13,Health & Beauty,Silver,2023-02-09
+CUST-1748,27.0,Female,Bengaluru,Homemaker,261100.0,38,19020.0,6,Electronics,Basic,2022-03-05
+CUST-2207,44.0,female ,BENGALURU ,Salaried,530600.0,40,38730.0,6,Fashion,Basic,2024-05-30
+CUST-1770,35.0,Female,Visakhapatnam,Business,1058400.0,57,98980.0,10,Home & Kitchen,Silver,2021-11-30
+CUST-2080,22.0,Female,Bengaluru,Salaried,356400.0,66,38000.0,9,Fashion,Basic,2025-05-26
+CUST-2892,45.0,Female,Hyderabad,Salaried,787200.0,54,55830.0,3,Home & Kitchen,Basic,2023-01-12
+CUST-1168,34.0,Female,Bengaluru,Salaried,555200.0,55,52770.0,13,Fashion,Basic,2022-12-31
+CUST-1618,42.0,Female,Mumbai,Self-employed,809400.0,70,81960.0,14,Groceries,Silver,2021-06-21
+CUST-1508,30.0,Male,Bengaluru,Student,158800.0,44,10940.0,5,Home & Kitchen,Basic,2022-08-17
+CUST-2964,26.0,Male,Vijayawada,Homemaker,252400.0,60,24820.0,6,Electronics,Basic,2023-03-24
+CUST-1950,29.0,female ,VISAKHAPATNAM ,Salaried,807000.0,65,99220.0,15,Health & Beauty,Silver,2024-11-15
+CUST-1660,44.0,Male,Delhi,Self-employed,614600.0,89,85400.0,20,Groceries,Silver,2024-08-21
+CUST-1340,37.0,M,Mumbai,Business,1104600.0,56,83150.0,7,Home & Kitchen,Silver,2024-04-27
+CUST-1080,29.0,Male,Bengaluru,Salaried,932600.0,70,110560.0,14,Fashion,Silver,2024-06-08
+CUST-1151,30.0,Male,Visakhapatnam,Salaried,555000.0,66,64560.0,16,Groceries,Silver,2023-04-11
+CUST-2762,54.0,Female,Visakhapatnam,Homemaker,428800.0,36,28330.0,7,Fashion,Basic,2025-09-12
+CUST-1164,32.0,Female,Visakhapatnam,Self-employed,628900.0,57,69050.0,5,Electronics,Silver,2025-04-03
+CUST-2429,42.0,Other,Vijayawada,Salaried,749900.0,51,63650.0,9,Fashion,Silver,2023-07-08
+CUST-1214,37.0,Male,Hyderabad,Homemaker,299800.0,51,22290.0,11,Groceries,Basic,2022-01-09
+CUST-1427,23.0,M,Bengaluru,Student,115700.0,41,9860.0,10,Electronics,Basic,2025-05-04
+CUST-2517,24.0,Female,Bengaluru,Self-employed,951400.0,40,45720.0,8,Health & Beauty,Basic,2022-09-20
+CUST-1293,44.0,Other,Hyderabad,Salaried,666400.0,43,55980.0,5,Groceries,Basic,2022-07-05
+CUST-2211,25.0,Female,Delhi,Homemaker,,32,16440.0,5,Fashion,Basic,2021-05-29
+CUST-1272,53.0,Female,Vijayawada,Salaried,723900.0,42,37820.0,8,Health & Beauty,Basic,2025-04-13
+CUST-1880,36.0,Female,Chennai,Salaried,602900.0,54,65700.0,10,Groceries,Silver,2024-09-17
+CUST-1722,18.0,Female,CHENNAI ,Student,71700.0,25,3590.0,4,Fashion,Basic,2024-02-13
+CUST-1936,30.0,Female,Hyderabad,Salaried,510300.0,73,46020.0,9,Fashion,Basic,2022-09-22
+CUST-2347,20.0,Male,Delhi,Student,124600.0,17,3490.0,7,Fashion,Basic,2021-03-31
+CUST-1702,47.0,Female,Hyderabad,Salaried,823400.0,27,38440.0,6,Home & Kitchen,Basic,2022-02-01
+CUST-2845,45.0,Male,Bengaluru,Salaried,811600.0,66,79280.0,10,Home & Kitchen,Silver,2024-09-03
+CUST-2193,44.0,Female,Hyderabad,Salaried,1070700.0,63,106070.0,11,Home & Kitchen,Silver,2022-06-19
+CUST-2338,37.0,Female,Hyderabad,Salaried,863000.0,71,121770.0,6,Electronics,Gold,2021-05-04
+CUST-1672,39.0,Female,Hyderabad,Salaried,431600.0,64,71670.0,8,Fashion,Silver,2021-08-25
+CUST-2884,31.0,Male,Chennai,Salaried,719600.0,56,79560.0,9,Electronics,Silver,2021-08-11
+CUST-2848,22.0,Male,Visakhapatnam,Student,193100.0,32,9050.0,5,Groceries,Basic,2023-12-24
+CUST-1065,32.0,Male,Bengaluru,Homemaker,404900.0,76,31200.0,7,Groceries,Basic,2022-03-17
+CUST-2371,41.0,Male,Hyderabad,Self-employed,1075200.0,77,121160.0,11,Fashion,Gold,2024-04-23
+CUST-1200,20.0,Male,Mumbai,Student,238100.0,26,9890.0,4,Electronics,Basic,2023-12-06
+CUST-2991,37.0,Female,Hyderabad,Homemaker,454100.0,58,50450.0,9,Groceries,Basic,2022-10-08
+CUST-1460,41.0,Male,Hyderabad,Salaried,816700.0,58,71510.0,5,Groceries,Silver,2021-01-04
+CUST-1515,48.0,Male,Chennai,Self-employed,511300.0,49,49670.0,13,Groceries,Basic,2021-12-26
+CUST-1632,34.0,Female,Visakhapatnam,Salaried,574400.0,42,29930.0,11,Groceries,Basic,2023-10-19
+CUST-1320,26.0,Female,Chennai,Student,136000.0,24,4450.0,2,Fashion,Basic,2024-07-11
+CUST-1278,37.0,Male,Bengaluru,Salaried,942600.0,47,71130.0,7,Fashion,Silver,2021-04-02
+CUST-2128,27.0,Male,Delhi,Salaried,567400.0,49,34650.0,6,Electronics,Basic,2023-01-10
+CUST-2026,51.0,Male,Chennai,Self-employed,665100.0,42,41640.0,4,Groceries,Basic,2023-09-08
+CUST-2039,31.0,Female,Hyderabad,Business,1403000.0,51,83750.0,10,Fashion,Silver,2024-05-11
+CUST-2090,35.0,Male,Hyderabad,Homemaker,182800.0,30,9850.0,6,Home & Kitchen,Basic,2021-02-20
+CUST-1093,46.0,Female,Visakhapatnam,Salaried,978500.0,78,137910.0,13,Electronics,Gold,2021-02-24
+CUST-1695,62.0,M,Delhi,Salaried,587900.0,48,43670.0,8,Home & Kitchen,Basic,2021-04-19
+CUST-1203,44.0,Female,Bengaluru,Homemaker,500700.0,35,29600.0,3,Home & Kitchen,Basic,2025-03-18
+CUST-1304,27.0,Male,Mumbai,Salaried,628200.0,38,31170.0,7,Health & Beauty,Basic,2025-04-08
+CUST-1592,33.0,Male,VIJAYAWADA ,Salaried,459700.0,63,45310.0,11,Fashion,Basic,2024-09-26
+CUST-2747,18.0,M,Hyderabad,Salaried,348400.0,54,35620.0,8,Electronics,Basic,2023-03-26
+CUST-1012,35.0,M,Hyderabad,Business,980200.0,55,86670.0,14,Electronics,Silver,2024-04-19
+CUST-2063,18.0,Female,MUMBAI ,Self-employed,763900.0,64,68300.0,5,Fashion,Silver,2023-01-13
+CUST-2662,29.0,Female,Bengaluru,Business,2521800.0,100,485050.0,14,Health & Beauty,Gold,2024-11-12
+CUST-2966,27.0,Female,Bengaluru,Self-employed,1372200.0,89,146590.0,11,Fashion,Gold,2024-04-15
+CUST-2607,31.0,Female,HYDERABAD ,Salaried,610200.0,52,62580.0,10,Health & Beauty,Silver,2022-08-22
+CUST-2231,47.0,Male,Vijayawada,Homemaker,335200.0,44,30840.0,7,Health & Beauty,Basic,2021-03-09
+CUST-1348,45.0,Female,Bengaluru,Salaried,784000.0,59,78590.0,3,Groceries,Silver,2025-10-05
+CUST-1081,31.0,Female,Chennai,Salaried,479900.0,36,34460.0,9,Groceries,Basic,2025-08-27
+CUST-2812,26.0,Female,Delhi,Salaried,945200.0,66,101510.0,12,Home & Kitchen,Silver,2021-09-23
+CUST-1557,37.0,female ,Mumbai,Self-employed,906200.0,33,67090.0,7,Groceries,Silver,2025-08-30
+CUST-1175,21.0,Male,HYDERABAD ,Student,117300.0,18,3000.0,2,Electronics,Basic,2025-05-06
+CUST-2383,22.0,Male,Mumbai,Student,187700.0,51,17960.0,7,Electronics,Basic,2025-11-08
+CUST-1349,24.0,Male,Bengaluru,Salaried,277700.0,24,15970.0,5,Health & Beauty,Basic,2024-11-25
+CUST-1433,31.0,Female,HYDERABAD ,Salaried,687600.0,54,73360.0,10,Home & Kitchen,Silver,2023-07-01
+CUST-1932,22.0,Male,Vijayawada,Student,137600.0,46,10240.0,12,Electronics,Basic,2021-01-01
+CUST-2663,31.0,Female,Mumbai,Salaried,382800.0,68,44750.0,10,Health & Beauty,Basic,2023-02-18
+CUST-2890,50.0,Female,Vijayawada,Self-employed,,46,36030.0,4,Fashion,Basic,2021-07-24
+CUST-1512,22.0,female ,Bengaluru,Student,95000.0,61,9140.0,7,Fashion,Basic,2024-04-29
+CUST-1609,30.0,Male,Bengaluru,Salaried,432000.0,33,25500.0,6,Home & Kitchen,Basic,2025-11-05
+CUST-2695,34.0,Male,Hyderabad,Salaried,623400.0,70,63300.0,8,Electronics,Silver,2023-03-21
+CUST-1713,39.0,Female,Delhi,Business,1477400.0,80,172520.0,14,Fashion,Gold,2024-12-26
+CUST-2323,18.0,Male,Hyderabad,Student,165800.0,35,10200.0,6,Electronics,Basic,2022-02-07
+CUST-1336,48.0,female ,Mumbai,Business,1172500.0,28,49860.0,8,Electronics,Basic,2024-04-27
+CUST-1339,51.0,Female,Bengaluru,Self-employed,638300.0,67,65760.0,9,Health & Beauty,Silver,2023-06-26
+CUST-1736,37.0,Female,Chennai,Self-employed,634300.0,26,17580.0,4,Health & Beauty,Basic,2021-02-15
+CUST-2116,38.0,Male,Hyderabad,Salaried,,82,82330.0,11,Home & Kitchen,Silver,2024-04-04
+CUST-1537,27.0,M,BENGALURU ,Salaried,622200.0,63,53450.0,13,Electronics,Basic,2025-10-09
+CUST-1036,34.0,Female,Hyderabad,Salaried,528400.0,69,48460.0,11,Electronics,Basic,2024-02-09
+CUST-1325,36.0,Male,Hyderabad,Business,1320700.0,98,202750.0,15,Groceries,Gold,2023-11-25
+CUST-1221,23.0,Female,Hyderabad,Student,92500.0,17,2740.0,6,Electronics,Basic,2025-12-11
+CUST-1002,31.0,Female,VIJAYAWADA ,Business,2075500.0,78,288440.0,17,Groceries,Gold,2023-09-08
+CUST-1353,32.0,M,Chennai,Self-employed,662100.0,51,63490.0,9,Health & Beauty,Silver,2025-07-31
+CUST-1501,18.0,Female,Bengaluru,Student,119900.0,47,7780.0,3,Electronics,Basic,2022-06-06
+CUST-2715,36.0,Male,Hyderabad,Self-employed,657300.0,37,46750.0,7,Home & Kitchen,Basic,2022-03-08
+CUST-1949,28.0,Male,Vijayawada,Homemaker,403700.0,24,9480.0,7,Home & Kitchen,Basic,2022-03-25
+CUST-1601,40.0,Male,Chennai,Self-employed,416100.0,46,36740.0,7,Electronics,Basic,2025-11-22
+CUST-1872,48.0,Male,Vijayawada,Salaried,1167700.0,33,66770.0,5,Groceries,Silver,2021-03-26
+CUST-2643,58.0,Female,Chennai,Homemaker,255300.0,14,4880.0,4,Fashion,Basic,2021-10-18
+CUST-2970,20.0,Male,Delhi,Student,175300.0,40,14520.0,10,Home & Kitchen,Basic,2022-09-01
+CUST-1933,48.0,Male,Delhi,Homemaker,290700.0,30,19860.0,5,Health & Beauty,Basic,2022-11-13
+CUST-2217,18.0,Female,Bengaluru,Student,153500.0,45,9090.0,4,Fashion,Basic,2024-06-23
+CUST-2462,18.0,Female,Vijayawada,Student,97000.0,21,4140.0,4,Groceries,Basic,2022-10-09
+CUST-2197,32.0,Male,Mumbai,Homemaker,312000.0,30,13820.0,2,Electronics,Basic,2025-08-21
+CUST-2415,20.0,Male,Mumbai,Student,142700.0,13,2790.0,4,Electronics,Basic,2024-03-19
+CUST-2739,59.0,Male,Bengaluru,Homemaker,250700.0,57,21530.0,11,Groceries,Basic,2021-06-29
+CUST-1764,32.0,Male,Mumbai,Homemaker,291900.0,43,19180.0,9,Electronics,Basic,2024-08-14
+CUST-2159,32.0,Male,Bengaluru,Business,1294100.0,91,213780.0,12,Electronics,Gold,2024-10-19
+CUST-1333,38.0,Male,HYDERABAD ,Salaried,600200.0,65,67710.0,12,Home & Kitchen,Silver,2022-06-08
+CUST-2448,53.0,M,Bengaluru,Salaried,920400.0,47,64790.0,8,Home & Kitchen,Silver,2022-07-11
+CUST-1750,33.0,Female,Hyderabad,Self-employed,1045400.0,59,146540.0,10,Home & Kitchen,Gold,2021-11-12
+CUST-1484,55.0,Male,Chennai,Self-employed,842200.0,70,100010.0,8,Groceries,Silver,2024-01-08
+CUST-2419,52.0,Female,Delhi,Homemaker,385200.0,57,36850.0,4,Fashion,Basic,2022-10-13
+CUST-1823,27.0,Male,Bengaluru,Salaried,439800.0,70,58350.0,13,Home & Kitchen,Basic,2021-05-22
+CUST-1269,32.0,Female,Chennai,Business,834900.0,83,125360.0,15,Health & Beauty,Gold,2024-11-30
+CUST-1022,20.0,Female,Hyderabad,Salaried,571300.0,96,71880.0,7,Fashion,Silver,2021-08-25
+CUST-2232,47.0,Female,Hyderabad,Salaried,1045200.0,27,47530.0,4,Fashion,Basic,2023-06-26
+CUST-2443,39.0,Female,Delhi,Homemaker,157800.0,12,3730.0,3,Health & Beauty,Basic,2021-05-14
+CUST-2542,32.0,Female,HYDERABAD ,Salaried,888500.0,66,71770.0,8,Electronics,Silver,2024-08-22
+CUST-2379,42.0,Female,Delhi,Self-employed,440200.0,51,36070.0,11,Home & Kitchen,Basic,2024-01-04
+CUST-2145,61.0,Female,HYDERABAD ,Retired,505100.0,10,7660.0,2,Fashion,Basic,2024-12-08
+CUST-2744,47.0,Female,Hyderabad,Salaried,472100.0,19,16530.0,7,Home & Kitchen,Basic,2024-08-27
+CUST-1689,30.0,female ,Bengaluru,Salaried,478300.0,72,69420.0,9,Home & Kitchen,Silver,2021-07-05
+CUST-2802,18.0,Female,Hyderabad,Student,149100.0,49,9860.0,16,Fashion,Basic,2022-06-08
+CUST-1239,18.0,female ,Bengaluru,Student,144200.0,9,2170.0,3,Home & Kitchen,Basic,2024-12-14
+CUST-2688,39.0,Female,Visakhapatnam,Self-employed,524100.0,75,92230.0,13,Health & Beauty,Silver,2021-04-13
+CUST-1362,41.0,Female,Bengaluru,Self-employed,763700.0,56,82880.0,10,Home & Kitchen,Silver,2024-05-29
+CUST-2050,35.0,Female,Hyderabad,Self-employed,699000.0,55,51120.0,10,Groceries,Basic,2024-07-01
+CUST-2505,50.0,Female,Hyderabad,Self-employed,485400.0,16,10970.0,4,Home & Kitchen,Basic,2025-04-18
+CUST-1906,35.0,Male,Hyderabad,Salaried,475000.0,60,64860.0,6,Fashion,Silver,2021-04-15
+CUST-1201,43.0,Female,Hyderabad,Business,1355900.0,55,180320.0,7,Home & Kitchen,Gold,2021-10-06
+CUST-1319,44.0,Male,Delhi,Salaried,800900.0,31,31730.0,8,Groceries,Basic,2025-07-28
+CUST-1535,35.0,Male,Delhi,Business,1154600.0,40,96800.0,7,Electronics,Silver,2024-06-05
+CUST-1082,38.0,Female,Bengaluru,Self-employed,922000.0,82,134890.0,14,Health & Beauty,Gold,2021-05-29
+CUST-2009,39.0,Male,Mumbai,Salaried,669800.0,63,84090.0,12,Home & Kitchen,Silver,2021-07-28
+CUST-2355,18.0,Female,Visakhapatnam,Student,86500.0,39,5180.0,8,Health & Beauty,Basic,2021-07-06
+CUST-1077,30.0,Male,HYDERABAD ,Homemaker,307200.0,28,9700.0,5,Groceries,Basic,2023-06-29
+CUST-2377,18.0,Female,Bengaluru,Salaried,946000.0,99,200000.0,8,Fashion,Gold,2024-08-21
+CUST-2623,24.0,Female,Bengaluru,Salaried,903100.0,48,58270.0,9,Fashion,Basic,2023-12-13
+CUST-1499,22.0,Female,Hyderabad,Student,66300.0,3,1000.0,1,Electronics,Basic,2023-05-17
+CUST-2081,31.0,M,Hyderabad,Self-employed,752900.0,42,56060.0,5,Electronics,Basic,2025-12-08
+CUST-2936,30.0,Male,Chennai,Salaried,340100.0,35,23220.0,5,Home & Kitchen,Basic,2025-05-27
+CUST-1247,18.0,Female,BENGALURU ,Student,139900.0,30,5250.0,6,Health & Beauty,Basic,2021-10-06
+CUST-1355,37.0,Female,Hyderabad,Salaried,704900.0,63,79650.0,7,Electronics,Silver,2023-07-08
+CUST-2266,36.0,Female,Hyderabad,Self-employed,362700.0,46,27840.0,8,Fashion,Basic,2021-05-31
+CUST-2731,27.0,Female,Chennai,Salaried,658400.0,49,53130.0,6,Groceries,Basic,2021-11-07
+CUST-2458,23.0,Female,Visakhapatnam,Self-employed,825800.0,87,137530.0,10,Fashion,Gold,2021-03-29
+CUST-1993,32.0,Male,Bengaluru,Salaried,803900.0,51,65960.0,10,Electronics,Silver,2024-03-10
+CUST-1470,25.0,Female,Hyderabad,Self-employed,652800.0,28,32180.0,5,Health & Beauty,Basic,2021-11-12
+CUST-2831,29.0,Female,Vijayawada,Self-employed,856200.0,52,67480.0,7,Home & Kitchen,Silver,2022-12-27
+CUST-2055,30.0,Female,Bengaluru,Student,126500.0,44,8960.0,11,Electronics,Basic,2024-02-10
+CUST-1751,33.0,Female,Visakhapatnam,Salaried,555600.0,22,15860.0,7,Groceries,Basic,2022-08-14
+CUST-1366,18.0,Female,Vijayawada,Student,112000.0,2,1000.0,7,Fashion,Basic,2024-01-01
+CUST-1801,33.0,Female,Chennai,Salaried,838400.0,39,51030.0,7,Fashion,Basic,2023-08-22
+CUST-1707,53.0,Male,Hyderabad,Self-employed,861000.0,83,126660.0,7,Electronics,Gold,2024-04-19
+CUST-1792,32.0,Female,Hyderabad,Self-employed,656900.0,31,36790.0,6,Health & Beauty,Basic,2023-07-22
+CUST-1898,36.0,Female,Hyderabad,Self-employed,423200.0,74,43560.0,8,Groceries,Basic,2023-10-16
+CUST-1195,43.0,female ,Mumbai,Business,611300.0,66,66150.0,10,Fashion,Silver,2023-06-30
+CUST-2955,41.0,Male,Hyderabad,Homemaker,213800.0,58,9860.0,6,Electronics,Basic,2023-08-06
+CUST-2179,36.0,Male,Hyderabad,Self-employed,874100.0,58,77930.0,11,Groceries,Silver,2023-04-22
+CUST-2706,38.0,female ,Vijayawada,Salaried,1054000.0,69,96820.0,13,Groceries,Silver,2023-05-14
+CUST-2165,24.0,female ,VIJAYAWADA ,Salaried,562200.0,67,58530.0,9,Health & Beauty,Basic,2023-09-15
+CUST-1179,34.0,female ,Bengaluru,Salaried,596000.0,43,53170.0,11,Home & Kitchen,Basic,2025-05-11
+CUST-2519,27.0,Female,Vijayawada,Business,680300.0,40,62020.0,6,Health & Beauty,Silver,2021-05-11
+CUST-1286,34.0,Male,Chennai,Salaried,719300.0,55,49060.0,11,Fashion,Basic,2022-06-30
+CUST-1536,19.0,Other,Bengaluru,Salaried,520400.0,44,36070.0,8,Health & Beauty,Basic,2024-06-19
+CUST-2669,36.0,Female,Visakhapatnam,Salaried,536000.0,90,74540.0,11,Electronics,Silver,2025-10-24
+CUST-1317,31.0,Female,DELHI ,Homemaker,186800.0,37,12710.0,6,Fashion,Basic,2023-02-13
+CUST-1673,25.0,Female,Mumbai,Business,936900.0,61,120690.0,6,Health & Beauty,Gold,2024-06-14
+CUST-1397,45.0,Female,Hyderabad,Salaried,614300.0,41,33660.0,12,Health & Beauty,Basic,2023-11-20
+CUST-1117,25.0,Other,Vijayawada,Salaried,590500.0,55,60560.0,10,Fashion,Basic,2025-01-19
+CUST-1265,40.0,female ,Visakhapatnam,Self-employed,858100.0,27,33490.0,2,Electronics,Basic,2024-08-11
+CUST-1896,41.0,Female,Vijayawada,Salaried,689100.0,56,72750.0,7,Home & Kitchen,Silver,2021-09-28
+CUST-2481,42.0,Female,Hyderabad,Business,1249200.0,54,109990.0,11,Health & Beauty,Silver,2024-12-14
+CUST-2288,36.0,Male,Bengaluru,Salaried,451900.0,46,31150.0,10,Electronics,Basic,2023-07-15
+CUST-1398,,female ,Vijayawada,Student,112600.0,32,5500.0,9,Fashion,Basic,2022-02-12
+CUST-2653,37.0,Female,Visakhapatnam,Salaried,868100.0,51,81730.0,7,Electronics,Silver,2023-06-14
+CUST-1087,29.0,Female,Visakhapatnam,Salaried,866700.0,52,85570.0,9,Health & Beauty,Silver,2021-11-09
+CUST-1826,34.0,Male,Chennai,Salaried,363200.0,56,34690.0,8,Groceries,Basic,2023-08-03
+CUST-2086,47.0,Female,Bengaluru,Business,1542700.0,42,106480.0,4,Home & Kitchen,Silver,2023-08-02
+CUST-2797,42.0,M,Chennai,Homemaker,383900.0,69,38020.0,10,Groceries,Basic,2022-11-28
+CUST-2813,30.0,Female,Hyderabad,Business,1038200.0,60,142190.0,9,Groceries,Gold,2021-12-15
+CUST-2151,,Female,Mumbai,Student,114900.0,18,4490.0,7,Groceries,Basic,2024-09-25
+CUST-1413,30.0,Male,Vijayawada,Salaried,518600.0,37,31280.0,5,Electronics,Basic,2021-09-01
+CUST-1481,34.0,Male,Delhi,Salaried,948200.0,64,81410.0,12,Electronics,Silver,2021-01-31
+CUST-1571,44.0,Female,Chennai,Homemaker,233000.0,23,8570.0,8,Health & Beauty,Basic,2022-07-29
+CUST-1918,28.0,Other,Delhi,Business,1687400.0,42,108220.0,6,Home & Kitchen,Silver,2021-10-23
+CUST-1779,18.0,Male,DELHI ,Salaried,543100.0,44,38440.0,9,Electronics,Basic,2022-09-08
+CUST-2972,44.0,Male,Hyderabad,Salaried,885200.0,51,67730.0,9,Health & Beauty,Silver,2022-01-21
+CUST-1941,42.0,Male,Chennai,Salaried,1683300.0,65,226080.0,9,Groceries,Gold,2022-07-13
+CUST-1489,42.0,Female,Chennai,Salaried,775100.0,50,44380.0,10,Fashion,Basic,2023-01-18
+CUST-2597,32.0,Female,Visakhapatnam,Salaried,1080000.0,34,60640.0,7,Fashion,Basic,2024-09-27
+CUST-1922,36.0,Female,Hyderabad,Homemaker,267700.0,54,29100.0,7,Home & Kitchen,Basic,2022-08-10
+CUST-2664,31.0,Female,Delhi,Homemaker,311900.0,53,26610.0,7,Groceries,Basic,2023-07-04
+CUST-2622,37.0,Male,Vijayawada,Homemaker,316600.0,35,13200.0,4,Electronics,Basic,2022-05-11
+CUST-2348,29.0,Male,Vijayawada,Salaried,761200.0,63,68320.0,14,Electronics,Silver,2025-10-19
+CUST-2575,42.0,Female,Vijayawada,Salaried,441600.0,46,32270.0,4,Electronics,Basic,2025-10-12
+CUST-2999,24.0,Male,Visakhapatnam,Salaried,727700.0,84,115110.0,11,Groceries,Gold,2025-06-10
+CUST-2097,56.0,Male,Vijayawada,Retired,383700.0,22,18250.0,6,Electronics,Basic,2024-06-03
+CUST-2904,38.0,Female,Chennai,Homemaker,275300.0,21,9150.0,3,Groceries,Basic,2021-02-24
+CUST-2466,47.0,Female,Bengaluru,Self-employed,690800.0,46,49810.0,12,Health & Beauty,Basic,2025-05-31
+CUST-1539,18.0,Male,Bengaluru,Student,155100.0,15,3250.0,2,Electronics,Basic,2024-11-09
+CUST-2756,45.0,Female,Hyderabad,Self-employed,1276400.0,70,133590.0,14,Home & Kitchen,Gold,2025-07-29
+CUST-2474,24.0,Female,Vijayawada,Homemaker,242900.0,24,9650.0,4,Fashion,Basic,2024-07-17
+CUST-2299,32.0,Female,Visakhapatnam,Salaried,639700.0,69,73410.0,13,Electronics,Silver,2022-08-24
+CUST-1577,27.0,Male,Vijayawada,Self-employed,949400.0,56,83760.0,11,Electronics,Silver,2024-03-03
+CUST-2899,34.0,Male,Bengaluru,Salaried,720700.0,27,24980.0,8,Health & Beauty,Basic,2025-11-16
+CUST-1561,31.0,Female,Visakhapatnam,Salaried,951900.0,65,75370.0,5,Health & Beauty,Silver,2025-12-23
+CUST-2646,28.0,Male,Visakhapatnam,Salaried,712700.0,40,58160.0,9,Fashion,Basic,2025-08-23
+CUST-2934,36.0,Male,Chennai,Salaried,722700.0,70,59930.0,10,Electronics,Basic,2024-04-08
+CUST-2994,35.0,female ,Vijayawada,Self-employed,594700.0,43,38860.0,8,Groceries,Basic,2022-04-25
+CUST-1608,18.0,Female,Hyderabad,Student,149200.0,45,12750.0,9,Fashion,Basic,2024-07-29
+CUST-2540,36.0,M,Chennai,Salaried,563700.0,43,35700.0,12,Home & Kitchen,Basic,2021-10-14
+CUST-2886,41.0,Male,Bengaluru,Salaried,506600.0,65,55510.0,6,Electronics,Basic,2025-02-05
+CUST-2173,31.0,Female,Mumbai,Salaried,729000.0,71,95220.0,7,Home & Kitchen,Silver,2021-01-31
+CUST-1655,41.0,Female,Hyderabad,Homemaker,316400.0,23,9730.0,8,Electronics,Basic,2022-12-05
+CUST-1730,21.0,Male,Vijayawada,Student,106100.0,22,2780.0,9,Electronics,Basic,2024-04-11
+CUST-1056,33.0,Female,Visakhapatnam,Salaried,649400.0,57,51250.0,8,Fashion,Basic,2024-01-11
+CUST-2865,33.0,Female,Vijayawada,Homemaker,259200.0,23,9110.0,5,Health & Beauty,Basic,2025-07-24
+CUST-1250,18.0,Female,Mumbai,Student,132300.0,1,1000.0,3,Electronics,Basic,2023-01-07
+CUST-2375,39.0,Male,Mumbai,Business,1383700.0,85,212130.0,12,Electronics,Gold,2022-01-08
+CUST-1553,29.0,Female,Bengaluru,Self-employed,647700.0,62,54600.0,8,Electronics,Basic,2021-02-07
+CUST-2503,54.0,Male,Bengaluru,Salaried,487400.0,30,23260.0,6,Groceries,Basic,2021-02-22
+CUST-2223,18.0,Female,Vijayawada,Student,125000.0,55,13290.0,7,Health & Beauty,Basic,2022-09-30
+CUST-1720,27.0,Male,Vijayawada,Salaried,332200.0,49,27950.0,8,Electronics,Basic,2021-09-20
+CUST-2891,37.0,Female,Bengaluru,Self-employed,727300.0,42,38900.0,8,Electronics,Basic,2021-05-13
+CUST-2318,26.0,female ,Mumbai,Business,1593000.0,52,145340.0,10,Electronics,Gold,2021-02-27
+CUST-1502,23.0,Male,DELHI ,Student,115800.0,9,1640.0,5,Electronics,Basic,2021-09-19
+CUST-2046,30.0,Female,Visakhapatnam,Business,1017200.0,94,162120.0,12,Fashion,Gold,2024-01-24
+CUST-2593,24.0,Male,BENGALURU ,Salaried,469800.0,79,84930.0,12,Electronics,Silver,2022-09-17
+CUST-1232,38.0,Other,Bengaluru,Salaried,796100.0,40,33020.0,4,Fashion,Basic,2022-01-23
+CUST-1046,43.0,Female,Hyderabad,Salaried,1031600.0,43,71840.0,8,Electronics,Silver,2024-10-24
+CUST-1259,33.0,Female,Visakhapatnam,Salaried,653200.0,44,32950.0,9,Groceries,Basic,2025-10-30
+CUST-2367,23.0,Male,Visakhapatnam,Student,124700.0,67,12300.0,6,Fashion,Basic,2023-04-05
+CUST-2944,29.0,female ,Chennai,Salaried,695900.0,50,63870.0,13,Fashion,Silver,2023-04-27
+CUST-2721,41.0,Other,Mumbai,Salaried,820600.0,51,65570.0,9,Health & Beauty,Silver,2022-01-15
+CUST-2065,18.0,Male,Delhi,Student,105200.0,18,2850.0,6,Electronics,Basic,2023-05-15
+CUST-1473,,Male,Hyderabad,Homemaker,344300.0,62,45770.0,11,Electronics,Basic,2021-02-24
+CUST-1292,45.0,Female,Bengaluru,Business,1271900.0,56,81930.0,5,Groceries,Silver,2025-09-30
+CUST-1694,30.0,M,Bengaluru,Self-employed,,70,111980.0,9,Groceries,Silver,2022-10-15
+CUST-1729,24.0,Male,Visakhapatnam,Salaried,412800.0,69,38640.0,12,Health & Beauty,Basic,2023-11-29
+CUST-2163,25.0,Male,Vijayawada,Salaried,387200.0,60,43180.0,8,Fashion,Basic,2025-04-14
+CUST-1454,33.0,Female,BENGALURU ,Student,100100.0,32,4090.0,5,Groceries,Basic,2022-01-08
+CUST-1911,49.0,Other,Hyderabad,Salaried,655200.0,65,89550.0,10,Home & Kitchen,Silver,2021-04-14
+CUST-1088,47.0,Female,Chennai,Salaried,,59,91400.0,20,Electronics,Silver,2022-06-29
+CUST-1168,34.0,Female,Bengaluru,Salaried,555200.0,55,52770.0,13,Fashion,Basic,2022-12-31
+CUST-2107,28.0,Male,Visakhapatnam,Student,110000.0,36,5750.0,9,Groceries,Basic,2021-08-19
+CUST-2393,42.0,Male,Chennai,Business,1151900.0,64,109570.0,6,Health & Beauty,Silver,2024-03-08
+CUST-1067,47.0,Female,Bengaluru,Business,1396000.0,20,33730.0,8,Home & Kitchen,Basic,2025-09-26
+CUST-2612,30.0,Female,Bengaluru,Self-employed,613000.0,50,52800.0,12,Groceries,Basic,2023-09-30
+CUST-2177,18.0,Female,Hyderabad,Student,97300.0,31,4960.0,9,Fashion,Basic,2023-07-25
+CUST-2801,33.0,Male,Hyderabad,Student,179600.0,63,14920.0,10,Electronics,Basic,2021-07-30
+CUST-2382,63.0,Male,Bengaluru,Salaried,718700.0,64,86810.0,7,Health & Beauty,Silver,2023-09-12
+CUST-2301,36.0,Male,Mumbai,Salaried,803900.0,70,107930.0,5,Home & Kitchen,Silver,2021-07-30
+CUST-1503,49.0,Male,Visakhapatnam,Business,1371700.0,36,69840.0,7,Electronics,Silver,2021-05-31
+CUST-1700,31.0,M,Mumbai,Salaried,403400.0,27,23540.0,3,Groceries,Basic,2025-08-11
+CUST-1776,41.0,Female,Delhi,Self-employed,678100.0,51,73800.0,13,Fashion,Silver,2025-03-08
+CUST-1867,29.0,Male,Vijayawada,Salaried,598500.0,49,46410.0,3,Home & Kitchen,Basic,2022-04-30
+CUST-2201,36.0,Male,Hyderabad,Salaried,519600.0,45,43230.0,6,Electronics,Basic,2023-01-17
+CUST-2317,18.0,Male,Hyderabad,Student,142500.0,34,6150.0,11,Groceries,Basic,2025-01-16
+CUST-2541,51.0,Female,Bengaluru,Self-employed,961100.0,45,65950.0,7,Home & Kitchen,Silver,2023-09-21
+CUST-1136,33.0,Female,Bengaluru,Self-employed,1043700.0,62,91620.0,11,Fashion,Silver,2024-01-30
+CUST-2843,35.0,Male,Hyderabad,Salaried,510800.0,26,20280.0,5,Health & Beauty,Basic,2022-09-24
+CUST-2989,33.0,Male,Visakhapatnam,Salaried,823100.0,61,80690.0,4,Electronics,Silver,2021-11-14
+CUST-2138,41.0,Female,Delhi,Salaried,684200.0,60,70310.0,11,Fashion,Silver,2024-06-04
+CUST-1344,27.0,Female,Vijayawada,Homemaker,336300.0,45,24900.0,5,Electronics,Basic,2021-07-17
+CUST-1821,26.0,Female,Visakhapatnam,Salaried,467400.0,36,26620.0,10,Fashion,Basic,2022-08-03
+CUST-2437,18.0,Male,Visakhapatnam,Student,198900.0,16,4690.0,5,Groceries,Basic,2022-11-05
+CUST-2142,38.0,Female,Hyderabad,Homemaker,182400.0,22,5980.0,2,Electronics,Basic,2023-05-09
+CUST-2101,62.0,Female,Chennai,Retired,528500.0,46,44900.0,7,Fashion,Basic,2025-08-26
+CUST-2645,28.0,female ,VIJAYAWADA ,Self-employed,722000.0,59,63710.0,9,Fashion,Silver,2022-12-13
+CUST-1926,26.0,Male,Visakhapatnam,Homemaker,328500.0,42,27620.0,6,Fashion,Basic,2021-11-06
+CUST-2414,44.0,Female,Mumbai,Salaried,928100.0,52,79330.0,5,Electronics,Silver,2024-07-24
+CUST-1641,38.0,Female,Bengaluru,Salaried,1004500.0,62,94920.0,9,Health & Beauty,Silver,2024-01-31
+CUST-2536,38.0,Male,Vijayawada,Salaried,960400.0,59,76670.0,13,Electronics,Silver,2021-04-08
+CUST-2131,47.0,Male,Hyderabad,Salaried,1335300.0,68,181510.0,8,Health & Beauty,Gold,2024-11-07
+CUST-1024,36.0,Female,Visakhapatnam,Business,1136100.0,33,74580.0,7,Fashion,Silver,2024-10-29
+CUST-1442,43.0,Male,Hyderabad,Salaried,632500.0,52,53220.0,11,Groceries,Basic,2022-07-05
+CUST-1356,,Female,CHENNAI ,Salaried,873600.0,82,131450.0,9,Home & Kitchen,Gold,2022-05-01
+CUST-2978,34.0,Female,Mumbai,Salaried,391500.0,58,22340.0,7,Groceries,Basic,2022-01-27
+CUST-2110,29.0,Male,Hyderabad,Salaried,642400.0,58,55020.0,11,Groceries,Basic,2023-12-26
+CUST-1268,20.0,Female,Mumbai,Student,140600.0,32,7730.0,3,Fashion,Basic,2022-07-08
+CUST-2428,26.0,Female,Hyderabad,Business,1307400.0,63,153200.0,8,Fashion,Gold,2023-12-22
+CUST-1599,23.0,Other,Vijayawada,Salaried,379500.0,45,23020.0,7,Fashion,Basic,2025-05-14
+CUST-1287,51.0,Male,Bengaluru,Homemaker,403000.0,30,18750.0,4,Fashion,Basic,2024-07-05
+CUST-1901,,Male,Chennai,Business,1288300.0,67,137680.0,5,Electronics,Gold,2024-09-23
+CUST-1326,34.0,Male,DELHI ,Salaried,806200.0,78,145240.0,10,Electronics,Gold,2022-02-04
+CUST-1107,39.0,Female,HYDERABAD ,Homemaker,327700.0,31,15230.0,8,Fashion,Basic,2022-10-13
+CUST-1893,44.0,Female,Delhi,Salaried,1205700.0,61,90380.0,9,Electronics,Silver,2023-08-22
+CUST-2596,18.0,Female,Bengaluru,Salaried,616100.0,34,26690.0,13,Electronics,Basic,2021-04-02
+CUST-1053,40.0,Female,Vijayawada,Business,864300.0,72,67910.0,6,Health & Beauty,Silver,2021-05-14
+CUST-1220,32.0,Female,Hyderabad,Salaried,632700.0,57,41780.0,14,Health & Beauty,Basic,2022-06-07
+CUST-2851,46.0,Female,Bengaluru,Self-employed,807200.0,55,49780.0,6,Home & Kitchen,Basic,2022-08-05
+CUST-2804,25.0,Male,Vijayawada,Salaried,584900.0,52,40520.0,10,Electronics,Basic,2024-11-22
+CUST-1620,46.0,Female,Bengaluru,Salaried,845900.0,65,77410.0,7,Fashion,Silver,2023-04-17
+CUST-2689,18.0,Other,Vijayawada,Student,226900.0,58,23940.0,11,Electronics,Basic,2025-10-23
+CUST-1551,36.0,Male,BENGALURU ,Homemaker,323300.0,65,29460.0,8,Electronics,Basic,2023-11-07
+CUST-1207,18.0,Female,BENGALURU ,Student,113100.0,35,7630.0,4,Electronics,Basic,2022-06-22
+CUST-1083,33.0,female ,Delhi,Salaried,724800.0,63,80630.0,4,Groceries,Silver,2024-06-20
+CUST-1246,34.0,Male,Chennai,Homemaker,323700.0,63,29770.0,12,Electronics,Basic,2024-10-13
+CUST-2338,37.0,Female,Hyderabad,Salaried,863000.0,71,121770.0,6,Electronics,Gold,2021-05-04
+CUST-2441,23.0,M,Vijayawada,Student,101700.0,41,6410.0,6,Home & Kitchen,Basic,2022-10-21
+CUST-2925,23.0,M,Vijayawada,Salaried,606700.0,40,37070.0,10,Groceries,Basic,2025-02-20
+CUST-2522,39.0,Male,Bengaluru,Business,2132300.0,60,313220.0,12,Health & Beauty,Gold,2022-01-25
+CUST-1865,38.0,Female,Hyderabad,Business,808200.0,70,49800.0,13,Health & Beauty,Basic,2024-12-18
+CUST-1959,31.0,Male,Hyderabad,Business,1639500.0,54,133400.0,8,Home & Kitchen,Gold,2024-01-04
+CUST-1940,38.0,Female,Hyderabad,Self-employed,566400.0,58,38010.0,8,Fashion,Basic,2025-11-28
+CUST-2666,20.0,Female,Delhi,Student,163700.0,40,9530.0,12,Fashion,Basic,2023-09-17
+CUST-2935,33.0,Female,Vijayawada,Salaried,705900.0,52,52410.0,8,Health & Beauty,Basic,2021-03-21
+CUST-1857,29.0,Male,Chennai,Salaried,559800.0,75,73730.0,10,Fashion,Silver,2023-06-12
+CUST-2363,20.0,Female,Mumbai,Self-employed,517500.0,86,83360.0,16,Groceries,Silver,2022-10-06
+CUST-2810,26.0,Male,Chennai,Salaried,716500.0,44,70610.0,7,Health & Beauty,Silver,2021-08-06
+CUST-1070,41.0,Male,Mumbai,Homemaker,428500.0,19,12960.0,6,Electronics,Basic,2021-06-27
+CUST-2918,37.0,Female,Bengaluru,Self-employed,613400.0,54,53280.0,11,Home & Kitchen,Basic,2021-10-10
+CUST-1573,18.0,female ,Hyderabad,Student,114000.0,47,6770.0,7,Electronics,Basic,2024-08-26
+CUST-1664,59.0,Male,Delhi,Business,1057200.0,55,169730.0,6,Home & Kitchen,Gold,2025-05-30
+CUST-2289,18.0,Female,Bengaluru,Student,129100.0,1,1000.0,3,Health & Beauty,Basic,2021-02-24
+CUST-1174,22.0,Other,Chennai,Salaried,719900.0,57,66220.0,8,Health & Beauty,Silver,2023-01-26
+CUST-2764,21.0,Male,Chennai,Salaried,813700.0,72,91990.0,5,Electronics,Silver,2021-07-26
+CUST-2250,27.0,Female,Vijayawada,Self-employed,1021600.0,48,77880.0,7,Health & Beauty,Silver,2022-07-21
+CUST-1856,47.0,Female,Chennai,Business,1432000.0,56,113960.0,8,Groceries,Silver,2025-09-14
+CUST-1514,34.0,Male,VISAKHAPATNAM ,Salaried,619300.0,51,55200.0,6,Health & Beauty,Basic,2023-10-23
+CUST-1800,42.0,Female,Hyderabad,Salaried,914700.0,72,90250.0,17,Groceries,Silver,2023-09-04
+CUST-2424,20.0,Female,Chennai,Student,133400.0,27,5370.0,8,Fashion,Basic,2025-06-11
+CUST-1908,19.0,Female,Delhi,Self-employed,820200.0,53,116930.0,6,Electronics,Gold,2023-10-31
+CUST-1679,36.0,Male,Vijayawada,Homemaker,354500.0,43,22240.0,8,Electronics,Basic,2025-06-10
+CUST-2025,23.0,Female,Visakhapatnam,Student,109600.0,32,5920.0,3,Electronics,Basic,2024-08-09
+CUST-1710,18.0,Female,Vijayawada,Student,302300.0,52,22020.0,7,Electronics,Basic,2025-10-03
+CUST-1726,56.0,Female,Hyderabad,Salaried,916900.0,41,44110.0,11,Home & Kitchen,Basic,2022-09-09
+CUST-1995,24.0,Female,Vijayawada,Self-employed,398200.0,69,52360.0,10,Electronics,Basic,2022-11-30
+CUST-1647,29.0,Male,Chennai,Salaried,591800.0,60,59400.0,7,Electronics,Basic,2024-05-28
+CUST-1260,34.0,Male,Mumbai,Salaried,577100.0,46,47150.0,6,Health & Beauty,Basic,2025-11-09
+CUST-2952,38.0,Male,Visakhapatnam,Salaried,752300.0,75,74700.0,8,Health & Beauty,Silver,2024-12-14
+CUST-2673,33.0,Female,Hyderabad,Salaried,,59,82650.0,9,Fashion,Silver,2021-05-13
+CUST-1678,32.0,Male,Visakhapatnam,Salaried,701000.0,52,49070.0,7,Fashion,Basic,2025-06-25
+CUST-1530,31.0,Male,Mumbai,Salaried,429400.0,35,37620.0,12,Groceries,Basic,2024-02-12
+CUST-2719,43.0,Male,Bengaluru,Homemaker,289600.0,34,9540.0,4,Groceries,Basic,2025-04-10
+CUST-1802,38.0,M,Hyderabad,Salaried,550100.0,36,30460.0,7,Electronics,Basic,2022-04-26
+CUST-1316,18.0,Female,Hyderabad,Student,146400.0,35,9860.0,6,Fashion,Basic,2025-12-24
+CUST-1996,45.0,Female,Vijayawada,Self-employed,547700.0,37,32280.0,7,Health & Beauty,Basic,2024-05-13
+CUST-1815,52.0,Female,Chennai,Self-employed,781700.0,63,111120.0,10,Fashion,Silver,2023-08-23
+CUST-2832,30.0,Male,Hyderabad,Business,2024400.0,76,291890.0,8,Health & Beauty,Gold,2024-08-05
+CUST-1861,61.0,Female,Hyderabad,Homemaker,343500.0,21,16920.0,2,Home & Kitchen,Basic,2024-02-21
+CUST-2296,53.0,M,Vijayawada,Self-employed,467100.0,37,31050.0,5,Fashion,Basic,2024-02-05
+CUST-1494,49.0,Male,Bengaluru,Salaried,670400.0,68,52590.0,6,Groceries,Basic,2024-05-05
+CUST-2205,24.0,Male,Chennai,Salaried,632400.0,28,27520.0,10,Groceries,Basic,2025-08-13
+CUST-2024,18.0,Female,Visakhapatnam,Student,117800.0,35,5470.0,2,Fashion,Basic,2023-07-29
+CUST-2521,36.0,Female,Chennai,Salaried,378200.0,61,38160.0,12,Fashion,Basic,2022-12-13
+CUST-1739,33.0,Female,Hyderabad,Business,679300.0,42,41330.0,7,Home & Kitchen,Basic,2025-12-21
+CUST-2988,28.0,Male,Hyderabad,Salaried,386400.0,44,28180.0,10,Home & Kitchen,Basic,2022-03-24
+CUST-2380,51.0,Female,Visakhapatnam,Self-employed,866800.0,52,79090.0,8,Electronics,Silver,2024-07-09
+CUST-1984,45.0,M,Delhi,Business,1711600.0,40,112080.0,8,Electronics,Silver,2025-12-01
+CUST-2745,53.0,Male,Delhi,Salaried,1220400.0,34,93710.0,8,Home & Kitchen,Silver,2022-06-05
+CUST-2532,42.0,Male,Bengaluru,Salaried,1202700.0,76,118850.0,10,Electronics,Gold,2021-04-23
+CUST-2204,18.0,Female,Visakhapatnam,Student,63400.0,8,1000.0,4,Health & Beauty,Basic,2025-01-05
+CUST-1735,18.0,Male,Hyderabad,Student,105200.0,35,6660.0,6,Home & Kitchen,Basic,2024-05-09
+CUST-2538,49.0,Male,Bengaluru,Business,1550200.0,76,167910.0,12,Fashion,Gold,2024-11-28
+CUST-1685,23.0,Male,Hyderabad,Salaried,593000.0,29,29560.0,5,Electronics,Basic,2024-01-13
+CUST-2987,49.0,Male,Chennai,Salaried,973600.0,48,72530.0,7,Groceries,Silver,2022-04-03
+CUST-1691,42.0,Male,Hyderabad,Homemaker,428200.0,40,40950.0,9,Health & Beauty,Basic,2025-09-13
+CUST-1831,25.0,Female,Hyderabad,Salaried,795800.0,65,102040.0,12,Fashion,Silver,2023-10-09
+CUST-2665,38.0,Male,Vijayawada,Business,1764700.0,83,243890.0,17,Electronics,Gold,2023-03-18
+CUST-2119,35.0,Male,Hyderabad,Salaried,735800.0,75,73120.0,8,Electronics,Silver,2021-10-07
+CUST-2374,31.0,Male,Hyderabad,Salaried,1103700.0,69,121150.0,12,Fashion,Gold,2022-03-09
+CUST-2068,39.0,M,Mumbai,Salaried,1030100.0,78,157250.0,10,Home & Kitchen,Gold,2022-02-01
+CUST-2876,38.0,Female,Hyderabad,Salaried,934800.0,94,162370.0,17,Groceries,Gold,2021-09-13
+CUST-1819,31.0,Female,Vijayawada,Salaried,542200.0,31,27090.0,4,Electronics,Basic,2025-05-20
+CUST-2932,30.0,Male,HYDERABAD ,Salaried,1116500.0,93,164460.0,11,Fashion,Gold,2024-07-09
+CUST-2234,49.0,Male,Vijayawada,Self-employed,749700.0,37,56240.0,8,Electronics,Basic,2025-06-17
+CUST-1236,,Male,HYDERABAD ,Salaried,1039300.0,48,87130.0,7,Health & Beauty,Silver,2022-05-14
+CUST-1863,28.0,Other,BENGALURU ,Homemaker,239100.0,32,13840.0,5,Fashion,Basic,2024-05-05
+CUST-2785,44.0,Male,Vijayawada,Homemaker,269300.0,54,24180.0,5,Electronics,Basic,2024-07-20
+CUST-2648,41.0,Female,Chennai,Salaried,912600.0,41,58960.0,6,Fashion,Basic,2024-07-24
+CUST-1642,27.0,Female,Chennai,Salaried,473500.0,49,37300.0,5,Electronics,Basic,2024-05-29
+CUST-2049,19.0,Male,Delhi,Student,120100.0,49,8130.0,9,Electronics,Basic,2025-08-12
+CUST-2396,50.0,Male,Hyderabad,Salaried,1335100.0,57,147910.0,9,Home & Kitchen,Gold,2025-11-05
+CUST-1829,23.0,Female,Chennai,Student,120300.0,1,1000.0,3,Health & Beauty,Basic,2021-06-28
+CUST-2444,18.0,Female,Visakhapatnam,Salaried,478500.0,55,44020.0,8,Fashion,Basic,2025-09-01
+CUST-1255,24.0,Male,HYDERABAD ,Salaried,474900.0,63,40270.0,10,Electronics,Basic,2024-09-25
+CUST-1123,18.0,Female,Bengaluru,Salaried,469300.0,31,21350.0,3,Home & Kitchen,Basic,2025-09-18
+CUST-1370,32.0,Male,Vijayawada,Student,99100.0,30,3580.0,5,Home & Kitchen,Basic,2023-10-01
+CUST-2796,18.0,Male,Vijayawada,Salaried,414500.0,25,12850.0,8,Fashion,Basic,2024-11-01
+CUST-2879,26.0,Male,Chennai,Business,1099700.0,71,130790.0,17,Health & Beauty,Gold,2022-10-26
+CUST-1455,35.0,Female,Delhi,Self-employed,657400.0,55,46150.0,10,Health & Beauty,Basic,2024-02-02
+CUST-2447,42.0,Female,Bengaluru,Salaried,701100.0,41,52760.0,10,Health & Beauty,Basic,2021-10-13
+CUST-1189,28.0,Male,Delhi,Self-employed,1120400.0,56,99490.0,10,Health & Beauty,Silver,2023-07-26
+CUST-2263,43.0,Male,Bengaluru,Self-employed,688100.0,60,61600.0,14,Health & Beauty,Basic,2023-05-01
+CUST-1716,18.0,Female,Chennai,Student,211400.0,45,15760.0,6,Fashion,Basic,2024-11-17
+CUST-2828,23.0,Female,Delhi,Salaried,656500.0,52,54920.0,12,Electronics,Basic,2021-08-17
+CUST-2455,18.0,Female,Bengaluru,Student,124200.0,29,4910.0,7,Electronics,Basic,2023-11-13
+CUST-2035,36.0,Female,Hyderabad,Homemaker,307500.0,26,13260.0,6,Groceries,Basic,2022-08-20
+CUST-2001,38.0,female ,Mumbai,Business,891300.0,55,81810.0,9,Groceries,Silver,2024-04-02
+CUST-2150,27.0,Female,Delhi,Student,117800.0,38,7180.0,6,Fashion,Basic,2024-02-21
+CUST-2488,63.0,Female,Vijayawada,Business,652800.0,60,76320.0,9,Home & Kitchen,Silver,2024-01-09
+CUST-2017,26.0,Female,Chennai,Salaried,726700.0,60,77120.0,6,Health & Beauty,Silver,2024-10-26
+CUST-1540,35.0,Female,Chennai,Salaried,571600.0,46,37170.0,7,Fashion,Basic,2021-08-09
+CUST-1352,37.0,Female,HYDERABAD ,Homemaker,309000.0,10,5710.0,6,Fashion,Basic,2022-01-20
+CUST-2840,21.0,Female,Hyderabad,Student,100000.0,8,1800.0,9,Electronics,Basic,2022-04-10
+CUST-2033,40.0,Male,Mumbai,Salaried,940600.0,81,80580.0,10,Electronics,Silver,2021-04-14
+CUST-2678,29.0,female ,Vijayawada,Salaried,532100.0,65,54910.0,15,Health & Beauty,Basic,2021-05-31
+CUST-1659,30.0,Female,Hyderabad,Homemaker,262100.0,39,13550.0,11,Health & Beauty,Basic,2021-06-20
+CUST-1098,18.0,Female,CHENNAI ,Student,158700.0,37,12190.0,4,Health & Beauty,Basic,2024-04-30
+CUST-2948,23.0,Female,Vijayawada,Salaried,1176000.0,78,137920.0,11,Health & Beauty,Gold,2024-10-12
+CUST-1237,33.0,Male,Delhi,Homemaker,410200.0,46,30020.0,10,Home & Kitchen,Basic,2021-04-15
+CUST-1457,24.0,Female,Hyderabad,Salaried,389200.0,57,33450.0,8,Fashion,Basic,2024-08-17
+CUST-2469,26.0,Female,Chennai,Salaried,599700.0,67,55050.0,10,Electronics,Basic,2025-08-07
+CUST-2574,29.0,Other,Bengaluru,Self-employed,681700.0,48,45890.0,13,Electronics,Basic,2025-07-03
+CUST-1771,28.0,Female,Delhi,Business,1667100.0,81,246730.0,8,Home & Kitchen,Gold,2022-03-20
+CUST-2941,51.0,Female,Bengaluru,Salaried,1023700.0,38,60270.0,5,Groceries,Basic,2022-10-17
+CUST-2943,33.0,Male,Chennai,Student,63100.0,33,3260.0,5,Groceries,Basic,2023-05-26
+CUST-1163,18.0,Female,HYDERABAD ,Student,100300.0,56,9560.0,10,Fashion,Basic,2021-05-13
+CUST-1933,48.0,M,Delhi,Homemaker,290700.0,30,19860.0,5,Health & Beauty,Basic,2022-11-13
+CUST-2827,34.0,Female,BENGALURU ,Salaried,1015600.0,94,194870.0,13,Electronics,Gold,2025-03-14
+CUST-2836,40.0,Male,Mumbai,Salaried,805500.0,35,52660.0,9,Home & Kitchen,Basic,2021-06-01
+CUST-1725,46.0,Male,Hyderabad,Self-employed,625400.0,68,67080.0,9,Health & Beauty,Silver,2022-01-09
+CUST-2621,25.0,Male,Hyderabad,Salaried,402300.0,37,25630.0,6,Electronics,Basic,2023-12-31
+CUST-2405,23.0,Male,Vijayawada,Student,97900.0,6,1680.0,2,Electronics,Basic,2025-07-29
+CUST-1021,31.0,Female,Hyderabad,Business,1042700.0,58,84140.0,5,Home & Kitchen,Silver,2022-11-04
+CUST-2733,18.0,Male,Bengaluru,Student,188000.0,45,17280.0,5,Electronics,Basic,2021-07-20
+CUST-1061,29.0,female ,Mumbai,Salaried,886100.0,43,53120.0,10,Electronics,Basic,2023-12-26
+CUST-2635,25.0,Female,Bengaluru,Self-employed,844300.0,52,56770.0,17,Fashion,Basic,2022-07-08
+CUST-2281,28.0,Female,Mumbai,Salaried,463400.0,56,43400.0,16,Groceries,Basic,2021-12-04
+CUST-1382,35.0,Female,Hyderabad,Salaried,853800.0,66,71570.0,7,Electronics,Silver,2022-05-19
+CUST-2426,60.0,Male,Hyderabad,Retired,342800.0,32,16510.0,7,Home & Kitchen,Basic,2024-08-05
+CUST-1169,35.0,female ,Visakhapatnam,Salaried,725000.0,51,68200.0,6,Fashion,Silver,2025-07-02
+CUST-1860,32.0,Female,Chennai,Homemaker,419400.0,43,38800.0,9,Groceries,Basic,2023-01-26
+CUST-2909,33.0,female ,Bengaluru,Salaried,442800.0,37,34830.0,9,Home & Kitchen,Basic,2023-10-23
+CUST-1311,44.0,Male,Visakhapatnam,Business,876900.0,59,69920.0,9,Electronics,Silver,2024-04-23
+CUST-2670,30.0,Male,Hyderabad,Business,1478000.0,74,211580.0,12,Electronics,Gold,2024-08-26
+CUST-2760,27.0,Female,Bengaluru,Business,777200.0,50,63510.0,6,Fashion,Silver,2025-08-20
+CUST-1492,19.0,Male,Bengaluru,Student,104300.0,21,2500.0,9,Fashion,Basic,2023-06-27
+CUST-1044,49.0,Male,Hyderabad,Salaried,1051100.0,58,100510.0,7,Groceries,Silver,2025-04-28
+CUST-1862,42.0,Female,Vijayawada,Self-employed,851000.0,33,25050.0,8,Groceries,Basic,2022-02-06
+CUST-2942,18.0,Male,Bengaluru,Self-employed,771600.0,48,47230.0,11,Groceries,Basic,2025-04-30
+CUST-1701,30.0,Female,HYDERABAD ,Salaried,546200.0,37,32010.0,9,Health & Beauty,Basic,2021-05-09
+CUST-2213,31.0,Male,Hyderabad,Salaried,428400.0,26,13100.0,3,Groceries,Basic,2021-05-15
+CUST-1612,27.0,Female,Hyderabad,Student,110200.0,24,5010.0,3,Health & Beauty,Basic,2022-04-16
+CUST-2805,37.0,Female,Hyderabad,Salaried,,22,29000.0,3,Groceries,Basic,2023-09-17
+CUST-2271,65.0,Female,Hyderabad,Homemaker,399500.0,32,18810.0,9,Home & Kitchen,Basic,2021-10-05
+CUST-1324,27.0,Female,Hyderabad,Self-employed,620400.0,72,89460.0,11,Health & Beauty,Silver,2024-04-18
+CUST-1784,24.0,Female,Visakhapatnam,Salaried,638800.0,51,62680.0,9,Electronics,Silver,2022-10-19
+CUST-2257,56.0,Male,Mumbai,Retired,302400.0,19,7340.0,2,Groceries,Basic,2023-01-29
+CUST-2913,39.0,Male,BENGALURU ,Salaried,548900.0,45,37870.0,6,Electronics,Basic,2024-02-20
+CUST-2758,59.0,Female,Hyderabad,Retired,294700.0,36,16660.0,5,Home & Kitchen,Basic,2021-12-26
+CUST-1785,18.0,Male,Mumbai,Student,81300.0,36,3380.0,5,Groceries,Basic,2021-08-30
+CUST-2698,23.0,Male,Vijayawada,Student,112900.0,7,1220.0,2,Home & Kitchen,Basic,2023-12-17
+CUST-1480,37.0,Female,Hyderabad,Business,1407900.0,58,125780.0,10,Fashion,Gold,2025-04-07
+CUST-1606,27.0,Female,Bengaluru,Salaried,352700.0,41,17680.0,5,Fashion,Basic,2025-01-12
+CUST-2878,54.0,Female,Hyderabad,Salaried,897500.0,59,89030.0,8,Home & Kitchen,Silver,2022-06-29
+CUST-1026,18.0,Male,Visakhapatnam,Student,74900.0,65,5000.0,9,Electronics,Basic,2022-01-10
+CUST-1754,29.0,Male,Chennai,Salaried,605400.0,51,47310.0,12,Home & Kitchen,Basic,2023-02-07
+CUST-2321,150.0,Male,Bengaluru,Business,935300.0,64,85370.0,8,Electronics,Silver,2025-04-07
+CUST-1566,40.0,Male,Bengaluru,Business,2249700.0,70,238200.0,12,Groceries,Gold,2023-12-16
+CUST-1719,30.0,female ,Hyderabad,Salaried,1211800.0,56,89570.0,6,Fashion,Silver,2022-12-05
+CUST-1394,43.0,Female,Bengaluru,Self-employed,610600.0,57,57330.0,11,Health & Beauty,Basic,2021-06-10
+CUST-1456,45.0,Female,Hyderabad,Homemaker,549000.0,43,33640.0,3,Groceries,Basic,2024-12-05
+CUST-1613,34.0,Male,Hyderabad,Salaried,870000.0,49,68120.0,6,Groceries,Silver,2023-02-14
+CUST-2509,21.0,Female,Hyderabad,Student,90600.0,12,1780.0,4,Health & Beauty,Basic,2024-03-30
+CUST-2434,41.0,M,Mumbai,Salaried,755400.0,51,63130.0,10,Groceries,Silver,2025-06-19
+CUST-1915,42.0,Male,Bengaluru,Business,1164500.0,43,87600.0,7,Groceries,Silver,2023-02-03
+CUST-1737,33.0,Male,Bengaluru,Salaried,,84,134960.0,12,Electronics,Gold,2025-11-23
+CUST-1262,40.0,Other,Visakhapatnam,Business,1169000.0,71,175590.0,10,Fashion,Gold,2021-06-14
+CUST-2915,,Female,Mumbai,Business,1606400.0,38,86390.0,12,Groceries,Silver,2022-01-04
+CUST-1782,27.0,female ,Vijayawada,Salaried,604000.0,80,76830.0,14,Electronics,Silver,2022-05-10
+CUST-1368,43.0,Male,Vijayawada,Self-employed,553800.0,36,33050.0,10,Groceries,Basic,2024-09-09
+CUST-2657,33.0,Male,Hyderabad,Salaried,650100.0,39,38890.0,9,Home & Kitchen,Basic,2024-03-03
+CUST-1640,24.0,Male,Delhi,Self-employed,738500.0,69,67070.0,10,Electronics,Silver,2022-01-15
+CUST-1464,46.0,Male,Vijayawada,Business,1304800.0,79,201140.0,11,Home & Kitchen,Gold,2024-04-06
+CUST-2954,18.0,Female,Vijayawada,Student,161400.0,34,8260.0,8,Electronics,Basic,2025-12-17
+CUST-2735,31.0,female ,Mumbai,Business,882100.0,53,72990.0,8,Fashion,Silver,2023-07-22
+CUST-2286,46.0,Female,Mumbai,Homemaker,319100.0,15,6880.0,3,Fashion,Basic,2021-02-16
+CUST-1309,22.0,Male,Vijayawada,Student,110000.0,49,7120.0,7,Fashion,Basic,2021-02-02
+CUST-2027,22.0,Female,Delhi,Salaried,657900.0,62,70610.0,11,Electronics,Silver,2025-01-15
+CUST-2799,22.0,Female,HYDERABAD ,Salaried,741400.0,70,100740.0,12,Electronics,Silver,2024-03-14
+CUST-1988,33.0,Female,Visakhapatnam,Salaried,780000.0,61,93510.0,11,Fashion,Silver,2021-05-16
+CUST-2765,38.0,Female,CHENNAI ,Salaried,1382300.0,72,228200.0,3,Groceries,Gold,2024-02-29
+CUST-2308,36.0,Male,VISAKHAPATNAM ,Homemaker,304200.0,52,20220.0,14,Electronics,Basic,2025-10-13
+CUST-2958,45.0,Male,Visakhapatnam,Homemaker,266400.0,21,8610.0,1,Electronics,Basic,2025-09-10
+CUST-2362,,Male,Visakhapatnam,Student,108000.0,22,3280.0,5,Electronics,Basic,2021-02-28
+CUST-2854,43.0,Female,Delhi,Homemaker,223000.0,48,24940.0,9,Fashion,Basic,2023-06-11
+CUST-2167,35.0,Female,BENGALURU ,Salaried,651200.0,42,37330.0,4,Electronics,Basic,2024-09-03
+CUST-2803,54.0,Male,Chennai,Business,1527100.0,36,61670.0,6,Groceries,Basic,2023-03-13
+CUST-2264,29.0,Female,Delhi,Self-employed,654500.0,55,52200.0,7,Groceries,Basic,2024-08-27
+CUST-2422,24.0,Female,Chennai,Student,167400.0,34,7300.0,11,Fashion,Basic,2021-12-11
+CUST-2400,21.0,Female,Visakhapatnam,Salaried,631100.0,75,80070.0,12,Electronics,Silver,2022-03-05
+CUST-1378,21.0,Female,Bengaluru,Student,181300.0,59,21660.0,15,Groceries,Basic,2021-09-13
+CUST-2041,34.0,Female,Visakhapatnam,Salaried,447600.0,37,30390.0,9,Electronics,Basic,2022-10-02
+CUST-2839,19.0,Female,Hyderabad,Student,105400.0,26,4270.0,6,Groceries,Basic,2023-03-24
+CUST-2809,45.0,Female,Bengaluru,Salaried,790200.0,58,66510.0,12,Electronics,Silver,2025-06-16
+CUST-1538,31.0,Female,Vijayawada,Salaried,404600.0,60,33730.0,7,Electronics,Basic,2025-02-16
+CUST-2411,47.0,Female,Bengaluru,Salaried,956600.0,45,97050.0,4,Groceries,Silver,2023-02-19
+CUST-2703,48.0,Male,Delhi,Salaried,757900.0,59,75310.0,12,Groceries,Silver,2022-09-06
+CUST-1975,45.0,Male,Chennai,Business,1150600.0,52,89900.0,5,Home & Kitchen,Silver,2024-05-24
+CUST-2007,27.0,Female,Delhi,Self-employed,302200.0,69,31540.0,12,Fashion,Basic,2022-01-28
+CUST-2305,18.0,Female,DELHI ,Student,131600.0,25,4730.0,4,Health & Beauty,Basic,2021-02-06
+CUST-1687,34.0,Male,Delhi,Salaried,893800.0,16,22920.0,9,Electronics,Basic,2025-09-27
+CUST-2294,48.0,Female,Hyderabad,Salaried,853000.0,35,48050.0,6,Fashion,Basic,2023-03-07
+CUST-1836,23.0,Male,Hyderabad,Student,97500.0,29,4990.0,5,Electronics,Basic,2024-09-04
+CUST-1288,28.0,Female,Mumbai,Salaried,,50,31710.0,11,Electronics,Basic,2023-10-19
+CUST-1129,42.0,Male,Mumbai,Self-employed,705900.0,60,97390.0,8,Fashion,Silver,2021-09-23
+CUST-2649,36.0,Male,Hyderabad,Business,855500.0,71,88990.0,7,Electronics,Silver,2021-11-05
+CUST-1095,40.0,Male,Bengaluru,Self-employed,918500.0,53,71570.0,14,Groceries,Silver,2021-04-25
+CUST-2256,22.0,Female,Mumbai,Student,135200.0,20,4730.0,4,Fashion,Basic,2024-11-28
+CUST-2381,18.0,Female,Chennai,Student,112400.0,39,8690.0,3,Fashion,Basic,2023-09-07
+CUST-1482,36.0,Female,Hyderabad,Self-employed,,36,81030.0,8,Groceries,Silver,2022-08-15
+CUST-1952,36.0,Male,Hyderabad,Homemaker,442500.0,53,38490.0,9,Electronics,Basic,2024-05-01
+CUST-2088,34.0,M,Bengaluru,Salaried,680700.0,52,84490.0,6,Groceries,Silver,2023-01-19
+CUST-2407,33.0,female ,Chennai,Salaried,966000.0,63,114760.0,9,Home & Kitchen,Gold,2024-02-04
+CUST-2710,35.0,Male,Delhi,Self-employed,1063900.0,59,117220.0,6,Electronics,Gold,2025-05-25
+CUST-1835,34.0,Female,Delhi,Business,1659400.0,87,216740.0,9,Electronics,Gold,2022-11-23
+CUST-1852,21.0,Female,Visakhapatnam,Salaried,827400.0,53,69680.0,14,Electronics,Silver,2024-03-09
+CUST-1702,47.0,Female,Hyderabad,Salaried,,27,38440.0,6,Home & Kitchen,Basic,2022-02-01
+CUST-1039,33.0,Male,Visakhapatnam,Salaried,807500.0,64,99610.0,15,Fashion,Silver,2025-07-19
+CUST-1043,35.0,Male,Chennai,Business,1598600.0,61,140320.0,12,Health & Beauty,Gold,2024-02-01
+CUST-2524,56.0,Female,Bengaluru,Retired,354000.0,61,28420.0,13,Groceries,Basic,2025-11-01
+CUST-1972,18.0,Male,Vijayawada,Salaried,551000.0,60,79250.0,7,Electronics,Silver,2021-06-13
+CUST-1289,30.0,Female,Bengaluru,Business,1313100.0,75,181490.0,10,Home & Kitchen,Gold,2024-06-16
+CUST-2312,18.0,M,Hyderabad,Salaried,443400.0,69,54520.0,10,Fashion,Basic,2025-03-22
+CUST-2880,41.0,Female,HYDERABAD ,Self-employed,778400.0,49,55670.0,7,Groceries,Basic,2024-05-29
+CUST-1243,35.0,Female,Chennai,Salaried,1004300.0,69,95360.0,9,Fashion,Silver,2022-06-09
+CUST-2496,29.0,Female,Vijayawada,Salaried,,72,96330.0,11,Groceries,Silver,2024-11-13
+CUST-2283,40.0,Male,Chennai,Salaried,620700.0,52,38590.0,10,Health & Beauty,Basic,2023-07-01
+CUST-1410,49.0,Male,Vijayawada,Homemaker,274700.0,30,14130.0,9,Groceries,Basic,2022-09-13
+CUST-2894,28.0,Female,Delhi,Student,114900.0,31,5930.0,6,Groceries,Basic,2025-05-28
+CUST-1400,36.0,Male,Bengaluru,Salaried,884400.0,29,44070.0,3,Electronics,Basic,2023-11-02
+CUST-2398,51.0,M,Chennai,Business,1520800.0,65,141450.0,8,Health & Beauty,Gold,2022-03-01
+CUST-2341,38.0,Male,Visakhapatnam,Self-employed,576100.0,63,50230.0,15,Groceries,Basic,2024-07-10
+CUST-2898,33.0,Female,Visakhapatnam,Salaried,560400.0,79,56350.0,9,Groceries,Basic,2022-11-10
+CUST-2778,18.0,Female,Vijayawada,Student,161300.0,59,15080.0,10,Electronics,Basic,2025-08-30
+CUST-2862,53.0,Male,Hyderabad,Salaried,749900.0,51,42240.0,9,Groceries,Basic,2024-09-14
+CUST-1351,28.0,Other,Bengaluru,Self-employed,932600.0,35,76360.0,9,Fashion,Silver,2023-12-13
+CUST-2864,45.0,Male,Hyderabad,Salaried,1006500.0,54,69690.0,7,Groceries,Silver,2023-06-06
+CUST-2313,46.0,Male,Visakhapatnam,Self-employed,629100.0,51,44060.0,4,Home & Kitchen,Basic,2024-08-28
+CUST-2980,53.0,Male,Visakhapatnam,Salaried,918100.0,72,90950.0,9,Groceries,Silver,2021-10-30
+CUST-2043,18.0,Female,Hyderabad,Student,105500.0,35,6840.0,3,Fashion,Basic,2024-09-17
+CUST-1897,22.0,Male,Bengaluru,Student,253400.0,48,16450.0,11,Electronics,Basic,2022-10-30
+CUST-2834,37.0,Male,Chennai,Self-employed,495800.0,52,48480.0,5,Groceries,Basic,2025-02-17
+CUST-2885,18.0,Female,Visakhapatnam,Salaried,700400.0,49,37200.0,8,Groceries,Basic,2022-08-12
+CUST-2344,35.0,Other,Bengaluru,Salaried,548300.0,70,67490.0,11,Electronics,Silver,2024-05-04
+CUST-1148,45.0,Male,HYDERABAD ,Business,809600.0,68,92110.0,5,Groceries,Silver,2021-01-13
+CUST-2553,34.0,M,Mumbai,Salaried,801400.0,43,55500.0,12,Fashion,Basic,2022-11-07
+CUST-1731,28.0,Male,Delhi,Business,789900.0,50,55490.0,12,Health & Beauty,Basic,2024-06-30
+CUST-2609,26.0,Female,Bengaluru,Homemaker,336000.0,41,22870.0,5,Fashion,Basic,2024-08-19
+CUST-1604,18.0,Female,Chennai,Salaried,551800.0,81,108560.0,9,Electronics,Silver,2022-09-16
+CUST-1360,40.0,M,Hyderabad,Salaried,853700.0,68,125260.0,13,Electronics,Gold,2021-08-19
+CUST-1905,35.0,Female,Bengaluru,Self-employed,714500.0,47,57570.0,9,Electronics,Basic,2022-12-17
+CUST-2112,33.0,Female,Hyderabad,Homemaker,467300.0,62,42440.0,13,Groceries,Basic,2021-06-24
+CUST-2849,45.0,Female,VIJAYAWADA ,Salaried,931400.0,39,60900.0,8,Health & Beauty,Basic,2024-10-15
+CUST-2974,33.0,Female,Delhi,Salaried,815800.0,58,67920.0,9,Groceries,Silver,2023-11-25
+CUST-2298,33.0,M,Vijayawada,Salaried,1009300.0,59,72740.0,9,Home & Kitchen,Silver,2023-10-21
+CUST-1069,25.0,Male,Hyderabad,Salaried,983000.0,74,139480.0,5,Electronics,Gold,2025-12-04
+CUST-2431,43.0,M,Vijayawada,Business,,72,182050.0,10,Electronics,Gold,2022-01-10
+CUST-2439,18.0,Female,DELHI ,Salaried,422000.0,25,18080.0,4,Health & Beauty,Basic,2023-11-17
+CUST-1531,28.0,Female,Visakhapatnam,Homemaker,237900.0,29,11520.0,7,Groceries,Basic,2022-02-22
+CUST-1920,44.0,Other,Bengaluru,Homemaker,289300.0,14,6820.0,7,Electronics,Basic,2023-03-09
+CUST-2330,64.0,Male,VISAKHAPATNAM ,Business,1634200.0,39,102460.0,4,Health & Beauty,Silver,2022-06-12
+CUST-1177,28.0,Male,Bengaluru,Self-employed,1226800.0,65,123450.0,8,Groceries,Gold,2025-05-28
+CUST-2251,29.0,Male,Bengaluru,Self-employed,884600.0,67,102370.0,14,Fashion,Silver,2022-10-12
+CUST-1973,41.0,Male,Vijayawada,Homemaker,257700.0,31,13280.0,7,Groceries,Basic,2021-09-15
+CUST-1282,31.0,Female,Delhi,Homemaker,220600.0,13,5600.0,6,Fashion,Basic,2023-05-25
+CUST-1371,18.0,Male,Hyderabad,Student,137300.0,29,6790.0,5,Electronics,Basic,2023-02-17
+CUST-2168,23.0,Male,Delhi,Self-employed,803000.0,35,32050.0,9,Electronics,Basic,2023-12-26
+CUST-1346,34.0,Male,MUMBAI ,Self-employed,603100.0,69,51970.0,12,Fashion,Basic,2024-01-13
+CUST-1128,18.0,Male,Bengaluru,Salaried,535700.0,53,60170.0,5,Electronics,Basic,2024-10-02
+CUST-2680,18.0,female ,Chennai,Student,106400.0,4,1000.0,2,Fashion,Basic,2025-12-12
+CUST-1354,36.0,Female,Hyderabad,Homemaker,413300.0,39,22220.0,6,Fashion,Basic,2025-02-19
+CUST-1331,32.0,Male,Mumbai,Self-employed,606900.0,73,93980.0,11,Electronics,Silver,2021-09-06
+CUST-1194,40.0,Female,Hyderabad,Business,1096200.0,43,57470.0,4,Fashion,Basic,2025-12-22
+CUST-1086,34.0,Female,Visakhapatnam,Student,167800.0,35,9450.0,6,Groceries,Basic,2023-03-28
+CUST-2560,35.0,Female,Vijayawada,Business,1210400.0,84,178070.0,14,Health & Beauty,Gold,2024-08-06
+CUST-1767,35.0,Male,Chennai,Salaried,1025100.0,43,86880.0,8,Fashion,Silver,2024-07-10
+CUST-2835,20.0,Male,Vijayawada,Student,107100.0,29,5620.0,7,Electronics,Basic,2024-03-15
+CUST-2433,37.0,Male,Bengaluru,Business,1546800.0,67,185680.0,17,Electronics,Gold,2021-11-12
+CUST-1063,21.0,Male,Vijayawada,Salaried,524100.0,47,30860.0,5,Health & Beauty,Basic,2025-12-20
+CUST-1786,30.0,Male,Chennai,Homemaker,267700.0,50,22480.0,12,Fashion,Basic,2021-10-02
+CUST-2527,30.0,Female,Bengaluru,Self-employed,500200.0,56,47590.0,6,Groceries,Basic,2025-07-22
+CUST-1104,25.0,Male,Hyderabad,Salaried,752400.0,83,106280.0,11,Electronics,Silver,2025-06-20
+CUST-2600,18.0,Male,Bengaluru,Student,108300.0,48,10060.0,8,Home & Kitchen,Basic,2021-11-11
+CUST-1411,41.0,Male,Vijayawada,Self-employed,530700.0,30,17460.0,6,Health & Beauty,Basic,2023-05-12
+CUST-1334,20.0,Female,Hyderabad,Self-employed,953600.0,63,68100.0,10,Electronics,Silver,2022-09-02
+CUST-1569,37.0,Male,Bengaluru,Salaried,862900.0,32,47060.0,8,Health & Beauty,Basic,2022-10-24
+CUST-2465,36.0,Male,Chennai,Self-employed,887300.0,52,67550.0,11,Groceries,Silver,2025-04-20
+CUST-2174,18.0,Male,Chennai,Salaried,420300.0,37,24300.0,9,Electronics,Basic,2022-11-22
+CUST-2373,18.0,Male,Mumbai,Student,98000.0,16,2660.0,8,Health & Beauty,Basic,2024-01-18
+CUST-1923,35.0,Female,Bengaluru,Salaried,,44,37340.0,6,Health & Beauty,Basic,2022-10-26
+CUST-2564,33.0,Male,Vijayawada,Salaried,717000.0,48,28690.0,5,Electronics,Basic,2025-11-10
+CUST-2279,38.0,Female,Vijayawada,Self-employed,789600.0,98,136730.0,13,Electronics,Gold,2021-04-12
+CUST-1563,39.0,Female,Visakhapatnam,Self-employed,505000.0,52,52200.0,13,Groceries,Basic,2021-06-26
+CUST-2639,36.0,Female,Visakhapatnam,Business,961600.0,69,111380.0,8,Health & Beauty,Silver,2021-08-09
+CUST-2194,47.0,Female,Hyderabad,Salaried,654300.0,58,59400.0,10,Home & Kitchen,Basic,2021-07-21
+CUST-2651,36.0,Male,Delhi,Business,1358700.0,80,201800.0,11,Electronics,Gold,2025-10-17
+CUST-2701,39.0,Female,Hyderabad,Salaried,1135500.0,29,34440.0,4,Groceries,Basic,2024-05-25
+CUST-2562,38.0,female ,HYDERABAD ,Salaried,581000.0,47,42770.0,4,Fashion,Basic,2023-01-31
+CUST-1461,22.0,Male,DELHI ,Student,145300.0,19,5140.0,3,Electronics,Basic,2021-01-26
+CUST-1556,39.0,female ,Vijayawada,Business,912900.0,68,77220.0,14,Electronics,Silver,2021-04-14
+CUST-1202,39.0,Male,Visakhapatnam,Business,1082300.0,57,100110.0,7,Electronics,Silver,2023-11-10
+CUST-2911,56.0,Female,Bengaluru,Retired,541300.0,13,11910.0,4,Electronics,Basic,2024-09-02
+CUST-1424,20.0,Male,Bengaluru,Salaried,743600.0,68,84040.0,13,Electronics,Silver,2024-11-22
+CUST-2786,22.0,female ,Vijayawada,Student,216500.0,55,18160.0,8,Electronics,Basic,2021-05-27
+CUST-1192,45.0,Female,Vijayawada,Business,1107200.0,70,151650.0,11,Health & Beauty,Gold,2021-08-18
+CUST-2459,36.0,Female,Chennai,Homemaker,335100.0,48,13660.0,8,Electronics,Basic,2024-04-28
+CUST-1066,44.0,Male,Visakhapatnam,Salaried,587800.0,45,70130.0,15,Electronics,Silver,2025-09-17
+CUST-1519,33.0,Female,Bengaluru,Business,,64,175370.0,12,Electronics,Gold,2021-07-01
+CUST-1709,42.0,Female,BENGALURU ,Business,1135900.0,79,169900.0,19,Groceries,Gold,2021-07-11
+CUST-1384,46.0,Female,Hyderabad,Salaried,917700.0,66,65340.0,13,Electronics,Silver,2024-07-12
+CUST-1558,37.0,Female,Mumbai,Salaried,438700.0,54,40040.0,7,Electronics,Basic,2023-09-12
+CUST-2518,26.0,Female,DELHI ,Salaried,798700.0,87,99690.0,8,Fashion,Silver,2024-05-08
+CUST-2998,20.0,M,Delhi,Student,118400.0,3,1000.0,4,Electronics,Basic,2025-12-25
+CUST-1791,51.0,M,Hyderabad,Business,1777300.0,60,213120.0,6,Electronics,Gold,2024-08-02
+CUST-1425,46.0,Male,Bengaluru,Business,1456100.0,42,94470.0,5,Electronics,Silver,2021-01-09
+CUST-2912,49.0,Female,Bengaluru,Salaried,1033800.0,50,82200.0,7,Health & Beauty,Silver,2021-08-28
+CUST-2403,18.0,Female,Hyderabad,Self-employed,635800.0,55,58850.0,5,Health & Beauty,Basic,2025-03-23
+CUST-2018,26.0,Female,Bengaluru,Salaried,559100.0,83,63510.0,9,Health & Beauty,Silver,2023-03-16
+CUST-1595,46.0,Male,MUMBAI ,Salaried,1071400.0,64,110220.0,7,Groceries,Silver,2024-10-07
+CUST-1434,23.0,Male,Delhi,Student,148100.0,21,6040.0,8,Fashion,Basic,2021-11-16
+CUST-2856,40.0,Female,Hyderabad,Business,766800.0,46,87430.0,7,Fashion,Silver,2024-01-21
+CUST-2274,33.0,female ,Bengaluru,Salaried,473900.0,58,49320.0,10,Electronics,Basic,2023-05-07
+CUST-2206,34.0,Female,Chennai,Salaried,877900.0,61,90150.0,10,Health & Beauty,Silver,2022-09-12
+CUST-1339,51.0,Female,Bengaluru,Self-employed,638300.0,67,65760.0,9,Health & Beauty,Silver,2023-06-26
+CUST-1497,22.0,Male,Mumbai,Self-employed,594800.0,62,78670.0,6,Fashion,Silver,2021-10-14
+CUST-1564,36.0,Female,Delhi,Homemaker,362500.0,61,28950.0,11,Electronics,Basic,2025-06-09
+CUST-2143,34.0,Male,Visakhapatnam,Salaried,491000.0,55,43500.0,10,Electronics,Basic,2024-04-14
+CUST-2370,27.0,Male,Hyderabad,Salaried,441100.0,34,18000.0,6,Electronics,Basic,2022-10-02
+CUST-1162,49.0,M,Mumbai,Salaried,698900.0,56,62700.0,9,Groceries,Silver,2021-02-25
+CUST-2109,30.0,Male,Chennai,Salaried,430200.0,37,22490.0,5,Fashion,Basic,2025-08-30
+CUST-2498,30.0,Female,Chennai,Salaried,485900.0,66,40230.0,6,Electronics,Basic,2025-09-02
+CUST-1025,32.0,Female,BENGALURU ,Salaried,870700.0,72,119850.0,11,Groceries,Gold,2021-07-13
+CUST-2170,34.0,Male,Hyderabad,Business,1553900.0,68,166670.0,16,Electronics,Gold,2023-02-08
+CUST-2546,51.0,Male,Hyderabad,Self-employed,728100.0,45,41740.0,5,Fashion,Basic,2022-02-28
+CUST-2502,40.0,Female,Vijayawada,Salaried,781800.0,44,60920.0,7,Groceries,Basic,2023-01-30
+CUST-1245,47.0,Female,Bengaluru,Salaried,1274000.0,63,144040.0,11,Groceries,Gold,2025-06-10
+CUST-2459,36.0,Female,Chennai,Homemaker,335100.0,48,13660.0,8,Electronics,Basic,2024-04-28
+CUST-1184,32.0,Female,Hyderabad,Salaried,607300.0,59,58580.0,9,Health & Beauty,Basic,2024-12-04
+CUST-1253,,Male,Hyderabad,Salaried,604000.0,46,48710.0,4,Fashion,Basic,2021-04-18
+CUST-1806,48.0,M,Visakhapatnam,Salaried,805100.0,49,74420.0,7,Home & Kitchen,Silver,2024-05-05
+CUST-1225,38.0,female ,Visakhapatnam,Salaried,748400.0,37,43990.0,3,Health & Beauty,Basic,2023-02-26
+CUST-1873,37.0,Female,Mumbai,Salaried,959400.0,53,75650.0,10,Home & Kitchen,Silver,2021-01-31
+CUST-2118,38.0,Female,Bengaluru,Homemaker,319600.0,54,33120.0,6,Health & Beauty,Basic,2023-12-09
+CUST-2534,18.0,Female,Hyderabad,Self-employed,835500.0,71,98970.0,7,Electronics,Silver,2022-11-10
+CUST-2472,20.0,Male,Hyderabad,Salaried,633600.0,62,63250.0,6,Fashion,Silver,2021-07-17
+CUST-1928,47.0,Male,Bengaluru,Business,775800.0,58,94280.0,7,Electronics,Silver,2025-11-11
+CUST-2520,32.0,Male,Hyderabad,Salaried,716800.0,60,67790.0,11,Electronics,Silver,2025-07-31
+CUST-1388,40.0,Female,Hyderabad,Homemaker,334400.0,51,23940.0,10,Electronics,Basic,2021-08-18
+CUST-1386,46.0,Male,Hyderabad,Self-employed,788000.0,72,92690.0,13,Electronics,Silver,2021-11-19
+CUST-1181,28.0,M,Hyderabad,Salaried,719700.0,59,61050.0,6,Groceries,Basic,2025-10-16
+CUST-2183,34.0,female ,DELHI ,Salaried,756000.0,56,68190.0,7,Home & Kitchen,Silver,2023-02-02
+CUST-2501,52.0,Female,Chennai,Self-employed,823400.0,38,60140.0,9,Home & Kitchen,Basic,2025-10-05
+CUST-2959,47.0,Female,VIJAYAWADA ,Salaried,938700.0,49,68730.0,6,Health & Beauty,Silver,2022-10-24
+CUST-2506,31.0,Male,Visakhapatnam,Salaried,833900.0,78,167600.0,11,Health & Beauty,Gold,2021-04-03
+CUST-1092,30.0,Female,Hyderabad,Salaried,462400.0,35,35110.0,3,Fashion,Basic,2023-07-15
+CUST-1943,38.0,female ,Bengaluru,Homemaker,279700.0,40,18360.0,5,Electronics,Basic,2025-05-12
+CUST-2565,48.0,Male,Hyderabad,Salaried,824600.0,49,76930.0,3,Groceries,Silver,2025-07-04
+CUST-1419,0.0,Male,Chennai,Self-employed,742900.0,52,68950.0,9,Fashion,Silver,2021-01-09
+CUST-2328,18.0,Female,Bengaluru,Salaried,588300.0,57,81380.0,7,Electronics,Silver,2025-09-10
+CUST-1746,49.0,Male,Vijayawada,Self-employed,633200.0,17,21860.0,5,Health & Beauty,Basic,2024-06-06
+CUST-1584,31.0,Female,Hyderabad,Self-employed,427100.0,41,22170.0,9,Groceries,Basic,2024-10-02
+CUST-2144,46.0,Female,Hyderabad,Salaried,356200.0,58,37600.0,11,Home & Kitchen,Basic,2022-05-09
+CUST-2215,53.0,female ,Hyderabad,Salaried,737500.0,53,73140.0,8,Health & Beauty,Silver,2023-05-24
+CUST-1294,41.0,Male,Chennai,Business,941400.0,58,73350.0,11,Home & Kitchen,Silver,2022-01-15
+CUST-2905,24.0,Female,Vijayawada,Business,1147100.0,32,74210.0,7,Fashion,Silver,2023-01-08
+CUST-2683,29.0,Female,Hyderabad,Salaried,416700.0,29,20040.0,4,Home & Kitchen,Basic,2023-07-17
+CUST-1572,32.0,Male,MUMBAI ,Salaried,603400.0,61,54590.0,10,Fashion,Basic,2023-09-14
+CUST-2005,54.0,Male,Hyderabad,Salaried,513200.0,64,41200.0,6,Home & Kitchen,Basic,2025-10-26
+CUST-2464,39.0,Male,Mumbai,Salaried,654400.0,36,42700.0,7,Home & Kitchen,Basic,2022-02-05
+CUST-2920,50.0,Other,Delhi,Salaried,1706900.0,22,71400.0,3,Groceries,Silver,2024-03-20
+CUST-1277,18.0,Female,Mumbai,Student,113900.0,12,2440.0,3,Electronics,Basic,2025-09-15
+CUST-2906,28.0,Male,Vijayawada,Salaried,938800.0,48,52740.0,6,Groceries,Basic,2024-01-01
+CUST-1550,37.0,Male,Vijayawada,Business,1674300.0,64,184440.0,7,Fashion,Gold,2021-07-06
+CUST-1662,29.0,Male,Bengaluru,Salaried,1078100.0,73,121920.0,7,Electronics,Gold,2023-08-05
+CUST-1974,23.0,Female,VIJAYAWADA ,Student,81500.0,12,1300.0,2,Fashion,Basic,2021-01-14
+CUST-2244,41.0,Male,Vijayawada,Homemaker,265000.0,46,20420.0,5,Home & Kitchen,Basic,2022-01-01
+CUST-2634,44.0,Female,BENGALURU ,Salaried,797300.0,46,73780.0,9,Home & Kitchen,Silver,2025-01-13
+CUST-1291,51.0,Male,Hyderabad,Business,1469900.0,62,163620.0,10,Home & Kitchen,Gold,2021-08-30
+CUST-2158,33.0,Female,Hyderabad,Self-employed,777100.0,39,32750.0,5,Fashion,Basic,2023-11-25
+CUST-2123,22.0,Female,Mumbai,Student,97200.0,45,5440.0,2,Fashion,Basic,2024-11-27
+CUST-2397,51.0,Male,Bengaluru,Self-employed,820300.0,30,27370.0,5,Groceries,Basic,2025-05-24
+CUST-1881,54.0,Female,Delhi,Salaried,913500.0,59,88630.0,6,Health & Beauty,Silver,2022-05-01
+CUST-1711,41.0,Female,Bengaluru,Homemaker,577900.0,48,48590.0,4,Home & Kitchen,Basic,2023-02-01
+CUST-2652,50.0,Male,Mumbai,Self-employed,817600.0,51,44940.0,11,Home & Kitchen,Basic,2022-10-05
+CUST-2267,42.0,Male,Mumbai,Salaried,723000.0,65,75540.0,7,Health & Beauty,Silver,2021-11-16
+CUST-1031,29.0,Female,Visakhapatnam,Self-employed,517100.0,44,37890.0,3,Fashion,Basic,2023-01-20
+CUST-1844,18.0,Female,Vijayawada,Student,71000.0,12,1080.0,2,Groceries,Basic,2023-06-21
+CUST-2512,39.0,Female,Hyderabad,Business,1267300.0,60,119960.0,17,Fashion,Gold,2023-03-22
+CUST-1172,28.0,Female,Visakhapatnam,Student,115500.0,45,8660.0,7,Electronics,Basic,2023-12-01
+CUST-1552,32.0,Female,Mumbai,Salaried,785800.0,32,31500.0,6,Fashion,Basic,2023-12-05
+CUST-1607,24.0,Female,Hyderabad,Student,148000.0,35,8190.0,8,Fashion,Basic,2023-01-23
+CUST-2694,23.0,Female,Hyderabad,Self-employed,663800.0,70,77790.0,10,Electronics,Silver,2024-06-28
+CUST-1597,31.0,Female,Bengaluru,Homemaker,381700.0,12,9760.0,3,Health & Beauty,Basic,2021-06-20
+CUST-2291,18.0,Female,Mumbai,Salaried,,50,31130.0,12,Fashion,Basic,2021-11-02
+CUST-1925,29.0,M,Vijayawada,Business,856900.0,57,80690.0,8,Groceries,Silver,2023-07-13
+CUST-2748,47.0,Male,Vijayawada,Salaried,503000.0,24,18990.0,5,Home & Kitchen,Basic,2022-12-20
+CUST-1005,23.0,Male,Visakhapatnam,Salaried,804200.0,75,96470.0,14,Electronics,Silver,2025-12-19
+CUST-1820,33.0,Female,Vijayawada,Self-employed,1126200.0,72,149080.0,9,Groceries,Gold,2022-12-10
+CUST-1298,32.0,Female,Chennai,Business,1076400.0,70,151790.0,8,Groceries,Gold,2023-01-19
+CUST-2471,18.0,female ,Mumbai,Self-employed,1049200.0,49,63470.0,5,Fashion,Silver,2022-06-11
+CUST-2100,37.0,female ,Visakhapatnam,Salaried,974100.0,63,115300.0,8,Electronics,Gold,2024-04-12
+CUST-2241,30.0,Female,Hyderabad,Salaried,418000.0,40,20170.0,4,Fashion,Basic,2023-12-01
+CUST-2644,30.0,Male,Visakhapatnam,Student,148800.0,3,1000.0,2,Electronics,Basic,2024-03-25
+CUST-1113,33.0,Male,Bengaluru,Student,141200.0,29,8130.0,4,Fashion,Basic,2022-05-21
+CUST-2275,33.0,Female,MUMBAI ,Salaried,,49,69610.0,11,Home & Kitchen,Silver,2025-10-14
+CUST-1795,24.0,Male,Mumbai,Salaried,653200.0,51,65730.0,6,Electronics,Silver,2023-01-20
+CUST-2627,35.0,Male,Visakhapatnam,Salaried,433900.0,56,47010.0,11,Electronics,Basic,2025-01-09
+CUST-1144,27.0,Female,Hyderabad,Student,80000.0,15,2070.0,2,Fashion,Basic,2022-05-29
+CUST-2480,29.0,Female,Hyderabad,Salaried,556500.0,60,49330.0,6,Groceries,Basic,2024-04-24
+CUST-2555,29.0,female ,Hyderabad,Self-employed,767900.0,52,65790.0,7,Home & Kitchen,Silver,2021-11-02
+CUST-1296,36.0,Male,Vijayawada,Salaried,935300.0,75,84640.0,13,Health & Beauty,Silver,2021-04-22
+CUST-2218,25.0,Male,Mumbai,Salaried,582100.0,77,68520.0,6,Electronics,Silver,2024-11-16
+CUST-2015,18.0,Male,Mumbai,Student,187800.0,28,7280.0,8,Fashion,Basic,2021-03-17
+CUST-1854,50.0,Female,Hyderabad,Homemaker,307400.0,43,13200.0,7,Groceries,Basic,2024-12-27
+CUST-2389,41.0,Male,Mumbai,Homemaker,168200.0,10,2050.0,5,Electronics,Basic,2021-08-24
+CUST-1965,43.0,Male,Bengaluru,Self-employed,765500.0,54,67120.0,11,Electronics,Silver,2025-04-03
+CUST-2117,40.0,Female,Vijayawada,Self-employed,1076500.0,77,104970.0,10,Groceries,Silver,2022-08-28
+CUST-2996,27.0,Female,Chennai,Salaried,771300.0,53,62900.0,13,Fashion,Silver,2023-04-15
+CUST-2335,49.0,Male,Bengaluru,Business,1708800.0,46,112540.0,7,Electronics,Silver,2022-01-15
+CUST-1549,21.0,Male,Hyderabad,Student,76200.0,23,3310.0,7,Fashion,Basic,2025-08-19
+CUST-2499,32.0,female ,Mumbai,Salaried,705300.0,50,50110.0,9,Health & Beauty,Basic,2024-06-16
+CUST-1116,37.0,Female,Bengaluru,Business,1741600.0,33,87190.0,10,Electronics,Silver,2021-07-25
+CUST-2092,24.0,Female,Hyderabad,Salaried,406600.0,46,34910.0,6,Electronics,Basic,2024-07-07
+CUST-1295,35.0,Male,VISAKHAPATNAM ,Self-employed,348700.0,26,10530.0,6,Home & Kitchen,Basic,2021-09-03
+CUST-2507,42.0,Female,Delhi,Homemaker,244600.0,48,15000.0,7,Health & Beauty,Basic,2021-02-17
+CUST-1783,40.0,M,DELHI ,Self-employed,491100.0,63,56510.0,9,Home & Kitchen,Basic,2021-07-08
+CUST-2720,20.0,Female,Hyderabad,Salaried,883800.0,69,110420.0,12,Groceries,Silver,2023-07-07
+CUST-1327,23.0,Female,Delhi,Student,145400.0,15,4310.0,6,Fashion,Basic,2023-09-20
+CUST-2850,37.0,Male,Visakhapatnam,Salaried,381100.0,46,27580.0,8,Electronics,Basic,2024-08-24
+CUST-2225,48.0,Male,Hyderabad,Salaried,775500.0,57,63190.0,10,Home & Kitchen,Silver,2023-09-03
+CUST-2732,44.0,Female,Hyderabad,Salaried,718300.0,44,55440.0,5,Fashion,Basic,2021-03-24
+CUST-1027,28.0,Female,Chennai,Business,480900.0,37,18370.0,6,Electronics,Basic,2022-12-18
+CUST-2655,18.0,M,Bengaluru,Student,152800.0,45,11010.0,7,Electronics,Basic,2024-10-24
+CUST-2741,26.0,Female,Vijayawada,Salaried,868000.0,45,35330.0,9,Fashion,Basic,2021-01-27
+CUST-1869,31.0,Male,Bengaluru,Salaried,444800.0,48,29110.0,3,Home & Kitchen,Basic,2023-03-04
+CUST-2631,33.0,Male,Mumbai,Salaried,864900.0,62,145010.0,4,Groceries,Gold,2024-11-19
+CUST-1788,,Female,Visakhapatnam,Homemaker,266800.0,33,11500.0,3,Home & Kitchen,Basic,2021-05-20
+CUST-1155,31.0,Male,Visakhapatnam,Salaried,1025900.0,70,72330.0,13,Electronics,Silver,2022-12-22
+CUST-2460,32.0,Male,Vijayawada,Self-employed,663700.0,83,98690.0,12,Electronics,Silver,2022-04-28
+CUST-1405,21.0,Male,Visakhapatnam,Student,185800.0,38,12150.0,3,Groceries,Basic,2023-02-02
+CUST-2755,18.0,Male,Hyderabad,Student,104500.0,29,5160.0,2,Groceries,Basic,2021-07-19
+CUST-2939,26.0,M,Chennai,Salaried,792700.0,53,60930.0,7,Fashion,Basic,2022-05-08
+CUST-1057,41.0,Female,Hyderabad,Business,1248800.0,69,117520.0,11,Fashion,Gold,2024-07-20
+CUST-2815,37.0,Male,Visakhapatnam,Business,1226300.0,26,44770.0,6,Groceries,Basic,2023-05-11
+CUST-1121,27.0,Male,Bengaluru,Self-employed,784200.0,56,69770.0,9,Electronics,Silver,2024-04-12
+CUST-1611,38.0,Female,Hyderabad,Homemaker,368300.0,57,28610.0,11,Groceries,Basic,2024-03-25
+CUST-2554,22.0,Male,Delhi,Student,119900.0,20,2290.0,3,Electronics,Basic,2024-11-06
+CUST-2852,34.0,Female,Visakhapatnam,Salaried,541900.0,44,42160.0,5,Home & Kitchen,Basic,2023-04-24
+CUST-2171,40.0,Male,Vijayawada,Business,721600.0,48,46580.0,6,Home & Kitchen,Basic,2022-09-15
+CUST-1488,19.0,Male,Bengaluru,Student,125200.0,19,3400.0,7,Electronics,Basic,2022-09-22
+CUST-2933,19.0,female ,Hyderabad,Salaried,381200.0,46,26910.0,4,Fashion,Basic,2021-10-18
+CUST-2716,35.0,Male,CHENNAI ,Salaried,535700.0,50,46230.0,11,Electronics,Basic,2023-02-18
+CUST-2483,28.0,Female,Hyderabad,Business,1299500.0,58,108980.0,7,Home & Kitchen,Silver,2023-05-28
+CUST-2023,22.0,Other,Hyderabad,Student,144900.0,14,3360.0,2,Fashion,Basic,2022-11-12
+CUST-1822,35.0,Female,Delhi,Salaried,,57,42990.0,5,Electronics,Basic,2023-07-06
+CUST-1616,33.0,female ,HYDERABAD ,Business,1263700.0,79,145340.0,15,Home & Kitchen,Gold,2021-06-27
+CUST-1222,18.0,Male,BENGALURU ,Student,,49,10650.0,5,Electronics,Basic,2022-11-28
+CUST-2077,18.0,Female,Visakhapatnam,Student,153000.0,43,11840.0,9,Fashion,Basic,2024-10-26
+CUST-2357,44.0,Female,Hyderabad,Salaried,1368900.0,56,120570.0,8,Health & Beauty,Gold,2022-10-07
+CUST-2190,41.0,Male,Mumbai,Self-employed,,71,68910.0,11,Groceries,Silver,2025-03-27
+CUST-2598,31.0,Male,Bengaluru,Salaried,849900.0,91,137150.0,16,Groceries,Gold,2023-08-24
+CUST-2259,20.0,M,Visakhapatnam,Salaried,808300.0,53,75690.0,6,Electronics,Silver,2024-06-19
+CUST-2508,64.0,Female,Chennai,Retired,451200.0,58,29550.0,6,Home & Kitchen,Basic,2024-11-13
+CUST-1772,50.0,Female,Visakhapatnam,Self-employed,1507300.0,80,185920.0,8,Electronics,Gold,2022-07-09
+CUST-1626,44.0,Female,Chennai,Business,1256300.0,37,108290.0,4,Electronics,Silver,2021-05-17
+CUST-1780,42.0,M,Mumbai,Salaried,502400.0,54,38840.0,9,Home & Kitchen,Basic,2022-03-27
+CUST-2985,39.0,Female,Bengaluru,Salaried,652400.0,55,64620.0,8,Health & Beauty,Silver,2023-03-09
+CUST-2589,42.0,female ,Chennai,Homemaker,413500.0,30,24600.0,6,Electronics,Basic,2021-06-17
+CUST-2924,42.0,Female,Delhi,Business,1356300.0,68,187420.0,13,Health & Beauty,Gold,2025-07-14
+CUST-2302,28.0,Male,Mumbai,Business,1197300.0,55,157030.0,9,Groceries,Gold,2022-07-19
+CUST-2290,21.0,Male,Delhi,Salaried,479300.0,21,20730.0,4,Health & Beauty,Basic,2024-03-24
+CUST-2468,60.0,M,Hyderabad,Salaried,,40,42970.0,11,Health & Beauty,Basic,2022-11-27
+CUST-1016,19.0,Male,Hyderabad,Student,97900.0,26,6370.0,5,Groceries,Basic,2025-05-30
+CUST-2580,18.0,Female,Bengaluru,Salaried,451700.0,19,11330.0,6,Fashion,Basic,2023-09-01
+CUST-1971,45.0,Male,Visakhapatnam,Self-employed,839500.0,44,46220.0,7,Groceries,Basic,2025-11-28
+CUST-2254,47.0,Male,Hyderabad,Salaried,761600.0,70,68580.0,9,Home & Kitchen,Silver,2023-06-08
+CUST-2547,24.0,Female,Visakhapatnam,Salaried,686400.0,76,75750.0,12,Fashion,Silver,2022-08-22
+CUST-1631,49.0,Female,Hyderabad,Self-employed,987200.0,60,136240.0,9,Fashion,Gold,2025-05-21
+CUST-1422,30.0,Male,Bengaluru,Self-employed,439800.0,45,26260.0,11,Groceries,Basic,2021-09-11
+CUST-2093,27.0,Male,Hyderabad,Business,1808000.0,72,238540.0,6,Electronics,Gold,2023-07-20
+CUST-2322,37.0,Male,Chennai,Homemaker,281900.0,46,27770.0,12,Electronics,Basic,2023-10-17
+CUST-2178,30.0,Male,Vijayawada,Homemaker,376100.0,30,18270.0,5,Fashion,Basic,2023-09-24
+CUST-2569,33.0,Female,Hyderabad,Self-employed,744600.0,48,65090.0,9,Groceries,Silver,2022-11-16
+CUST-2576,41.0,Male,Chennai,Business,831400.0,50,58570.0,6,Electronics,Basic,2021-02-27
+CUST-1315,,Female,Chennai,Homemaker,251300.0,35,16430.0,6,Fashion,Basic,2021-07-25
+CUST-1560,27.0,Female,VISAKHAPATNAM ,Salaried,407700.0,49,25590.0,12,Home & Kitchen,Basic,2021-01-17
+CUST-2002,29.0,Female,Chennai,Business,1646400.0,77,245690.0,6,Groceries,Gold,2024-11-01
+CUST-2008,30.0,Female,Hyderabad,Salaried,602200.0,48,52400.0,6,Home & Kitchen,Basic,2025-10-21
+CUST-1365,38.0,Male,Hyderabad,Homemaker,190300.0,42,13380.0,5,Electronics,Basic,2022-01-08
+CUST-2028,41.0,Female,Vijayawada,Self-employed,619500.0,29,36650.0,9,Electronics,Basic,2021-07-11
+CUST-1376,36.0,Male,Hyderabad,Business,1300200.0,71,141780.0,10,Home & Kitchen,Gold,2021-05-18
+CUST-2611,46.0,M,Delhi,Business,2058800.0,57,187030.0,8,Electronics,Gold,2024-04-14
+CUST-2533,67.0,Male,Hyderabad,Salaried,1438700.0,59,118690.0,14,Health & Beauty,Gold,2023-04-22
+CUST-1663,47.0,M,Hyderabad,Business,1034900.0,72,135140.0,9,Home & Kitchen,Gold,2023-10-12
+CUST-1377,25.0,Female,Visakhapatnam,Self-employed,830800.0,39,58950.0,8,Fashion,Basic,2023-12-14
+CUST-1372,30.0,female ,HYDERABAD ,Salaried,833100.0,53,61530.0,4,Electronics,Basic,2022-09-19
+CUST-2937,26.0,Male,Visakhapatnam,Homemaker,199300.0,1,1000.0,2,Fashion,Basic,2025-07-15
+CUST-1998,39.0,Female,Chennai,Homemaker,228700.0,31,9820.0,9,Groceries,Basic,2025-09-07
+CUST-2861,28.0,Female,Chennai,Salaried,623600.0,61,66660.0,6,Electronics,Silver,2024-05-12
+CUST-2203,30.0,Male,Delhi,Salaried,898400.0,52,60120.0,8,Electronics,Basic,2023-12-05
+CUST-1677,,female ,Visakhapatnam,Salaried,377800.0,47,18230.0,6,Fashion,Basic,2021-08-19
+CUST-2578,26.0,Male,Bengaluru,Salaried,732700.0,60,48600.0,10,Home & Kitchen,Basic,2022-11-04
+CUST-1976,31.0,Female,Hyderabad,Salaried,625800.0,51,70060.0,9,Groceries,Silver,2022-09-19
+CUST-2263,43.0,Male,Bengaluru,Self-employed,688100.0,60,61600.0,14,Health & Beauty,Basic,2023-05-01
+CUST-1714,42.0,Male,Mumbai,Business,1589400.0,55,150640.0,10,Health & Beauty,Gold,2023-01-28
+CUST-1079,51.0,Male,Hyderabad,Salaried,1154300.0,48,94280.0,6,Groceries,Silver,2025-05-01
+CUST-2147,36.0,Female,Bengaluru,Business,1759700.0,79,228650.0,18,Home & Kitchen,Gold,2023-05-07
+CUST-1864,33.0,Male,Vijayawada,Salaried,588500.0,41,41590.0,9,Groceries,Basic,2025-08-03
+CUST-2768,25.0,Female,Bengaluru,Salaried,477800.0,65,52470.0,10,Electronics,Basic,2022-04-15
+CUST-1568,45.0,Male,Delhi,Salaried,931000.0,68,133700.0,8,Home & Kitchen,Gold,2023-04-19
+CUST-2545,29.0,Other,Mumbai,Salaried,521500.0,72,76480.0,18,Home & Kitchen,Silver,2022-02-16
+CUST-1426,38.0,Female,Hyderabad,Homemaker,543600.0,43,38860.0,6,Groceries,Basic,2023-08-27
+CUST-1013,24.0,Male,Hyderabad,Homemaker,291300.0,32,15900.0,6,Groceries,Basic,2025-03-23
+CUST-2515,27.0,Female,Bengaluru,Salaried,484400.0,50,31760.0,8,Groceries,Basic,2025-11-03
+CUST-2324,50.0,Male,Visakhapatnam,Self-employed,884500.0,46,58890.0,8,Electronics,Basic,2022-05-21
+CUST-1449,40.0,Male,Hyderabad,Self-employed,456700.0,40,29000.0,6,Electronics,Basic,2025-03-12
+CUST-1375,59.0,Male,Bengaluru,Business,984200.0,41,51640.0,9,Fashion,Basic,2022-01-13
+CUST-2342,26.0,Male,Hyderabad,Salaried,735900.0,66,57380.0,14,Groceries,Basic,2025-05-14
+CUST-1124,22.0,Other,Vijayawada,Salaried,341200.0,19,11950.0,2,Fashion,Basic,2024-03-22
+CUST-2006,45.0,Male,Visakhapatnam,Salaried,455600.0,32,20190.0,6,Home & Kitchen,Basic,2025-06-12
+CUST-2922,57.0,Male,Chennai,Retired,529300.0,49,46470.0,8,Groceries,Basic,2024-06-22
+CUST-2053,22.0,Male,Hyderabad,Salaried,644900.0,43,50890.0,10,Health & Beauty,Basic,2021-06-13
+CUST-1615,18.0,Male,Hyderabad,Student,163200.0,50,14150.0,3,Groceries,Basic,2023-09-11
+CUST-2477,23.0,Female,Hyderabad,Student,79800.0,38,4040.0,6,Health & Beauty,Basic,2024-11-05
+CUST-2164,18.0,M,Mumbai,Student,108400.0,28,3930.0,6,Fashion,Basic,2021-01-24
+CUST-1081,31.0,Female,Chennai,Salaried,479900.0,36,34460.0,9,Groceries,Basic,2025-08-27
+CUST-2995,18.0,female ,VIJAYAWADA ,Salaried,581700.0,33,36920.0,10,Health & Beauty,Basic,2023-01-30
+CUST-1516,55.0,Male,Bengaluru,Homemaker,437700.0,56,26520.0,10,Fashion,Basic,2021-07-25
+CUST-1212,18.0,Female,Delhi,Student,124300.0,28,5820.0,6,Health & Beauty,Basic,2021-01-05
+CUST-1071,18.0,Female,Hyderabad,Student,144500.0,32,8570.0,4,Health & Beauty,Basic,2022-12-04
+CUST-1967,33.0,female ,Bengaluru,Homemaker,326400.0,1,1000.0,3,Health & Beauty,Basic,2025-01-06
+CUST-1020,18.0,Female,Mumbai,Self-employed,520100.0,53,56050.0,8,Electronics,Basic,2025-10-19
+CUST-1083,3.0,Female,Delhi,Salaried,,63,80630.0,4,Groceries,Silver,2024-06-20
+CUST-1191,44.0,Female,Hyderabad,Homemaker,294000.0,45,16700.0,9,Fashion,Basic,2022-10-03
+CUST-2993,64.0,Male,Bengaluru,Homemaker,251900.0,31,10290.0,10,Groceries,Basic,2022-03-09
+CUST-2817,59.0,Male,VISAKHAPATNAM ,Homemaker,275200.0,43,17480.0,6,Groceries,Basic,2024-01-06
+CUST-1744,54.0,Male,Hyderabad,Salaried,563900.0,71,90790.0,14,Home & Kitchen,Silver,2023-02-15
+CUST-1636,32.0,Female,Visakhapatnam,Salaried,615400.0,66,59150.0,5,Home & Kitchen,Basic,2021-11-28
+CUST-1892,34.0,Female,Vijayawada,Salaried,729800.0,69,80880.0,6,Health & Beauty,Silver,2022-06-28
+CUST-1409,18.0,Male,Delhi,Student,138300.0,46,13600.0,9,Electronics,Basic,2025-02-25
+CUST-2042,53.0,Female,Mumbai,Salaried,658000.0,43,30960.0,12,Home & Kitchen,Basic,2022-08-10
+CUST-1393,18.0,M,Chennai,Student,168700.0,15,3450.0,6,Groceries,Basic,2024-07-16
+CUST-1989,,Female,Mumbai,Salaried,476800.0,66,58860.0,11,Health & Beauty,Basic,2021-01-20
+CUST-2111,21.0,Male,Mumbai,Salaried,735200.0,69,85990.0,16,Groceries,Silver,2024-04-15
+CUST-2537,33.0,Male,Visakhapatnam,Self-employed,1232200.0,83,221690.0,13,Electronics,Gold,2023-08-03
+CUST-1096,20.0,Female,Visakhapatnam,Student,199900.0,25,8850.0,2,Fashion,Basic,2024-04-12
+CUST-1675,18.0,Male,VIJAYAWADA ,Student,139600.0,30,7120.0,4,Health & Beauty,Basic,2022-11-01
+CUST-2003,56.0,Male,Hyderabad,Retired,416900.0,41,20320.0,3,Home & Kitchen,Basic,2022-10-14
+CUST-2220,21.0,female ,Delhi,Student,109900.0,15,2850.0,3,Fashion,Basic,2024-02-18
+CUST-2950,35.0,Female,Visakhapatnam,Student,157500.0,27,7170.0,5,Fashion,Basic,2024-12-05
+CUST-1962,18.0,Female,Visakhapatnam,Student,149500.0,51,13910.0,9,Electronics,Basic,2025-12-06
+CUST-2916,38.0,Female,Delhi,Business,840400.0,45,51130.0,7,Groceries,Basic,2023-08-24
+CUST-1170,26.0,Male,Vijayawada,Salaried,879600.0,77,112980.0,13,Electronics,Silver,2022-09-05
+CUST-2559,50.0,Male,Mumbai,Salaried,1365300.0,72,144500.0,14,Home & Kitchen,Gold,2021-09-06
+CUST-1183,31.0,Female,Hyderabad,Self-employed,1239800.0,62,160240.0,8,Home & Kitchen,Gold,2021-11-05
+CUST-2226,30.0,Female,Hyderabad,Salaried,1053700.0,54,83200.0,10,Fashion,Silver,2025-04-05
+CUST-1097,38.0,Male,VIJAYAWADA ,Homemaker,259400.0,53,19970.0,10,Groceries,Basic,2023-08-28
+CUST-2659,18.0,Female,Mumbai,Student,130700.0,16,3380.0,5,Fashion,Basic,2022-02-17
+CUST-2084,37.0,Female,Hyderabad,Business,1350100.0,54,97850.0,7,Electronics,Silver,2025-10-06
+CUST-2487,45.0,Male,Chennai,Salaried,643100.0,51,47610.0,13,Health & Beauty,Basic,2024-12-05
+CUST-2806,36.0,Female,Hyderabad,Salaried,548800.0,38,27440.0,6,Fashion,Basic,2021-08-25
+CUST-1942,27.0,Male,Vijayawada,Salaried,754600.0,90,113150.0,8,Fashion,Silver,2021-03-10
+CUST-1964,41.0,Male,Vijayawada,Business,1026900.0,41,90660.0,4,Groceries,Silver,2022-01-31
+CUST-1267,46.0,M,VIJAYAWADA ,Self-employed,499700.0,65,54030.0,9,Health & Beauty,Basic,2024-01-26
+CUST-1102,36.0,female ,Vijayawada,Salaried,,70,61650.0,7,Groceries,Basic,2023-06-12
+CUST-1794,26.0,Male,Bengaluru,Salaried,1083600.0,72,138260.0,11,Electronics,Gold,2022-09-25
+CUST-1790,37.0,Female,Hyderabad,Self-employed,829000.0,26,35740.0,4,Fashion,Basic,2023-12-24
+CUST-1665,56.0,Male,Mumbai,Retired,436200.0,55,38660.0,8,Health & Beauty,Basic,2025-03-14
+CUST-2085,32.0,Male,Bengaluru,Salaried,822300.0,81,101840.0,16,Electronics,Silver,2022-03-23
+CUST-2968,18.0,Female,Delhi,Student,90800.0,34,3850.0,8,Electronics,Basic,2021-03-02
+CUST-2606,20.0,Male,Chennai,Student,127400.0,19,5070.0,3,Groceries,Basic,2022-04-26
+CUST-2535,45.0,Male,Bengaluru,Self-employed,545400.0,29,23720.0,5,Health & Beauty,Basic,2023-10-29
+CUST-1431,28.0,Female,MUMBAI ,Self-employed,504300.0,60,49200.0,6,Fashion,Basic,2021-05-21
+CUST-1633,50.0,Female,Vijayawada,Homemaker,337600.0,76,55380.0,15,Home & Kitchen,Basic,2023-02-08
+CUST-1773,18.0,Female,Mumbai,Self-employed,575700.0,38,29490.0,13,Fashion,Basic,2023-06-26
+CUST-2227,27.0,Male,Bengaluru,Salaried,500200.0,62,44650.0,7,Groceries,Basic,2021-06-09
+CUST-2830,18.0,Male,VISAKHAPATNAM ,Salaried,643300.0,69,84850.0,13,Health & Beauty,Silver,2023-05-06
+CUST-2106,32.0,Female,Chennai,Student,182200.0,57,13010.0,12,Groceries,Basic,2024-09-30
+CUST-1997,30.0,Female,Mumbai,Salaried,998300.0,55,64200.0,16,Fashion,Silver,2024-09-10
+CUST-1235,19.0,Male,Chennai,Student,263500.0,36,15540.0,6,Electronics,Basic,2024-11-21
+CUST-2311,43.0,Male,Hyderabad,Business,1180900.0,62,98550.0,5,Fashion,Silver,2022-03-24
+CUST-1763,22.0,Male,Hyderabad,Student,192400.0,53,14550.0,8,Electronics,Basic,2025-02-07
+CUST-2154,33.0,Male,Chennai,Salaried,558700.0,38,38450.0,6,Home & Kitchen,Basic,2025-01-02
+CUST-2526,42.0,Male,Bengaluru,Business,1406000.0,79,139750.0,14,Electronics,Gold,2021-10-24
+CUST-2021,18.0,Male,Bengaluru,Self-employed,545900.0,61,43510.0,11,Fashion,Basic,2022-02-03
+CUST-2406,32.0,Male,HYDERABAD ,Salaried,588800.0,68,74600.0,7,Home & Kitchen,Silver,2025-07-12
+CUST-1154,30.0,Female,Visakhapatnam,Salaried,675800.0,75,71450.0,12,Groceries,Silver,2024-11-13
+CUST-2161,46.0,Female,Mumbai,Salaried,467500.0,26,20150.0,6,Groceries,Basic,2021-01-10
+CUST-1724,37.0,Male,Bengaluru,Business,1157600.0,59,91060.0,14,Electronics,Silver,2022-02-06
+CUST-2691,29.0,Male,Vijayawada,Homemaker,514400.0,25,26180.0,5,Electronics,Basic,2024-09-04
+CUST-2775,35.0,Male,Visakhapatnam,Salaried,495200.0,31,24810.0,6,Electronics,Basic,2021-03-12
+CUST-1176,49.0,female ,Visakhapatnam,Salaried,811900.0,60,64170.0,15,Home & Kitchen,Silver,2025-08-26
+CUST-2902,32.0,Female,VISAKHAPATNAM ,Salaried,833100.0,45,46440.0,3,Health & Beauty,Basic,2025-07-01
+CUST-2184,33.0,Male,Hyderabad,Business,900100.0,72,129170.0,14,Home & Kitchen,Gold,2021-08-02
+CUST-2807,50.0,Male,MUMBAI ,Salaried,788400.0,32,46770.0,10,Home & Kitchen,Basic,2022-06-05
+CUST-1654,26.0,Female,Vijayawada,Salaried,599700.0,73,79770.0,11,Electronics,Silver,2022-03-01
+CUST-1669,33.0,Male,Vijayawada,Business,2087800.0,98,359350.0,8,Electronics,Gold,2024-07-17
+CUST-1983,39.0,Female,Mumbai,Salaried,796200.0,78,83590.0,15,Fashion,Silver,2024-05-30
+CUST-2416,31.0,female ,Vijayawada,Business,1242500.0,56,130500.0,6,Fashion,Gold,2024-05-14
+CUST-1614,42.0,Female,Bengaluru,Business,1265100.0,100,238440.0,14,Home & Kitchen,Gold,2022-04-12
+CUST-2602,34.0,Female,Delhi,Salaried,617500.0,57,49060.0,9,Groceries,Basic,2022-07-19
+CUST-1674,18.0,Male,Bengaluru,Salaried,568000.0,74,47750.0,9,Electronics,Basic,2024-05-18
+CUST-2030,37.0,Male,Hyderabad,Salaried,793100.0,76,91470.0,8,Fashion,Silver,2021-01-31
+CUST-1451,41.0,Female,Delhi,Salaried,708500.0,63,74290.0,9,Fashion,Silver,2021-11-29
+CUST-2740,25.0,Male,Mumbai,Salaried,626900.0,36,31860.0,7,Home & Kitchen,Basic,2022-10-10
+CUST-2031,30.0,Male,Vijayawada,Homemaker,463100.0,31,18540.0,5,Electronics,Basic,2021-04-29
+CUST-2074,26.0,Female,Bengaluru,Salaried,398000.0,16,8650.0,2,Health & Beauty,Basic,2023-12-26
+CUST-1841,29.0,Male,Hyderabad,Salaried,513700.0,76,50790.0,13,Groceries,Basic,2021-01-14
+CUST-2476,33.0,Male,Hyderabad,Business,1636100.0,57,133470.0,5,Home & Kitchen,Gold,2021-11-05
+CUST-2857,38.0,female ,Vijayawada,Homemaker,256000.0,48,22420.0,2,Health & Beauty,Basic,2022-10-04
+CUST-1532,37.0,Female,Chennai,Salaried,1061800.0,58,123630.0,8,Electronics,Gold,2021-11-21
+CUST-2625,39.0,Female,Delhi,Business,637100.0,45,56360.0,9,Groceries,Basic,2024-05-05
+CUST-1190,19.0,Male,Bengaluru,Self-employed,,62,68520.0,10,Electronics,Silver,2021-06-12
+CUST-2660,44.0,Female,Visakhapatnam,Salaried,717400.0,48,46820.0,13,Home & Kitchen,Basic,2025-04-20
+CUST-2875,23.0,Male,Chennai,Student,102200.0,23,4160.0,5,Electronics,Basic,2024-10-28
+CUST-1437,44.0,Female,Visakhapatnam,Business,966800.0,83,95610.0,9,Health & Beauty,Silver,2025-03-05
+CUST-1562,41.0,Male,Bengaluru,Business,726600.0,43,52480.0,9,Home & Kitchen,Basic,2023-03-24
+CUST-1658,35.0,Female,Mumbai,Self-employed,509500.0,43,38380.0,6,Health & Beauty,Basic,2025-10-21
+CUST-2133,18.0,Female,Bengaluru,Student,99700.0,37,6050.0,6,Health & Beauty,Basic,2024-08-31
+CUST-1403,45.0,Female,Vijayawada,Homemaker,234000.0,55,30470.0,6,Health & Beauty,Basic,2025-12-09
+CUST-2473,49.0,Female,Hyderabad,Homemaker,389600.0,43,20100.0,5,Health & Beauty,Basic,2023-07-20
+CUST-1028,33.0,Male,Bengaluru,Business,1084600.0,100,134420.0,16,Fashion,Gold,2021-09-10
+CUST-2658,31.0,Other,Chennai,Salaried,408100.0,41,30600.0,10,Fashion,Basic,2025-11-19
+CUST-1396,36.0,Male,Delhi,Salaried,619800.0,78,68010.0,11,Electronics,Silver,2024-01-06
+CUST-1755,33.0,Male,Bengaluru,Business,1247100.0,87,185330.0,12,Groceries,Gold,2023-03-03
+CUST-1730,21.0,Male,Vijayawada,Student,106100.0,22,2780.0,9,Electronics,Basic,2024-04-11
+CUST-2188,28.0,Male,Hyderabad,Student,126000.0,1,1000.0,3,Fashion,Basic,2025-08-28
+CUST-1300,51.0,Female,Hyderabad,Salaried,744900.0,73,68400.0,9,Health & Beauty,Silver,2025-09-23
+CUST-2011,35.0,Male,DELHI ,Salaried,1065900.0,57,168910.0,7,Electronics,Gold,2025-03-15
+CUST-1591,26.0,Female,Mumbai,Salaried,645600.0,35,44940.0,4,Fashion,Basic,2025-06-19
+CUST-2334,23.0,Male,Vijayawada,Student,86400.0,37,6880.0,6,Health & Beauty,Basic,2024-12-02
+CUST-1775,28.0,Female,Bengaluru,Student,151400.0,45,9330.0,3,Electronics,Basic,2022-09-16
+CUST-2228,30.0,Male,Mumbai,Student,101100.0,21,3460.0,6,Health & Beauty,Basic,2022-10-28
+CUST-2692,21.0,Female,Hyderabad,Student,96200.0,33,6490.0,5,Electronics,Basic,2021-08-14
+CUST-2376,28.0,Female,Hyderabad,Salaried,655200.0,66,52190.0,14,Groceries,Basic,2024-07-07
+CUST-1629,33.0,M,Hyderabad,Self-employed,733100.0,72,113350.0,10,Groceries,Silver,2025-03-30
+CUST-2417,19.0,Male,Mumbai,Student,286900.0,73,26150.0,6,Electronics,Basic,2025-09-16
+CUST-1049,56.0,Female,Bengaluru,Retired,341700.0,39,26220.0,6,Home & Kitchen,Basic,2023-04-22
+CUST-2630,27.0,Female,Visakhapatnam,Student,154400.0,48,17650.0,13,Home & Kitchen,Basic,2022-12-22
+CUST-1814,19.0,Male,Vijayawada,Salaried,628800.0,36,32070.0,8,Electronics,Basic,2024-03-13
+CUST-1469,38.0,female ,Bengaluru,Self-employed,563500.0,71,55670.0,13,Electronics,Basic,2021-09-29
+CUST-1891,21.0,Female,Visakhapatnam,Self-employed,,62,66370.0,9,Fashion,Silver,2022-06-07
+CUST-1759,33.0,Female,Hyderabad,Salaried,500700.0,50,40920.0,4,Fashion,Basic,2023-09-04
+CUST-2235,41.0,Female,Vijayawada,Salaried,699900.0,35,35010.0,9,Groceries,Basic,2024-12-25
+CUST-2451,50.0,Male,Hyderabad,Self-employed,568900.0,37,36810.0,4,Groceries,Basic,2022-10-28
+CUST-1548,35.0,Male,Hyderabad,Homemaker,243200.0,9,4450.0,6,Home & Kitchen,Basic,2022-08-04
+CUST-1072,29.0,Female,HYDERABAD ,Homemaker,209500.0,37,12080.0,9,Groceries,Basic,2024-09-03
+CUST-1590,45.0,Female,Visakhapatnam,Self-employed,1257300.0,58,140990.0,8,Groceries,Gold,2023-07-01
+CUST-1187,41.0,Female,MUMBAI ,Homemaker,492000.0,35,21010.0,7,Home & Kitchen,Basic,2023-12-28
+CUST-1105,27.0,Female,Hyderabad,Salaried,623400.0,32,29810.0,4,Fashion,Basic,2023-08-08
+CUST-1742,18.0,Male,Chennai,Student,128700.0,57,12970.0,5,Electronics,Basic,2025-11-24
+CUST-1807,39.0,Male,Delhi,Salaried,790000.0,47,80170.0,8,Electronics,Silver,2025-06-18
+CUST-2292,52.0,Male,Visakhapatnam,Salaried,476200.0,41,30940.0,8,Home & Kitchen,Basic,2021-08-23
+CUST-1793,18.0,Female,Chennai,Salaried,411400.0,50,31560.0,8,Health & Beauty,Basic,2023-09-01
+CUST-2800,41.0,M,Visakhapatnam,Homemaker,403200.0,60,32920.0,12,Electronics,Basic,2022-12-14
+CUST-1910,33.0,Female,Visakhapatnam,Self-employed,585700.0,61,56920.0,4,Groceries,Basic,2023-07-10
+CUST-2418,35.0,Male,HYDERABAD ,Salaried,1038900.0,49,78280.0,6,Electronics,Silver,2024-06-25
+CUST-1547,28.0,M,Mumbai,Homemaker,343500.0,27,15350.0,3,Fashion,Basic,2021-01-21
+CUST-1467,26.0,Male,Chennai,Salaried,380200.0,40,22400.0,10,Electronics,Basic,2024-10-17
+CUST-2590,30.0,Male,Hyderabad,Salaried,489700.0,60,46570.0,7,Health & Beauty,Basic,2025-01-26
+CUST-2811,46.0,Male,VIJAYAWADA ,Salaried,591000.0,43,46690.0,7,Electronics,Basic,2025-01-19
+CUST-2152,35.0,Male,Chennai,Salaried,431600.0,38,20590.0,8,Home & Kitchen,Basic,2022-03-04
+CUST-1907,51.0,Female,Visakhapatnam,Salaried,600000.0,69,82860.0,13,Health & Beauty,Silver,2022-07-06
+CUST-1361,55.0,Male,Chennai,Salaried,942500.0,33,51380.0,4,Groceries,Basic,2022-02-08
+CUST-2094,43.0,Female,Hyderabad,Salaried,1523000.0,100,277920.0,16,Health & Beauty,Gold,2021-08-21
+CUST-1765,44.0,Female,Chennai,Homemaker,309600.0,39,31890.0,3,Electronics,Basic,2025-03-07
+CUST-1040,35.0,Female,Mumbai,Salaried,995000.0,51,58190.0,11,Groceries,Basic,2021-07-09
+CUST-1833,21.0,Male,Chennai,Self-employed,370700.0,38,17630.0,9,Fashion,Basic,2024-01-18
+CUST-1602,33.0,Female,Bengaluru,Homemaker,268300.0,45,11570.0,6,Electronics,Basic,2024-12-08
+CUST-1789,38.0,Male,Vijayawada,Homemaker,260300.0,18,7140.0,5,Fashion,Basic,2023-10-20
+CUST-2456,63.0,Female,Vijayawada,Retired,624700.0,58,54530.0,10,Electronics,Basic,2022-01-07
+CUST-2548,44.0,Female,Bengaluru,Salaried,732100.0,37,47330.0,7,Health & Beauty,Basic,2022-11-27
+CUST-1938,47.0,Female,Delhi,Salaried,546400.0,36,27900.0,8,Health & Beauty,Basic,2024-02-06
+CUST-1328,39.0,Female,Chennai,Salaried,974700.0,60,84770.0,3,Fashion,Silver,2022-11-23
+CUST-2587,34.0,Male,Bengaluru,Self-employed,959800.0,56,105770.0,12,Electronics,Silver,2022-11-21
+CUST-2718,31.0,M,Visakhapatnam,Salaried,782100.0,66,71510.0,11,Health & Beauty,Silver,2025-04-26
+CUST-2873,36.0,Female,Hyderabad,Self-employed,483900.0,43,42190.0,14,Fashion,Basic,2022-04-03
+CUST-1685,23.0,Male,Hyderabad,Salaried,593000.0,29,29560.0,5,Electronics,Basic,2024-01-13
+CUST-1101,24.0,female ,Delhi,Salaried,397000.0,33,29680.0,7,Health & Beauty,Basic,2024-08-07
+CUST-2091,36.0,female ,Vijayawada,Business,1144100.0,31,51420.0,10,Fashion,Basic,2021-04-25
+CUST-1982,34.0,female ,Delhi,Salaried,502600.0,25,16250.0,5,Electronics,Basic,2022-01-21
+CUST-1453,22.0,female ,Chennai,Student,88100.0,12,1650.0,6,Health & Beauty,Basic,2025-09-18
+CUST-1014,34.0,Female,Hyderabad,Salaried,596000.0,82,57210.0,13,Home & Kitchen,Basic,2021-10-17
+CUST-2300,35.0,Female,Chennai,Salaried,621500.0,61,71310.0,8,Home & Kitchen,Silver,2023-12-11
+CUST-2057,25.0,Male,Vijayawada,Self-employed,593500.0,53,46000.0,11,Electronics,Basic,2025-04-06
+CUST-2320,51.0,female ,Mumbai,Business,1242600.0,88,160730.0,8,Electronics,Gold,2025-04-24
+CUST-2752,24.0,female ,Bengaluru,Salaried,644100.0,56,59540.0,5,Health & Beauty,Basic,2023-07-23
+CUST-2847,31.0,M,Chennai,Salaried,727300.0,32,27680.0,8,Groceries,Basic,2025-10-28
+CUST-1523,23.0,Female,Bengaluru,Student,102400.0,30,4600.0,5,Groceries,Basic,2024-01-09
+CUST-2238,37.0,Female,Vijayawada,Business,662000.0,54,50860.0,12,Home & Kitchen,Basic,2021-12-20
+CUST-1258,35.0,M,HYDERABAD ,Student,141700.0,46,14110.0,7,Electronics,Basic,2022-06-30
+CUST-2072,44.0,Male,Hyderabad,Salaried,715500.0,45,49530.0,3,Health & Beauty,Basic,2024-02-24
+CUST-1143,25.0,Male,Bengaluru,Homemaker,465300.0,62,43840.0,7,Electronics,Basic,2024-01-17
+CUST-1909,46.0,Male,CHENNAI ,Salaried,1065000.0,65,112500.0,10,Home & Kitchen,Silver,2021-02-06
+CUST-1762,42.0,Male,DELHI ,Salaried,1268800.0,46,65090.0,5,Home & Kitchen,Silver,2022-12-31
+CUST-1318,25.0,Female,Mumbai,Salaried,535900.0,72,55110.0,11,Fashion,Basic,2025-12-22
+CUST-1513,33.0,Male,Mumbai,Salaried,908500.0,55,61800.0,6,Electronics,Basic,2024-05-23
+CUST-1302,33.0,female ,Mumbai,Business,1138000.0,51,90880.0,9,Fashion,Silver,2022-10-18
+CUST-2650,57.0,M,Delhi,Retired,655500.0,41,40910.0,7,Health & Beauty,Basic,2021-07-06
+CUST-2700,24.0,Female,Bengaluru,Salaried,1129600.0,75,151850.0,8,Electronics,Gold,2023-04-21
+CUST-1055,42.0,Male,HYDERABAD ,Salaried,675500.0,70,66870.0,4,Electronics,Silver,2023-10-21
+CUST-1968,39.0,Male,Visakhapatnam,Self-employed,680300.0,71,81010.0,5,Fashion,Silver,2023-01-01
+CUST-2769,45.0,Female,Mumbai,Homemaker,279100.0,73,31280.0,10,Groceries,Basic,2024-12-04
+CUST-2276,42.0,Male,Chennai,Self-employed,839400.0,57,77080.0,14,Fashion,Silver,2023-05-03
+CUST-2327,32.0,female ,Bengaluru,Salaried,409900.0,46,26570.0,6,Health & Beauty,Basic,2024-08-25
+CUST-1263,36.0,Female,Hyderabad,Business,1042800.0,92,141880.0,14,Health & Beauty,Gold,2023-02-22
+CUST-2295,40.0,Male,Delhi,Self-employed,519600.0,57,51470.0,8,Home & Kitchen,Basic,2021-09-22
+CUST-1824,40.0,female ,DELHI ,Salaried,629400.0,84,81410.0,10,Electronics,Silver,2022-05-27
+CUST-2395,24.0,Female,Hyderabad,Salaried,509100.0,28,24830.0,4,Health & Beauty,Basic,2024-07-05
+CUST-1023,37.0,Male,Hyderabad,Homemaker,404000.0,47,24650.0,7,Groceries,Basic,2021-08-19
+CUST-1656,37.0,Female,Visakhapatnam,Homemaker,331100.0,11,6150.0,1,Groceries,Basic,2023-04-04
+CUST-1627,56.0,Female,Vijayawada,Business,1167100.0,85,212140.0,15,Fashion,Gold,2022-04-04
+CUST-1871,35.0,Female,HYDERABAD ,Salaried,660000.0,67,70410.0,9,Groceries,Silver,2021-02-20
+CUST-1374,41.0,Male,Visakhapatnam,Salaried,866200.0,64,109640.0,9,Electronics,Silver,2024-01-30
+CUST-2237,33.0,Female,Hyderabad,Homemaker,312300.0,35,17060.0,8,Fashion,Basic,2022-05-26
+CUST-1274,29.0,female ,Chennai,Self-employed,576800.0,62,56070.0,14,Fashion,Basic,2022-06-22
+CUST-2349,18.0,M,Hyderabad,Student,145200.0,29,9690.0,4,Electronics,Basic,2025-06-10
+CUST-2791,19.0,Female,Hyderabad,Student,97900.0,41,6380.0,3,Electronics,Basic,2022-01-14
+CUST-2454,27.0,Other,Vijayawada,Salaried,899300.0,51,68610.0,8,Electronics,Silver,2021-03-06
+CUST-2566,45.0,Male,Vijayawada,Homemaker,253300.0,48,21150.0,5,Groceries,Basic,2022-01-01
+CUST-2638,28.0,Female,Chennai,Salaried,524700.0,54,49770.0,10,Health & Beauty,Basic,2021-02-11
+CUST-1357,34.0,Female,Chennai,Salaried,1288900.0,64,111350.0,6,Home & Kitchen,Silver,2025-08-11
+CUST-1745,56.0,Female,Mumbai,Retired,405800.0,40,29330.0,7,Groceries,Basic,2025-05-30
+CUST-1306,40.0,Male,Vijayawada,Salaried,1094400.0,66,96690.0,9,Groceries,Silver,2022-04-16
+CUST-1483,35.0,Male,Bengaluru,Salaried,674700.0,90,103110.0,14,Groceries,Silver,2021-02-09
+CUST-2794,30.0,Female,Delhi,Salaried,583600.0,31,21080.0,5,Home & Kitchen,Basic,2023-02-20
+CUST-2773,26.0,Female,Vijayawada,Student,117000.0,15,2580.0,5,Electronics,Basic,2021-01-05
+CUST-1699,57.0,Female,Hyderabad,Retired,196600.0,18,6420.0,4,Home & Kitchen,Basic,2022-03-27
+CUST-1847,40.0,Female,Visakhapatnam,Salaried,739200.0,59,61440.0,5,Fashion,Basic,2025-05-17
+CUST-1111,40.0,Male,Bengaluru,Business,1624800.0,76,285910.0,8,Groceries,Gold,2024-02-02
+CUST-2572,34.0,Male,Vijayawada,Salaried,630500.0,55,39360.0,8,Fashion,Basic,2024-12-27
+CUST-1198,29.0,Female,Visakhapatnam,Homemaker,229400.0,70,23590.0,11,Electronics,Basic,2025-11-12
+CUST-2965,21.0,M,VISAKHAPATNAM ,Salaried,785200.0,49,62000.0,12,Electronics,Basic,2024-11-20
+CUST-1559,38.0,Female,Bengaluru,Homemaker,230100.0,58,14170.0,11,Health & Beauty,Basic,2024-05-25
+CUST-2586,41.0,Male,Vijayawada,Salaried,551400.0,57,64500.0,13,Groceries,Silver,2023-04-07
+CUST-2073,47.0,Female,VISAKHAPATNAM ,Salaried,554000.0,43,42490.0,9,Groceries,Basic,2025-08-12
+CUST-2385,48.0,Male,HYDERABAD ,Business,831700.0,56,71930.0,10,Home & Kitchen,Silver,2023-09-30
+CUST-1390,30.0,Female,Vijayawada,Salaried,628900.0,44,41150.0,4,Home & Kitchen,Basic,2022-12-13
+CUST-2388,21.0,Male,VISAKHAPATNAM ,Student,203700.0,37,10380.0,6,Groceries,Basic,2021-05-19
+CUST-2356,27.0,Female,Mumbai,Homemaker,382100.0,35,19400.0,6,Health & Beauty,Basic,2024-05-27
+CUST-2333,40.0,Male,Delhi,Homemaker,397100.0,36,19490.0,3,Home & Kitchen,Basic,2021-01-17
+CUST-1645,39.0,Male,HYDERABAD ,Business,1294600.0,73,130480.0,10,Electronics,Gold,2024-01-05
+CUST-2277,44.0,M,Visakhapatnam,Salaried,1595700.0,76,126840.0,15,Groceries,Gold,2024-03-29
+CUST-1337,24.0,Female,Hyderabad,Salaried,616700.0,55,52700.0,11,Fashion,Basic,2025-06-17
+CUST-1768,51.0,Male,Bengaluru,Self-employed,762800.0,54,78210.0,13,Groceries,Silver,2023-07-27
+CUST-2187,25.0,Male,Delhi,Business,1264600.0,59,121210.0,9,Electronics,Gold,2023-06-13
+CUST-1954,47.0,Male,Hyderabad,Salaried,586800.0,37,26880.0,6,Electronics,Basic,2022-11-29
+CUST-2682,20.0,female ,Mumbai,Student,80400.0,43,4770.0,7,Fashion,Basic,2021-01-25
+CUST-1084,32.0,M,Hyderabad,Homemaker,392000.0,13,5400.0,3,Groceries,Basic,2023-01-20
+CUST-1131,43.0,Male,Chennai,Salaried,828600.0,46,59470.0,7,Fashion,Basic,2023-05-18
+CUST-1903,32.0,Male,Delhi,Salaried,467000.0,46,37580.0,4,Groceries,Basic,2025-03-21
+CUST-2561,51.0,Male,Hyderabad,Salaried,919300.0,47,63730.0,12,Groceries,Silver,2023-11-15
+CUST-1341,40.0,Male,Hyderabad,Homemaker,392400.0,45,32330.0,5,Fashion,Basic,2023-03-30
+CUST-1888,31.0,Male,Hyderabad,Homemaker,329800.0,39,24150.0,8,Home & Kitchen,Basic,2023-03-18
+CUST-2825,27.0,Female,Chennai,Homemaker,209400.0,33,10990.0,7,Fashion,Basic,2023-03-16
+CUST-2303,34.0,Female,Bengaluru,Business,1277900.0,60,135460.0,11,Electronics,Gold,2021-09-15
+CUST-1381,21.0,Male,Delhi,Salaried,336600.0,41,23410.0,4,Electronics,Basic,2023-09-11
+CUST-2931,22.0,Male,Hyderabad,Salaried,467900.0,65,43540.0,7,Fashion,Basic,2022-01-06
+CUST-2500,21.0,Female,Bengaluru,Salaried,897900.0,50,95610.0,6,Health & Beauty,Silver,2024-02-16
+CUST-2637,47.0,Male,Hyderabad,Salaried,1129800.0,57,78190.0,14,Fashion,Silver,2022-09-01
+CUST-1078,31.0,Male,Chennai,Business,1029400.0,52,75420.0,7,Electronics,Silver,2022-10-14
+CUST-2681,18.0,female ,VISAKHAPATNAM ,Salaried,594200.0,66,63470.0,13,Fashion,Silver,2021-07-02
+CUST-1004,29.0,Other,Hyderabad,Business,1372500.0,42,154850.0,10,Electronics,Gold,2021-09-28
+CUST-1062,35.0,Male,HYDERABAD ,Student,99500.0,24,4190.0,3,Groceries,Basic,2021-06-18
+CUST-2247,46.0,Female,HYDERABAD ,Homemaker,233600.0,38,16030.0,9,Home & Kitchen,Basic,2021-01-12
+CUST-1813,36.0,Female,Visakhapatnam,Salaried,533200.0,24,21580.0,3,Fashion,Basic,2022-11-12
+CUST-1219,18.0,Male,Mumbai,Salaried,612900.0,44,49080.0,11,Electronics,Basic,2025-11-10
+CUST-2618,23.0,Male,Hyderabad,Salaried,585700.0,35,43760.0,10,Electronics,Basic,2021-07-08
+CUST-1837,23.0,Male,Bengaluru,Self-employed,632300.0,54,62900.0,4,Electronics,Silver,2021-11-11
+CUST-1307,35.0,Male,Hyderabad,Self-employed,653400.0,93,56460.0,13,Fashion,Basic,2022-10-17
+CUST-2354,56.0,Male,Hyderabad,Salaried,810700.0,60,77420.0,5,Home & Kitchen,Silver,2021-07-04
+CUST-1870,34.0,Male,Hyderabad,Student,314100.0,50,26350.0,6,Groceries,Basic,2024-06-29
+CUST-1301,40.0,Male,Bengaluru,Salaried,884100.0,70,100790.0,15,Electronics,Silver,2023-12-22
+CUST-2071,21.0,Female,Visakhapatnam,Student,102100.0,27,5800.0,3,Groceries,Basic,2023-02-02
+CUST-2730,41.0,Male,Hyderabad,Salaried,501200.0,49,46480.0,7,Health & Beauty,Basic,2021-10-23
+CUST-2153,24.0,Male,BENGALURU ,Self-employed,549700.0,80,57810.0,10,Electronics,Basic,2023-10-06
+CUST-1797,39.0,Female,Hyderabad,Business,1427500.0,84,278930.0,8,Groceries,Gold,2023-05-31
+CUST-2409,48.0,Male,Visakhapatnam,Homemaker,253800.0,37,16190.0,7,Health & Beauty,Basic,2023-10-13
+CUST-2494,23.0,M,Delhi,Salaried,654400.0,52,84840.0,10,Fashion,Silver,2025-08-23
+CUST-2846,51.0,Female,CHENNAI ,Homemaker,583200.0,36,36520.0,7,Groceries,Basic,2021-08-14
+CUST-2889,19.0,female ,Mumbai,Salaried,675800.0,39,35540.0,5,Fashion,Basic,2025-05-15
+CUST-2095,38.0,Female,Bengaluru,Self-employed,817000.0,77,98230.0,10,Electronics,Silver,2023-04-29
+CUST-2820,42.0,Female,HYDERABAD ,Self-employed,656800.0,47,65970.0,16,Health & Beauty,Silver,2022-12-23
+CUST-1692,18.0,Female,Hyderabad,Salaried,284800.0,18,7620.0,5,Groceries,Basic,2021-01-11
+CUST-2754,19.0,Female,Visakhapatnam,Student,136100.0,32,10490.0,5,Fashion,Basic,2023-06-13
+CUST-2960,22.0,Female,Chennai,Salaried,494200.0,80,63690.0,10,Electronics,Silver,2025-07-02
+CUST-2339,44.0,Male,Bengaluru,Homemaker,,23,12570.0,4,Fashion,Basic,2024-05-27
+CUST-2938,30.0,Male,BENGALURU ,Salaried,492700.0,69,53240.0,10,Groceries,Basic,2021-09-17
+CUST-1582,52.0,Male,Mumbai,Salaried,690000.0,30,31590.0,3,Groceries,Basic,2021-06-13
+CUST-1697,33.0,Female,Visakhapatnam,Salaried,439300.0,74,57840.0,12,Groceries,Basic,2021-08-30
+CUST-2707,45.0,female ,Vijayawada,Business,922400.0,86,116170.0,12,Health & Beauty,Gold,2024-05-05
+CUST-1134,48.0,Male,Bengaluru,Business,1190100.0,32,53040.0,6,Groceries,Basic,2021-08-17
+CUST-2245,36.0,Male,Hyderabad,Homemaker,354800.0,50,29850.0,9,Electronics,Basic,2021-03-15
+CUST-1733,18.0,Male,Chennai,Student,81200.0,29,4260.0,7,Electronics,Basic,2024-02-14
+CUST-1951,46.0,Female,Chennai,Salaried,855500.0,48,72990.0,5,Health & Beauty,Silver,2023-07-01
+CUST-2841,38.0,M,Hyderabad,Homemaker,380400.0,19,10360.0,6,Electronics,Basic,2021-06-20
+CUST-1916,34.0,Male,BENGALURU ,Salaried,911500.0,61,68260.0,12,Health & Beauty,Silver,2023-03-02
+CUST-2421,36.0,female ,Mumbai,Salaried,1683100.0,80,262610.0,12,Groceries,Gold,2024-07-10
+CUST-2399,34.0,Male,Hyderabad,Salaried,818500.0,56,69430.0,6,Groceries,Silver,2024-05-18
+CUST-2479,28.0,Female,Bengaluru,Salaried,652500.0,60,40630.0,12,Electronics,Basic,2023-02-14
+CUST-1904,42.0,female ,Bengaluru,Salaried,695300.0,37,59880.0,3,Groceries,Basic,2023-09-05
+CUST-2531,18.0,Male,Bengaluru,Student,184200.0,36,14650.0,12,Electronics,Basic,2022-11-23
+CUST-2185,18.0,Female,Vijayawada,Student,125200.0,37,8870.0,6,Electronics,Basic,2021-03-17
+CUST-1210,34.0,Male,Mumbai,Salaried,555400.0,62,61260.0,6,Health & Beauty,Basic,2023-10-02
+CUST-1387,29.0,female ,Hyderabad,Salaried,532600.0,63,40820.0,9,Home & Kitchen,Basic,2022-10-19
+CUST-1817,21.0,Female,Hyderabad,Student,68700.0,42,3390.0,14,Electronics,Basic,2021-12-09
+CUST-2453,50.0,Female,Hyderabad,Salaried,651100.0,24,25620.0,2,Health & Beauty,Basic,2024-06-30
+CUST-1774,27.0,Female,Vijayawada,Self-employed,376400.0,61,30090.0,5,Home & Kitchen,Basic,2021-10-31
+CUST-1816,35.0,Male,Bengaluru,Student,121700.0,20,4910.0,5,Electronics,Basic,2022-02-19
+CUST-1421,18.0,female ,Bengaluru,Student,99900.0,22,3240.0,9,Electronics,Basic,2025-09-26
+CUST-2824,28.0,Female,Bengaluru,Salaried,330400.0,32,20840.0,7,Fashion,Basic,2024-01-28
+CUST-2087,18.0,Other,Hyderabad,Student,203600.0,24,8110.0,7,Health & Beauty,Basic,2024-06-28
+CUST-1958,43.0,Male,Delhi,Business,1336500.0,58,91390.0,11,Fashion,Silver,2024-06-08
+CUST-1667,36.0,Female,Visakhapatnam,Salaried,567800.0,40,37180.0,7,Fashion,Basic,2024-06-16
+CUST-1919,18.0,Female,Bengaluru,Student,77400.0,13,1630.0,3,Electronics,Basic,2022-04-27
+CUST-2058,26.0,Female,BENGALURU ,Salaried,448300.0,51,45660.0,5,Groceries,Basic,2022-05-28
+CUST-2120,33.0,female ,Bengaluru,Salaried,621900.0,32,30270.0,7,Groceries,Basic,2023-09-14
+CUST-2927,30.0,Male,Visakhapatnam,Salaried,992100.0,46,61180.0,5,Health & Beauty,Basic,2021-06-08
+CUST-1661,27.0,Male,Hyderabad,Student,226800.0,62,18960.0,8,Electronics,Basic,2024-03-19
+CUST-1108,32.0,M,CHENNAI ,Self-employed,862800.0,71,61100.0,9,Groceries,Basic,2023-02-28
+CUST-2306,37.0,Male,Visakhapatnam,Salaried,912900.0,52,76600.0,9,Groceries,Silver,2024-05-07
+CUST-2449,43.0,Male,Bengaluru,Homemaker,345600.0,40,18220.0,7,Groceries,Basic,2025-07-17
+CUST-2868,31.0,Other,Bengaluru,Business,707300.0,60,78700.0,9,Fashion,Silver,2024-07-19
+CUST-1037,44.0,Female,Bengaluru,Business,2164400.0,53,137600.0,11,Fashion,Gold,2023-01-19
+CUST-2364,38.0,Male,Chennai,Self-employed,558800.0,39,37980.0,8,Groceries,Basic,2024-06-25
+CUST-2122,42.0,Male,Hyderabad,Salaried,650600.0,44,41770.0,4,Groceries,Basic,2023-06-13
+CUST-2181,25.0,Male,Hyderabad,Homemaker,297400.0,19,8350.0,6,Electronics,Basic,2023-08-11
+CUST-2098,59.0,Male,Mumbai,Salaried,906900.0,56,69200.0,7,Groceries,Silver,2023-09-03
+CUST-1878,43.0,Female,Hyderabad,Salaried,952000.0,84,111030.0,9,Fashion,Silver,2023-07-29
+CUST-2737,24.0,Male,Vijayawada,Salaried,471900.0,38,28110.0,6,Electronics,Basic,2023-09-08
+CUST-1011,,Female,Vijayawada,Self-employed,360000.0,4,2010.0,3,Groceries,Basic,2024-08-01
+CUST-2979,25.0,Female,Delhi,Salaried,1067900.0,61,88480.0,7,Fashion,Silver,2021-04-19
+CUST-2753,32.0,Female,Visakhapatnam,Self-employed,883400.0,70,130080.0,12,Fashion,Gold,2023-09-12
+CUST-1330,31.0,Other,Mumbai,Salaried,392100.0,54,18800.0,6,Fashion,Basic,2023-02-25
+CUST-2365,37.0,Female,Vijayawada,Salaried,746100.0,47,56480.0,8,Electronics,Basic,2024-08-08
+CUST-1914,37.0,Male,CHENNAI ,Homemaker,343900.0,57,33410.0,6,Fashion,Basic,2022-11-25
+CUST-1703,39.0,Female,Mumbai,Business,1328300.0,92,234500.0,17,Fashion,Gold,2021-11-04
+CUST-1305,52.0,Female,Hyderabad,Self-employed,609000.0,46,29520.0,4,Health & Beauty,Basic,2025-11-14
+CUST-2319,36.0,Male,Visakhapatnam,Business,1105100.0,40,46480.0,8,Electronics,Basic,2024-06-16
+CUST-2997,35.0,Female,DELHI ,Homemaker,270300.0,27,9620.0,5,Fashion,Basic,2021-10-06
+CUST-2617,25.0,female ,Hyderabad,Self-employed,1072100.0,71,145380.0,8,Fashion,Gold,2021-02-09
+CUST-2192,29.0,Female,Hyderabad,Self-employed,452600.0,61,37230.0,6,Electronics,Basic,2023-09-05
+CUST-2278,48.0,Female,DELHI ,Salaried,1047100.0,46,74250.0,8,Groceries,Silver,2025-10-28
+CUST-1809,39.0,Male,Delhi,Salaried,633800.0,46,42920.0,6,Home & Kitchen,Basic,2022-11-13
+CUST-1653,36.0,Female,Visakhapatnam,Self-employed,840000.0,54,65280.0,8,Groceries,Silver,2022-05-27
+CUST-2642,28.0,Male,VIJAYAWADA ,Business,,55,82130.0,9,Groceries,Silver,2023-08-13
+CUST-2038,40.0,Female,Visakhapatnam,Self-employed,648000.0,79,60570.0,6,Fashion,Basic,2025-07-15
+CUST-2212,38.0,Male,Bengaluru,Homemaker,259200.0,46,15240.0,8,Electronics,Basic,2023-06-23
+CUST-1652,25.0,Female,Bengaluru,Self-employed,339600.0,42,27300.0,8,Electronics,Basic,2024-12-10
+CUST-1436,33.0,Female,Hyderabad,Salaried,613600.0,39,43680.0,5,Fashion,Basic,2023-01-06
+CUST-2738,27.0,Male,Hyderabad,Business,1013000.0,46,80670.0,9,Fashion,Silver,2024-11-01
+CUST-2514,48.0,Female,CHENNAI ,Business,1296600.0,52,105950.0,8,Groceries,Silver,2022-06-21
+CUST-1884,39.0,Male,Bengaluru,Salaried,593200.0,64,69020.0,7,Fashion,Silver,2023-11-07
+CUST-2316,36.0,Female,Delhi,Salaried,482800.0,59,47310.0,11,Fashion,Basic,2022-12-19
+CUST-1416,62.0,Male,Bengaluru,Business,1253100.0,45,77790.0,13,Home & Kitchen,Silver,2022-03-08
+CUST-1961,53.0,M,Bengaluru,Salaried,660600.0,29,24600.0,7,Electronics,Basic,2022-08-22
+CUST-2032,33.0,Female,Hyderabad,Salaried,972200.0,63,60920.0,8,Electronics,Basic,2021-05-15
+CUST-1778,49.0,female ,Mumbai,Business,1720200.0,65,173780.0,9,Home & Kitchen,Gold,2023-06-25
+CUST-2366,19.0,Male,Hyderabad,Salaried,663500.0,89,75370.0,14,Home & Kitchen,Silver,2022-09-01
+CUST-1407,43.0,Female,Bengaluru,Homemaker,201600.0,35,9760.0,6,Health & Beauty,Basic,2024-11-06
+CUST-1587,39.0,Female,Hyderabad,Salaried,805500.0,73,110120.0,14,Fashion,Silver,2024-02-14
+CUST-2895,43.0,Female,Mumbai,Homemaker,358000.0,38,29800.0,7,Fashion,Basic,2023-09-12
+CUST-1796,21.0,Other,Hyderabad,Salaried,671400.0,45,52380.0,2,Health & Beauty,Basic,2024-05-11
+CUST-2608,49.0,Other,Visakhapatnam,Business,1958600.0,49,131520.0,15,Home & Kitchen,Gold,2023-05-29
+CUST-2016,38.0,Female,Bengaluru,Homemaker,231600.0,52,18550.0,9,Electronics,Basic,2021-12-13
+CUST-2216,34.0,Female,Delhi,Salaried,540400.0,48,50880.0,8,Home & Kitchen,Basic,2024-04-25
+CUST-1149,34.0,M,Visakhapatnam,Self-employed,1040900.0,78,113240.0,5,Groceries,Silver,2025-09-19
+CUST-2624,35.0,Male,Visakhapatnam,Salaried,345600.0,63,31230.0,7,Electronics,Basic,2022-09-06
+CUST-2667,24.0,Male,Chennai,Salaried,876500.0,100,128410.0,15,Fashion,Gold,2025-06-14
+CUST-1299,35.0,M,Delhi,Salaried,1124900.0,41,85420.0,6,Electronics,Silver,2025-03-07
+CUST-2982,22.0,Female,Hyderabad,Student,240200.0,44,21450.0,10,Fashion,Basic,2024-01-24
+CUST-1887,37.0,Male,Chennai,Salaried,2011300.0,66,245430.0,11,Electronics,Gold,2022-01-13
+CUST-2705,25.0,M,Hyderabad,Salaried,631400.0,52,48300.0,4,Health & Beauty,Basic,2024-01-10
+CUST-1240,29.0,Male,Hyderabad,Homemaker,584600.0,62,62270.0,13,Home & Kitchen,Silver,2022-08-29
+CUST-1199,51.0,Male,Mumbai,Business,1190200.0,72,112860.0,7,Groceries,Silver,2023-07-28
+CUST-1045,18.0,Male,Mumbai,Salaried,621900.0,60,56230.0,11,Fashion,Basic,2023-04-10
+CUST-2781,39.0,Female,Delhi,Self-employed,649800.0,68,62610.0,9,Fashion,Silver,2021-09-05
+CUST-2425,50.0,Male,Delhi,Homemaker,310200.0,68,39410.0,8,Groceries,Basic,2021-07-02
+CUST-1137,31.0,Female,Hyderabad,Salaried,468300.0,39,45760.0,9,Home & Kitchen,Basic,2024-12-01
+CUST-2304,52.0,Female,VISAKHAPATNAM ,Self-employed,,35,39710.0,6,Groceries,Basic,2024-07-23
+CUST-2059,44.0,Female,Chennai,Business,970500.0,32,34590.0,6,Groceries,Basic,2023-01-18
+CUST-2189,36.0,Female,Chennai,Homemaker,284700.0,23,11110.0,4,Fashion,Basic,2025-05-24
+CUST-2961,25.0,Female,Hyderabad,Self-employed,766100.0,62,79800.0,10,Electronics,Silver,2023-03-24
+CUST-2746,26.0,Female,Bengaluru,Student,183700.0,38,8700.0,4,Health & Beauty,Basic,2024-12-11
+CUST-2711,48.0,Female,Visakhapatnam,Homemaker,529200.0,26,25480.0,4,Health & Beauty,Basic,2022-10-21
+CUST-2992,36.0,Male,VIJAYAWADA ,Salaried,1064400.0,76,173450.0,16,Electronics,Gold,2024-04-03
+CUST-1381,21.0,Male,Delhi,Salaried,336600.0,41,23410.0,4,Electronics,Basic,2023-09-11
+CUST-1205,50.0,Male,Hyderabad,Salaried,796900.0,64,52660.0,9,Home & Kitchen,Basic,2021-02-08
+CUST-2963,50.0,Female,Hyderabad,Self-employed,1095300.0,69,124110.0,12,Groceries,Gold,2021-03-15
+CUST-2674,47.0,Male,Chennai,Salaried,866300.0,59,84440.0,13,Groceries,Silver,2023-06-02
+CUST-2266,36.0,Female,Hyderabad,Self-employed,362700.0,46,27840.0,8,Fashion,Basic,2021-05-31
+CUST-1638,45.0,Male,Hyderabad,Salaried,524200.0,49,38830.0,8,Groceries,Basic,2024-09-20
+CUST-1448,26.0,Male,Vijayawada,Salaried,682400.0,48,79250.0,9,Fashion,Silver,2022-08-07
+CUST-1510,33.0,Female,HYDERABAD ,Salaried,563200.0,30,31090.0,11,Health & Beauty,Basic,2023-11-19
+CUST-1423,45.0,Female,Hyderabad,Business,1065900.0,77,113520.0,12,Electronics,Silver,2023-05-31
+CUST-1006,35.0,Female,Delhi,Salaried,1011600.0,57,78660.0,9,Fashion,Silver,2021-04-20
+CUST-2121,31.0,Female,Vijayawada,Self-employed,759900.0,52,43910.0,8,Electronics,Basic,2023-03-20
+CUST-1158,52.0,Male,Mumbai,Homemaker,432000.0,54,41560.0,4,Electronics,Basic,2022-02-28
+CUST-2210,32.0,Male,Delhi,Self-employed,515300.0,60,52100.0,6,Health & Beauty,Basic,2022-07-19
+CUST-1032,23.0,Male,Mumbai,Salaried,660600.0,55,86120.0,16,Electronics,Silver,2024-05-14
+CUST-2402,18.0,Female,Vijayawada,Student,86100.0,32,4130.0,4,Fashion,Basic,2024-11-08
+CUST-1156,19.0,Male,Hyderabad,Student,108400.0,18,4320.0,7,Health & Beauty,Basic,2024-11-25
+CUST-1521,26.0,Female,Mumbai,Salaried,,73,157790.0,5,Electronics,Gold,2025-05-23
+CUST-1490,43.0,female ,Mumbai,Self-employed,735600.0,87,138940.0,16,Electronics,Gold,2023-05-12
+CUST-2004,38.0,Female,Vijayawada,Salaried,810100.0,64,71810.0,9,Electronics,Silver,2025-07-09
+CUST-2282,40.0,Female,Vijayawada,Salaried,1002000.0,48,77890.0,15,Groceries,Silver,2025-05-12
+CUST-2195,47.0,Female,Chennai,Salaried,845800.0,61,117440.0,10,Groceries,Gold,2022-10-22
+CUST-2239,120.0,Female,Chennai,Salaried,693600.0,45,46070.0,6,Fashion,Basic,2024-12-29
+CUST-1593,42.0,Male,Mumbai,Salaried,557200.0,71,62640.0,8,Health & Beauty,Silver,2024-08-28
+CUST-1443,28.0,female ,Visakhapatnam,Homemaker,142900.0,31,6180.0,8,Fashion,Basic,2024-11-13
+CUST-2986,54.0,M,Visakhapatnam,Homemaker,370700.0,27,13250.0,8,Groceries,Basic,2024-04-19
+CUST-2551,33.0,Female,Hyderabad,Salaried,,65,70690.0,12,Home & Kitchen,Silver,2024-02-21
+CUST-1622,37.0,Female,Bengaluru,Homemaker,238300.0,48,17400.0,9,Home & Kitchen,Basic,2025-11-13
+CUST-1994,35.0,Female,VISAKHAPATNAM ,Student,83300.0,12,1240.0,4,Electronics,Basic,2025-04-23
+CUST-2726,41.0,Female,HYDERABAD ,Homemaker,306800.0,41,20130.0,10,Electronics,Basic,2021-06-10
+CUST-1406,24.0,Male,Delhi,Salaried,1150000.0,42,120360.0,8,Electronics,Gold,2021-06-29
+CUST-1939,29.0,Male,DELHI ,Salaried,551800.0,61,47720.0,10,Groceries,Basic,2024-11-09
+CUST-1545,23.0,Male,Delhi,Student,63300.0,15,1420.0,2,Health & Beauty,Basic,2021-05-12
+CUST-2814,55.0,Male,Chennai,Business,1390600.0,56,160570.0,8,Groceries,Gold,2021-09-10
+CUST-2581,19.0,Female,Bengaluru,Self-employed,692800.0,75,63670.0,9,Health & Beauty,Silver,2023-08-30
+CUST-2423,21.0,Female,Bengaluru,Student,98400.0,4,1000.0,6,Groceries,Basic,2021-04-13
+CUST-2461,35.0,Female,MUMBAI ,Salaried,766100.0,54,81140.0,8,Fashion,Silver,2024-09-29
+CUST-1681,30.0,Male,Hyderabad,Homemaker,257600.0,32,13540.0,5,Electronics,Basic,2025-08-05
+CUST-1895,31.0,Male,Mumbai,Self-employed,906700.0,61,98790.0,13,Groceries,Silver,2021-04-05
+CUST-1153,34.0,Female,Bengaluru,Self-employed,532600.0,44,35380.0,6,Groceries,Basic,2023-01-19
+CUST-1122,33.0,Male,HYDERABAD ,Salaried,1002600.0,46,57420.0,8,Fashion,Basic,2023-10-08
+CUST-2883,34.0,Female,Hyderabad,Salaried,967500.0,53,114600.0,7,Groceries,Silver,2024-09-09
+CUST-1120,35.0,Male,Visakhapatnam,Salaried,501500.0,53,40120.0,14,Groceries,Basic,2021-06-14
+CUST-2640,22.0,Male,Mumbai,Salaried,543800.0,54,43500.0,10,Electronics,Basic,2021-10-21
+CUST-1846,43.0,Male,CHENNAI ,Salaried,461700.0,49,43520.0,8,Home & Kitchen,Basic,2023-10-05
+CUST-1600,18.0,Female,Chennai,Student,97900.0,6,1000.0,2,Health & Beauty,Basic,2025-07-01
+CUST-1463,33.0,M,Vijayawada,Salaried,,69,92210.0,11,Home & Kitchen,Silver,2021-04-13
+CUST-2591,42.0,Other,Mumbai,Salaried,953000.0,74,158440.0,10,Electronics,Gold,2021-11-09
+CUST-2368,40.0,Female,Bengaluru,Homemaker,386900.0,44,31470.0,9,Health & Beauty,Basic,2024-05-14
+CUST-2360,53.0,Male,Vijayawada,Business,1568000.0,63,116940.0,8,Groceries,Gold,2025-06-13
+CUST-2976,43.0,Female,Mumbai,Salaried,1005400.0,66,93430.0,15,Fashion,Silver,2025-09-21
+CUST-2787,18.0,Female,Chennai,Student,166800.0,30,7990.0,2,Fashion,Basic,2023-06-11
+CUST-2258,29.0,Female,Hyderabad,Homemaker,186500.0,61,20380.0,9,Fashion,Basic,2021-04-17
+CUST-1586,26.0,Female,Hyderabad,Business,1580900.0,67,173910.0,13,Home & Kitchen,Gold,2024-09-01
+CUST-2273,49.0,Female,BENGALURU ,Salaried,873500.0,41,50100.0,8,Groceries,Basic,2021-07-12
+CUST-1946,29.0,Female,Hyderabad,Business,1254800.0,92,192120.0,19,Health & Beauty,Gold,2021-02-24
+CUST-2583,29.0,Male,Bengaluru,Salaried,745900.0,80,94540.0,13,Groceries,Silver,2025-08-13
+CUST-2530,39.0,M,Hyderabad,Business,723600.0,50,52170.0,13,Electronics,Basic,2023-07-12
+CUST-2563,24.0,Female,Chennai,Salaried,541900.0,58,49130.0,10,Health & Beauty,Basic,2022-07-29
+CUST-1522,33.0,Male,Delhi,Homemaker,490600.0,70,60600.0,11,Fashion,Basic,2022-01-22
+CUST-1197,44.0,Male,Chennai,Salaried,793600.0,46,92800.0,7,Groceries,Silver,2023-07-09
+CUST-2230,41.0,Male,Chennai,Business,1410000.0,87,179110.0,13,Groceries,Gold,2025-05-25
+CUST-1150,26.0,Male,Hyderabad,Self-employed,744400.0,68,54090.0,10,Health & Beauty,Basic,2023-09-21
+CUST-1528,26.0,Male,Chennai,Salaried,752300.0,79,87980.0,11,Fashion,Silver,2025-06-23
+CUST-1690,,Female,Bengaluru,Homemaker,316300.0,18,10090.0,6,Home & Kitchen,Basic,2022-06-05
+CUST-1180,29.0,Female,Delhi,Business,752100.0,67,79130.0,7,Fashion,Silver,2024-05-30
+CUST-2315,41.0,Male,Delhi,Self-employed,592700.0,57,50640.0,9,Electronics,Basic,2023-12-08
+CUST-1992,31.0,Female,Hyderabad,Salaried,485500.0,53,35950.0,7,Groceries,Basic,2023-05-27
+CUST-2671,28.0,Female,Hyderabad,Salaried,587000.0,61,53180.0,11,Electronics,Basic,2021-08-04
+CUST-1832,43.0,Female,Visakhapatnam,Salaried,1011200.0,66,111630.0,10,Health & Beauty,Silver,2022-06-25
+CUST-2198,32.0,Male,Vijayawada,Business,929400.0,78,133980.0,12,Health & Beauty,Gold,2025-11-04
+CUST-2485,37.0,Female,Hyderabad,Self-employed,487300.0,38,38520.0,7,Electronics,Basic,2024-09-28
+CUST-1650,46.0,Female,Delhi,Business,1270400.0,47,101540.0,8,Health & Beauty,Silver,2024-06-28
+CUST-1257,36.0,Female,VIJAYAWADA ,Business,1081100.0,55,96160.0,10,Fashion,Silver,2025-05-09
+CUST-2435,28.0,Male,Bengaluru,Student,131700.0,20,3600.0,8,Electronics,Basic,2023-03-15
+CUST-2045,44.0,Male,Bengaluru,Homemaker,202900.0,22,8030.0,2,Fashion,Basic,2023-10-01
+CUST-2594,35.0,Male,VISAKHAPATNAM ,Student,116700.0,17,3050.0,2,Electronics,Basic,2024-10-05
+CUST-1332,23.0,female ,Bengaluru,Self-employed,673300.0,67,78520.0,9,Fashion,Silver,2023-10-30
+CUST-2336,20.0,female ,Vijayawada,Student,154800.0,42,12680.0,11,Fashion,Basic,2021-04-17
+CUST-2613,31.0,Female,Hyderabad,Salaried,665000.0,49,37280.0,6,Electronics,Basic,2021-10-30
+CUST-1474,39.0,Male,Delhi,Salaried,998600.0,58,85940.0,8,Health & Beauty,Silver,2023-05-14
+CUST-2672,25.0,Male,Mumbai,Salaried,1025800.0,80,110370.0,6,Electronics,Silver,2025-02-05
+CUST-1118,45.0,Male,Hyderabad,Salaried,995700.0,54,62890.0,8,Electronics,Silver,2024-12-19
+CUST-1178,37.0,Female,Bengaluru,Salaried,648600.0,55,63690.0,12,Health & Beauty,Silver,2021-08-25
+CUST-1686,46.0,Male,Vijayawada,Salaried,536500.0,12,9650.0,4,Health & Beauty,Basic,2024-01-05
+CUST-1297,31.0,Male,Hyderabad,Homemaker,197700.0,12,3340.0,3,Electronics,Basic,2025-02-19
+CUST-2626,26.0,Female,Chennai,Salaried,942800.0,52,79940.0,7,Home & Kitchen,Silver,2025-01-09
+CUST-1761,40.0,Male,Bengaluru,Salaried,667600.0,44,38230.0,4,Electronics,Basic,2025-10-16
+CUST-2888,29.0,female ,Bengaluru,Salaried,1235400.0,80,185800.0,7,Fashion,Gold,2025-12-15
+CUST-1109,32.0,Female,CHENNAI ,Salaried,1003500.0,74,120610.0,15,Home & Kitchen,Gold,2021-09-23
+CUST-2871,31.0,Male,Delhi,Salaried,461500.0,46,31740.0,9,Electronics,Basic,2022-01-20
+CUST-1542,32.0,Female,Chennai,Salaried,321600.0,35,23000.0,4,Home & Kitchen,Basic,2025-04-06
+CUST-2329,44.0,Male,Visakhapatnam,Salaried,,38,31390.0,6,Groceries,Basic,2023-06-11
+CUST-1935,20.0,Female,DELHI ,Student,102200.0,26,3980.0,3,Fashion,Basic,2023-01-08
+CUST-1649,31.0,Male,BENGALURU ,Salaried,327100.0,28,10790.0,5,Groceries,Basic,2023-01-10
+CUST-1712,32.0,Male,Bengaluru,Salaried,837800.0,30,51550.0,7,Health & Beauty,Basic,2022-10-02
+CUST-2793,21.0,Female,Visakhapatnam,Student,101300.0,34,5160.0,2,Electronics,Basic,2021-11-29
+CUST-2044,31.0,Male,Vijayawada,Salaried,480200.0,50,32490.0,8,Fashion,Basic,2022-01-21
+CUST-2242,24.0,Female,Chennai,Business,1156400.0,80,136410.0,10,Electronics,Gold,2023-08-15
+CUST-2034,53.0,Male,VIJAYAWADA ,Salaried,793100.0,57,62840.0,12,Health & Beauty,Silver,2023-08-03
+CUST-1732,35.0,Male,Mumbai,Salaried,829800.0,53,82750.0,9,Electronics,Silver,2023-03-20
+CUST-1917,39.0,Male,Vijayawada,Self-employed,1379500.0,38,89550.0,11,Groceries,Silver,2024-04-06
+CUST-2125,34.0,Male,HYDERABAD ,Salaried,556500.0,47,40710.0,11,Electronics,Basic,2024-05-01
+CUST-2616,18.0,Female,Hyderabad,Salaried,744300.0,65,85070.0,8,Electronics,Silver,2024-08-22
+CUST-1139,23.0,Male,Hyderabad,Student,99000.0,41,11730.0,6,Electronics,Basic,2025-05-22
+CUST-1223,40.0,female ,Hyderabad,Salaried,645300.0,51,55780.0,8,Fashion,Basic,2024-07-18
+CUST-1075,42.0,Male,Visakhapatnam,Salaried,968500.0,65,126540.0,14,Fashion,Gold,2022-03-17
+CUST-1882,24.0,Male,Chennai,Salaried,335000.0,43,26060.0,8,Electronics,Basic,2024-02-26
+CUST-2599,29.0,Male,Hyderabad,Salaried,294400.0,64,28900.0,9,Groceries,Basic,2023-05-15
+CUST-2229,37.0,Female,Mumbai,Salaried,633600.0,42,40610.0,8,Groceries,Basic,2021-07-04
+CUST-1643,18.0,Male,Bengaluru,Self-employed,806400.0,42,34500.0,6,Electronics,Basic,2022-07-26
+CUST-2332,48.0,Female,Mumbai,Salaried,900600.0,49,85320.0,8,Groceries,Silver,2023-08-02
+CUST-1588,38.0,Male,Hyderabad,Homemaker,344000.0,46,22160.0,7,Home & Kitchen,Basic,2023-03-27
+CUST-1263,36.0,Female,Hyderabad,Business,1042800.0,92,141880.0,14,Health & Beauty,Gold,2023-02-22
+CUST-2384,45.0,Male,Bengaluru,Salaried,905300.0,71,130270.0,13,Electronics,Gold,2023-05-31
+CUST-2309,43.0,Male,Mumbai,Self-employed,627600.0,56,66370.0,9,Health & Beauty,Silver,2023-03-25
+CUST-1708,40.0,Male,MUMBAI ,Self-employed,520700.0,40,39020.0,7,Health & Beauty,Basic,2023-09-07
+CUST-2148,38.0,Female,Bengaluru,Salaried,743200.0,34,39060.0,7,Electronics,Basic,2024-05-05
+CUST-1623,43.0,female ,Vijayawada,Salaried,682500.0,28,26750.0,4,Groceries,Basic,2024-06-15
+CUST-1723,47.0,Female,Chennai,Business,981400.0,67,80000.0,13,Home & Kitchen,Silver,2025-08-05
+CUST-2757,27.0,Female,Bengaluru,Salaried,635400.0,54,83870.0,5,Electronics,Silver,2023-04-12
+CUST-2511,53.0,Male,Bengaluru,Homemaker,215200.0,20,6240.0,3,Home & Kitchen,Basic,2024-10-29
+CUST-2874,44.0,M,Vijayawada,Business,1293000.0,70,133910.0,6,Fashion,Gold,2024-10-06
+CUST-2549,20.0,Female,Hyderabad,Student,119500.0,34,6610.0,9,Fashion,Basic,2022-10-29
+CUST-1395,32.0,Female,Chennai,Student,97800.0,21,2810.0,4,Home & Kitchen,Basic,2025-03-10
+CUST-1839,18.0,Female,Bengaluru,Student,109900.0,34,6940.0,5,Fashion,Basic,2024-10-17
+CUST-2208,45.0,female ,Hyderabad,Salaried,948600.0,53,66100.0,8,Home & Kitchen,Silver,2021-05-01
+CUST-2079,18.0,Female,Chennai,Student,50000.0,21,1640.0,5,Fashion,Basic,2021-03-07
+CUST-2314,27.0,female ,BENGALURU ,Salaried,814000.0,74,95560.0,8,Groceries,Silver,2023-04-22
+CUST-2743,23.0,M,Visakhapatnam,Student,77800.0,45,4500.0,2,Home & Kitchen,Basic,2025-10-12
+CUST-2872,58.0,Female,Delhi,Retired,339900.0,43,24170.0,10,Groceries,Basic,2023-08-22
+CUST-1165,27.0,Female,Visakhapatnam,Salaried,518600.0,43,40160.0,8,Fashion,Basic,2025-01-12
+CUST-2967,29.0,Male,Hyderabad,Salaried,310200.0,56,27100.0,9,Electronics,Basic,2023-08-18
+CUST-1115,22.0,Male,Hyderabad,Student,152300.0,1,1000.0,3,Electronics,Basic,2025-03-03
+CUST-1682,39.0,Male,Delhi,Self-employed,820500.0,35,32040.0,9,Home & Kitchen,Basic,2022-02-20
+CUST-1310,33.0,Male,Bengaluru,Salaried,791300.0,48,51610.0,9,Electronics,Basic,2022-12-11
+CUST-2903,31.0,Male,Chennai,Salaried,513500.0,52,31550.0,14,Health & Beauty,Basic,2024-08-14
+CUST-1475,23.0,M,Bengaluru,Self-employed,354600.0,28,19180.0,7,Electronics,Basic,2024-09-24
+CUST-1420,36.0,Male,Delhi,Self-employed,658900.0,51,43140.0,9,Electronics,Basic,2024-02-20
+CUST-2222,36.0,Female,Mumbai,Self-employed,713500.0,55,61760.0,9,Electronics,Basic,2024-03-19
+CUST-1554,40.0,Female,Chennai,Business,955100.0,78,104770.0,14,Electronics,Silver,2023-02-28
+CUST-2605,41.0,Female,Hyderabad,Salaried,531800.0,53,45840.0,5,Fashion,Basic,2025-08-01
+CUST-2337,32.0,Male,Visakhapatnam,Salaried,989100.0,83,135480.0,13,Electronics,Gold,2024-08-19
+CUST-1218,25.0,Female,Bengaluru,Salaried,448000.0,79,79960.0,11,Fashion,Silver,2023-04-04
+CUST-1211,43.0,Male,Hyderabad,Homemaker,291800.0,22,10360.0,5,Health & Beauty,Basic,2023-04-02
+CUST-1634,23.0,Female,BENGALURU ,Student,108700.0,45,6940.0,11,Electronics,Basic,2025-06-22
+CUST-1054,32.0,Male,Chennai,Self-employed,674800.0,58,71760.0,13,Health & Beauty,Silver,2024-02-29
+CUST-2078,50.0,Male,Hyderabad,Salaried,,56,79310.0,6,Home & Kitchen,Silver,2021-06-23
+CUST-2556,51.0,Female,Hyderabad,Business,1065900.0,34,74980.0,8,Health & Beauty,Silver,2021-11-13
+CUST-1648,45.0,Female,Visakhapatnam,Salaried,751600.0,50,50960.0,10,Home & Kitchen,Basic,2024-09-28
+CUST-2984,42.0,Male,Visakhapatnam,Homemaker,432700.0,32,17130.0,7,Home & Kitchen,Basic,2021-01-09
+CUST-2516,39.0,Male,Vijayawada,Salaried,882700.0,59,68480.0,11,Home & Kitchen,Silver,2023-02-24
+CUST-2619,22.0,Female,Delhi,Salaried,471300.0,48,34980.0,9,Fashion,Basic,2022-11-09
+CUST-2346,20.0,Female,Bengaluru,Salaried,630900.0,60,65520.0,3,Health & Beauty,Silver,2025-09-22
+CUST-2353,38.0,Male,Bengaluru,Salaried,647700.0,30,27420.0,3,Fashion,Basic,2024-05-14
+CUST-1718,26.0,Male,Bengaluru,Homemaker,290200.0,62,29850.0,4,Fashion,Basic,2025-05-18
+CUST-2491,32.0,Female,Hyderabad,Salaried,238200.0,44,13830.0,9,Electronics,Basic,2022-07-08
+CUST-2573,21.0,Female,Hyderabad,Student,67300.0,7,1000.0,1,Health & Beauty,Basic,2024-12-12
+CUST-1147,,Female,Chennai,Student,64800.0,17,1510.0,4,Electronics,Basic,2024-01-04
+CUST-1953,44.0,Male,HYDERABAD ,Business,1268400.0,75,213070.0,6,Health & Beauty,Gold,2022-02-04
+CUST-1254,21.0,Female,Chennai,Self-employed,705000.0,79,77580.0,8,Health & Beauty,Silver,2022-10-01
+CUST-1106,36.0,Male,Bengaluru,Salaried,975000.0,51,53640.0,7,Electronics,Basic,2024-04-30
+CUST-1565,18.0,Male,Mumbai,Salaried,573400.0,55,57230.0,11,Electronics,Basic,2024-09-20
+CUST-1392,20.0,Female,Mumbai,Salaried,395200.0,52,51620.0,6,Fashion,Basic,2025-06-05
+CUST-2990,20.0,Male,Visakhapatnam,Student,115900.0,42,6710.0,6,Electronics,Basic,2025-01-10
+CUST-2969,34.0,Female,Visakhapatnam,Salaried,654400.0,18,20200.0,6,Home & Kitchen,Basic,2024-11-25
+CUST-1230,36.0,Male,Visakhapatnam,Salaried,728700.0,79,120050.0,6,Home & Kitchen,Gold,2023-07-21
+CUST-1146,48.0,Male,Hyderabad,Salaried,1588300.0,41,80630.0,11,Electronics,Silver,2025-08-15
+CUST-2940,,Female,Hyderabad,Self-employed,955900.0,63,125740.0,10,Electronics,Gold,2022-05-11
+CUST-2019,32.0,Male,Hyderabad,Salaried,592900.0,79,83860.0,10,Electronics,Silver,2024-08-26
+CUST-1167,42.0,Male,Hyderabad,Homemaker,168900.0,10,2960.0,2,Electronics,Basic,2024-12-16
+CUST-1956,59.0,female ,Visakhapatnam,Retired,320600.0,47,33080.0,10,Fashion,Basic,2024-06-03
+CUST-1052,35.0,Male,Hyderabad,Salaried,776400.0,62,51400.0,13,Groceries,Basic,2023-03-16
+CUST-1598,38.0,Female,Vijayawada,Salaried,756300.0,46,43020.0,5,Health & Beauty,Basic,2024-07-12
+CUST-1808,38.0,Male,Bengaluru,Self-employed,700100.0,35,33730.0,4,Health & Beauty,Basic,2023-09-13
+CUST-2792,19.0,Male,Bengaluru,Self-employed,678300.0,60,59070.0,7,Electronics,Basic,2023-05-31
+CUST-2725,33.0,Female,Bengaluru,Salaried,1214000.0,56,90860.0,17,Home & Kitchen,Silver,2021-03-03
+CUST-2325,54.0,Female,Bengaluru,Salaried,897600.0,95,114270.0,9,Health & Beauty,Silver,2022-05-24
+CUST-1399,25.0,Male,Visakhapatnam,Salaried,871600.0,65,80950.0,11,Health & Beauty,Silver,2023-06-02
+CUST-2558,22.0,Male,Bengaluru,Student,104900.0,16,3150.0,3,Electronics,Basic,2025-08-10
+CUST-1651,24.0,Female,Mumbai,Homemaker,286700.0,33,14160.0,5,Electronics,Basic,2025-02-12
+CUST-2186,32.0,Male,Hyderabad,Salaried,776200.0,42,58760.0,7,Health & Beauty,Basic,2021-01-17
+CUST-1858,44.0,Male,Chennai,Salaried,1063800.0,52,63230.0,10,Electronics,Silver,2024-08-01
+CUST-1468,22.0,Male,Visakhapatnam,Student,108800.0,39,4640.0,10,Electronics,Basic,2023-10-13
+CUST-2588,58.0,Male,Hyderabad,Retired,331900.0,35,27250.0,4,Electronics,Basic,2024-05-17
+CUST-2774,37.0,M,Vijayawada,Self-employed,863700.0,38,46770.0,11,Groceries,Basic,2025-06-07
+CUST-1347,50.0,Other,Mumbai,Business,922900.0,60,114310.0,6,Electronics,Silver,2022-04-11
+CUST-1280,35.0,Male,Mumbai,Salaried,945200.0,35,45530.0,3,Groceries,Basic,2021-12-24
+CUST-1990,46.0,Female,Mumbai,Self-employed,447900.0,27,18880.0,8,Groceries,Basic,2025-12-19
+CUST-2636,32.0,Female,HYDERABAD ,Salaried,1166400.0,70,125530.0,10,Fashion,Gold,2025-02-18
+CUST-1715,30.0,Female,Hyderabad,Salaried,567800.0,47,37760.0,6,Groceries,Basic,2022-06-10
+CUST-1009,27.0,Female,Vijayawada,Self-employed,1007800.0,40,48030.0,6,Electronics,Basic,2024-09-16
+CUST-1740,28.0,Male,Delhi,Business,1378600.0,90,183770.0,11,Electronics,Gold,2024-05-12
+CUST-1270,34.0,Female,Bengaluru,Salaried,724600.0,83,77260.0,12,Electronics,Silver,2021-06-14
+CUST-2971,21.0,Female,Bengaluru,Student,105900.0,50,10050.0,11,Fashion,Basic,2023-01-17
+CUST-1285,38.0,Female,Visakhapatnam,Homemaker,278100.0,48,19880.0,5,Health & Beauty,Basic,2024-05-25
+CUST-1541,36.0,Female,Visakhapatnam,Salaried,729200.0,29,24720.0,11,Groceries,Basic,2021-06-10
+CUST-1741,27.0,Female,Hyderabad,Business,,60,43480.0,11,Health & Beauty,Basic,2024-02-25
+CUST-1444,50.0,Female,Visakhapatnam,Salaried,1368700.0,49,120450.0,7,Home & Kitchen,Gold,2021-09-25
+CUST-2858,37.0,Female,HYDERABAD ,Salaried,1032900.0,56,101500.0,7,Groceries,Silver,2022-05-24
+CUST-1830,29.0,Male,Bengaluru,Business,993400.0,57,82120.0,6,Groceries,Silver,2025-10-10
+CUST-1103,59.0,Female,Bengaluru,Salaried,948400.0,19,44740.0,6,Electronics,Basic,2021-10-12
+CUST-2818,38.0,female ,Hyderabad,Salaried,546200.0,53,35360.0,5,Health & Beauty,Basic,2025-03-28
+CUST-1099,18.0,Female,Mumbai,Student,138000.0,38,8420.0,4,Fashion,Basic,2021-04-13
+CUST-1781,31.0,Male,Vijayawada,Salaried,360800.0,17,9770.0,7,Fashion,Basic,2021-10-07
+CUST-1803,35.0,Male,Delhi,Salaried,570500.0,91,94270.0,15,Home & Kitchen,Silver,2023-03-19
+CUST-1855,,Female,Mumbai,Homemaker,319100.0,37,21560.0,10,Fashion,Basic,2023-05-03
+CUST-2592,39.0,Male,Bengaluru,Salaried,647300.0,44,52030.0,8,Electronics,Basic,2021-02-09
+CUST-1495,18.0,Female,Vijayawada,Salaried,427500.0,53,54470.0,11,Electronics,Basic,2024-10-19
+CUST-1432,25.0,Female,Hyderabad,Salaried,380500.0,46,34480.0,8,Electronics,Basic,2024-05-17
+CUST-1142,33.0,Female,Vijayawada,Homemaker,163100.0,46,15730.0,9,Health & Beauty,Basic,2025-05-22
+CUST-1827,45.0,Male,Delhi,Salaried,331000.0,44,28570.0,5,Health & Beauty,Basic,2023-11-08
+CUST-1166,18.0,female ,CHENNAI ,Salaried,326300.0,54,25710.0,8,Groceries,Basic,2021-02-17
+CUST-1161,38.0,Female,Bengaluru,Homemaker,331200.0,34,18770.0,6,Groceries,Basic,2021-05-31
+CUST-2160,39.0,Male,Bengaluru,Salaried,571600.0,68,81040.0,6,Fashion,Silver,2022-05-16
+CUST-2040,43.0,M,Mumbai,Business,1785800.0,68,139970.0,16,Electronics,Gold,2024-11-23
+CUST-2137,46.0,Female,Hyderabad,Self-employed,664500.0,31,28710.0,7,Groceries,Basic,2021-08-30
+CUST-1007,49.0,Female,Vijayawada,Homemaker,155200.0,21,7410.0,7,Groceries,Basic,2023-10-02
+CUST-2219,18.0,Female,Bengaluru,Salaried,792400.0,56,73680.0,8,Fashion,Silver,2024-09-02
+CUST-2610,28.0,Female,Visakhapatnam,Self-employed,834700.0,66,63400.0,13,Electronics,Silver,2021-08-24
+CUST-1173,32.0,Male,Chennai,Self-employed,859100.0,95,156650.0,12,Electronics,Gold,2025-12-11
+CUST-1446,38.0,Male,Hyderabad,Salaried,693200.0,43,58150.0,8,Groceries,Basic,2021-03-15
+CUST-2882,23.0,M,Chennai,Salaried,414100.0,49,29970.0,6,Electronics,Basic,2025-02-21
+CUST-2795,38.0,Female,Visakhapatnam,Salaried,848800.0,52,71230.0,5,Fashion,Silver,2022-06-29
+CUST-1866,47.0,Female,Bengaluru,Business,1089500.0,41,62120.0,10,Groceries,Silver,2024-02-16
+CUST-1579,30.0,Female,VIJAYAWADA ,Homemaker,272700.0,42,14840.0,5,Health & Beauty,Basic,2024-06-06
+CUST-2497,42.0,Male,Vijayawada,Business,1451200.0,43,143050.0,8,Electronics,Gold,2025-07-01
+CUST-2908,28.0,M,Hyderabad,Business,1781200.0,100,219750.0,11,Groceries,Gold,2023-09-17
+CUST-1204,55.0,Male,VISAKHAPATNAM ,Business,960200.0,23,50850.0,7,Home & Kitchen,Basic,2023-01-09
+CUST-1902,56.0,Female,Mumbai,Salaried,623200.0,47,57110.0,9,Groceries,Basic,2025-05-04
+CUST-1580,37.0,M,Chennai,Business,1108700.0,63,100400.0,11,Groceries,Silver,2022-05-20
+CUST-2859,36.0,Male,Vijayawada,Homemaker,377100.0,28,15470.0,6,Fashion,Basic,2022-07-11
+CUST-2136,34.0,Male,Hyderabad,Student,112200.0,29,6040.0,5,Groceries,Basic,2021-02-14
+CUST-2766,49.0,Female,Vijayawada,Business,1383000.0,60,180490.0,9,Home & Kitchen,Gold,2025-02-10
+CUST-1485,23.0,Female,Bengaluru,Salaried,759400.0,71,99140.0,9,Health & Beauty,Silver,2023-02-13
+CUST-2000,38.0,Male,Bengaluru,Business,1277000.0,66,158820.0,14,Electronics,Gold,2022-01-24
+CUST-1644,45.0,Male,Bengaluru,Salaried,694300.0,47,41000.0,8,Home & Kitchen,Basic,2024-02-01
+CUST-2923,24.0,Male,Chennai,Homemaker,202800.0,43,15520.0,8,Fashion,Basic,2023-11-19
+CUST-2951,32.0,Female,CHENNAI ,Business,898700.0,41,62170.0,8,Fashion,Silver,2023-04-11
+CUST-1859,27.0,Male,Bengaluru,Salaried,676000.0,61,83550.0,13,Groceries,Silver,2023-01-06
+CUST-2615,46.0,Female,CHENNAI ,Self-employed,769200.0,66,119220.0,9,Fashion,Gold,2024-09-05
+CUST-2486,33.0,Male,BENGALURU ,Salaried,1028100.0,65,148590.0,6,Fashion,Gold,2023-09-02
+CUST-1003,24.0,Male,Visakhapatnam,Business,858500.0,49,63900.0,5,Home & Kitchen,Silver,2024-11-07
+CUST-2401,32.0,Male,Hyderabad,Homemaker,402200.0,45,29230.0,10,Electronics,Basic,2021-02-26
+CUST-2734,42.0,Female,Hyderabad,Salaried,1590100.0,58,163030.0,10,Home & Kitchen,Gold,2023-06-18
+CUST-1358,36.0,female ,Delhi,Salaried,867300.0,85,93090.0,9,Electronics,Silver,2025-06-18
+CUST-1428,28.0,Male,Bengaluru,Homemaker,181200.0,25,7080.0,2,Health & Beauty,Basic,2022-07-07
+CUST-1276,38.0,Male,Hyderabad,Self-employed,653400.0,62,108960.0,10,Groceries,Silver,2021-01-19
+CUST-1266,26.0,Female,Visakhapatnam,Business,1262200.0,78,167550.0,13,Fashion,Gold,2021-11-13
+CUST-2490,34.0,Female,VISAKHAPATNAM ,Student,,20,3410.0,10,Health & Beauty,Basic,2023-03-18
+CUST-1749,50.0,Male,Bengaluru,Salaried,1454000.0,46,106280.0,7,Home & Kitchen,Silver,2025-08-13
+CUST-2253,36.0,Male,Vijayawada,Self-employed,933900.0,49,97040.0,6,Home & Kitchen,Silver,2022-07-24
+CUST-2761,43.0,Male,Vijayawada,Business,1240600.0,68,147760.0,9,Groceries,Gold,2021-07-10
+CUST-1030,18.0,Male,Hyderabad,Student,107700.0,47,8760.0,7,Electronics,Basic,2022-06-10
+CUST-1445,25.0,Male,Mumbai,Self-employed,537200.0,40,26210.0,7,Home & Kitchen,Basic,2023-11-02
+CUST-1760,31.0,Female,Bengaluru,Student,75400.0,37,5180.0,6,Fashion,Basic,2022-07-04
+CUST-1373,27.0,female ,Bengaluru,Salaried,945300.0,45,61430.0,9,Fashion,Basic,2023-07-03
+CUST-2567,34.0,Female,Hyderabad,Salaried,489800.0,53,48650.0,11,Groceries,Basic,2025-08-15
+CUST-2595,32.0,Male,Mumbai,Salaried,777100.0,61,50440.0,5,Fashion,Basic,2024-10-21
+CUST-2140,26.0,female ,Chennai,Salaried,680000.0,71,80210.0,8,Health & Beauty,Silver,2025-05-06
+CUST-2246,44.0,Female,Delhi,Homemaker,278100.0,30,20780.0,6,Home & Kitchen,Basic,2022-09-01
+CUST-2482,41.0,Other,Hyderabad,Business,886300.0,64,113910.0,8,Home & Kitchen,Silver,2024-09-08
+CUST-1617,40.0,Male,Visakhapatnam,Salaried,699600.0,81,121360.0,12,Electronics,Gold,2021-08-17
+CUST-2132,25.0,Male,Mumbai,Student,118900.0,26,4550.0,9,Electronics,Basic,2025-04-18
+CUST-2224,41.0,Female,Chennai,Homemaker,279500.0,28,11430.0,6,Health & Beauty,Basic,2023-10-29
+CUST-2676,51.0,Female,Chennai,Self-employed,660600.0,62,71780.0,9,Home & Kitchen,Silver,2025-12-22
+CUST-1342,55.0,Male,Vijayawada,Business,1384300.0,63,113390.0,14,Home & Kitchen,Silver,2025-07-10
+CUST-2829,40.0,Female,Visakhapatnam,Homemaker,340300.0,32,16640.0,5,Electronics,Basic,2025-02-26
+CUST-2784,24.0,Female,Hyderabad,Salaried,464600.0,34,31290.0,8,Groceries,Basic,2024-10-04
+CUST-2780,44.0,Female,Hyderabad,Homemaker,520300.0,39,29780.0,7,Home & Kitchen,Basic,2024-03-02
+CUST-1944,34.0,Female,Chennai,Salaried,663200.0,59,69100.0,6,Home & Kitchen,Silver,2024-11-19
+CUST-2802,18.0,Female,Hyderabad,Student,149100.0,49,9860.0,16,Fashion,Basic,2022-06-08
+CUST-1391,30.0,Female,Hyderabad,Salaried,655400.0,75,78150.0,10,Groceries,Silver,2024-08-10
+CUST-1228,23.0,Female,Visakhapatnam,Student,184000.0,48,16600.0,4,Fashion,Basic,2021-09-30
+CUST-2750,43.0,Male,Chennai,Salaried,1087600.0,44,61070.0,8,Electronics,Basic,2025-03-03
+CUST-1517,32.0,M,Vijayawada,Homemaker,390500.0,67,46990.0,11,Electronics,Basic,2025-08-01
+CUST-1479,30.0,Male,VIJAYAWADA ,Salaried,444800.0,50,35650.0,7,Groceries,Basic,2021-07-03
+CUST-1799,18.0,female ,Bengaluru,Student,161000.0,41,8580.0,9,Electronics,Basic,2022-07-10
+CUST-1034,46.0,Female,VIJAYAWADA ,Self-employed,678600.0,35,38780.0,5,Groceries,Basic,2023-01-31
+CUST-2268,27.0,Female,Vijayawada,Homemaker,294300.0,63,22510.0,5,Groceries,Basic,2023-08-22
+CUST-1008,29.0,Female,Visakhapatnam,Self-employed,944000.0,58,74180.0,7,Health & Beauty,Silver,2021-05-06
+CUST-2550,42.0,Female,Mumbai,Salaried,739400.0,37,38430.0,2,Electronics,Basic,2023-06-09
+CUST-1231,25.0,M,Visakhapatnam,Self-employed,932700.0,59,64550.0,8,Electronics,Silver,2023-03-03
+CUST-2343,20.0,Other,Visakhapatnam,Student,165000.0,28,8780.0,5,Fashion,Basic,2021-08-02
+CUST-1440,27.0,Male,Vijayawada,Self-employed,733000.0,70,91050.0,5,Electronics,Silver,2021-01-10
+CUST-1525,33.0,female ,Mumbai,Salaried,523100.0,37,50020.0,6,Home & Kitchen,Basic,2021-05-10
+CUST-1624,28.0,Female,Bengaluru,Salaried,530000.0,59,52500.0,11,Health & Beauty,Basic,2022-12-03
+CUST-2924,42.0,Female,Delhi,Business,1356300.0,68,187420.0,13,Health & Beauty,Gold,2025-07-14
+CUST-2372,40.0,female ,DELHI ,Business,1704900.0,70,193460.0,7,Health & Beauty,Gold,2025-01-14
+CUST-1094,34.0,Female,Visakhapatnam,Self-employed,467100.0,69,76950.0,9,Electronics,Silver,2022-05-10
+CUST-1543,29.0,Male,Mumbai,Self-employed,748600.0,100,129480.0,16,Fashion,Gold,2023-02-23
+CUST-2893,50.0,Female,Visakhapatnam,Salaried,905300.0,72,99930.0,9,Groceries,Silver,2021-02-06
+CUST-1970,101.0,Male,Vijayawada,Salaried,989400.0,39,51750.0,10,Groceries,Basic,2021-01-13
+CUST-2687,18.0,Male,Mumbai,Student,115000.0,6,1080.0,3,Fashion,Basic,2024-06-10
+CUST-1209,23.0,Male,Visakhapatnam,Student,143700.0,37,6400.0,6,Electronics,Basic,2024-05-10
+CUST-2199,43.0,Female,Vijayawada,Salaried,1834300.0,85,225960.0,11,Groceries,Gold,2021-03-08
+CUST-2504,43.0,Female,Bengaluru,Salaried,691400.0,56,69650.0,7,Groceries,Silver,2023-08-31
+CUST-1281,22.0,Female,Hyderabad,Student,84800.0,4,1000.0,3,Health & Beauty,Basic,2021-09-13
+CUST-2130,26.0,Other,MUMBAI ,Self-employed,649200.0,37,29240.0,5,Electronics,Basic,2025-07-22
+CUST-1389,33.0,female ,Hyderabad,Salaried,955500.0,86,121140.0,12,Fashion,Gold,2023-01-28
+CUST-1948,34.0,Female,Chennai,Salaried,669300.0,61,63130.0,9,Fashion,Silver,2024-08-15
+CUST-1251,28.0,Female,Bengaluru,Salaried,653200.0,50,59240.0,5,Health & Beauty,Basic,2024-02-01
+CUST-2779,38.0,Female,Hyderabad,Homemaker,253900.0,48,19810.0,9,Electronics,Basic,2023-11-04
+CUST-2157,,Female,Hyderabad,Salaried,517600.0,37,30390.0,3,Home & Kitchen,Basic,2021-12-10
+CUST-1890,33.0,Female,Chennai,Salaried,656400.0,30,30610.0,6,Home & Kitchen,Basic,2025-09-25
+CUST-2413,30.0,Female,Chennai,Homemaker,249000.0,58,18160.0,10,Home & Kitchen,Basic,2021-12-20
+CUST-2790,31.0,Female,Bengaluru,Homemaker,327700.0,46,20190.0,15,Electronics,Basic,2021-01-23
+CUST-1520,27.0,Male,Visakhapatnam,Salaried,654100.0,56,83700.0,6,Electronics,Silver,2023-02-14
+CUST-2351,18.0,Female,Chennai,Self-employed,774300.0,78,92450.0,10,Groceries,Silver,2024-12-05
+CUST-2036,35.0,Female,Mumbai,Salaried,571300.0,37,30070.0,6,Electronics,Basic,2022-07-12
+CUST-2742,31.0,Male,Chennai,Salaried,455100.0,52,43270.0,5,Electronics,Basic,2025-07-27
+CUST-1668,51.0,Female,Bengaluru,Business,891200.0,46,82430.0,4,Health & Beauty,Silver,2024-07-04
+CUST-2819,25.0,Male,Hyderabad,Salaried,348900.0,24,19300.0,4,Electronics,Basic,2022-02-28
+CUST-1876,44.0,Female,Hyderabad,Salaried,1190000.0,59,86220.0,11,Fashion,Silver,2025-04-03
+CUST-2708,,Male,Visakhapatnam,Self-employed,723400.0,60,49730.0,9,Electronics,Basic,2024-04-24
+CUST-2783,28.0,Male,Vijayawada,Salaried,889800.0,55,89750.0,11,Electronics,Silver,2023-09-15
+CUST-2013,18.0,Male,Hyderabad,Student,109400.0,55,9780.0,11,Groceries,Basic,2025-04-29
+CUST-2808,29.0,Female,Visakhapatnam,Business,1546400.0,69,169650.0,11,Fashion,Gold,2022-02-17
+CUST-1753,35.0,Female,Chennai,Business,1759700.0,67,189100.0,10,Fashion,Gold,2021-04-22
+CUST-2262,26.0,M,Hyderabad,Homemaker,189100.0,38,13070.0,10,Fashion,Basic,2021-02-09
+CUST-1213,18.0,Male,Visakhapatnam,Salaried,481300.0,46,30040.0,10,Electronics,Basic,2022-11-12
+CUST-2240,44.0,female ,Chennai,Business,1241900.0,33,66190.0,4,Electronics,Silver,2024-10-05
+CUST-1957,25.0,Female,MUMBAI ,Salaried,581700.0,58,59850.0,15,Groceries,Basic,2024-04-22
+CUST-2736,43.0,Female,Vijayawada,Business,923300.0,35,65540.0,6,Home & Kitchen,Silver,2025-09-12
+CUST-2446,24.0,Male,Visakhapatnam,Salaried,730600.0,76,88960.0,11,Groceries,Silver,2025-02-10
+CUST-1567,47.0,Male,Chennai,Salaried,1352800.0,67,183200.0,8,Health & Beauty,Gold,2022-07-16
+CUST-2445,25.0,Male,Hyderabad,Salaried,646700.0,57,85390.0,14,Health & Beauty,Silver,2024-10-17
+CUST-1068,19.0,Female,Bengaluru,Student,170900.0,48,14710.0,4,Health & Beauty,Basic,2021-11-11
+CUST-2577,32.0,Male,Mumbai,Salaried,915800.0,68,132370.0,12,Groceries,Gold,2024-08-25
+CUST-1085,22.0,Female,Visakhapatnam,Salaried,623500.0,84,131300.0,9,Electronics,Gold,2025-11-02
+CUST-1782,27.0,Female,Vijayawada,Salaried,604000.0,80,76830.0,14,Electronics,Silver,2022-05-10
+CUST-1912,36.0,Male,Mumbai,Self-employed,557200.0,55,44840.0,7,Health & Beauty,Basic,2023-06-24
+CUST-1466,22.0,Female,Mumbai,Salaried,540500.0,51,40470.0,8,Groceries,Basic,2023-02-13
+CUST-1879,37.0,Male,Hyderabad,Business,904500.0,53,73160.0,8,Fashion,Silver,2022-11-14
+CUST-1429,29.0,Female,MUMBAI ,Self-employed,893000.0,62,60570.0,13,Fashion,Basic,2025-01-11
+CUST-1417,32.0,Female,Hyderabad,Business,1450900.0,67,193310.0,6,Electronics,Gold,2023-03-05
+CUST-1412,49.0,female ,Hyderabad,Salaried,917100.0,52,101980.0,8,Health & Beauty,Silver,2024-08-06
+CUST-1196,43.0,Female,Hyderabad,Salaried,894500.0,49,80040.0,7,Home & Kitchen,Silver,2023-01-29
+CUST-2853,47.0,Female,Vijayawada,Self-employed,478700.0,45,28750.0,5,Groceries,Basic,2024-06-22
+CUST-1284,47.0,Female,Hyderabad,Salaried,794700.0,59,81500.0,9,Fashion,Silver,2022-08-20
+CUST-2135,18.0,M,CHENNAI ,Salaried,650600.0,47,47290.0,11,Electronics,Basic,2023-05-10
+CUST-2568,35.0,Female,Bengaluru,Salaried,709500.0,54,50850.0,9,Home & Kitchen,Basic,2021-08-05
+CUST-2169,30.0,Male,Hyderabad,Salaried,484200.0,37,27720.0,5,Groceries,Basic,2024-01-08
+CUST-1666,35.0,Male,Hyderabad,Business,1403800.0,57,147870.0,11,Groceries,Gold,2022-10-19
+CUST-1684,30.0,Male,Bengaluru,Self-employed,500800.0,45,42160.0,9,Electronics,Basic,2023-02-02
+CUST-1380,32.0,Male,DELHI ,Salaried,743400.0,74,93960.0,8,Groceries,Silver,2024-07-14
+CUST-2523,18.0,Male,Visakhapatnam,Student,124300.0,33,5790.0,5,Groceries,Basic,2023-07-25
+CUST-2012,31.0,Other,Mumbai,Business,1099300.0,34,55290.0,9,Health & Beauty,Basic,2024-12-02
+CUST-2771,22.0,Female,Hyderabad,Student,84800.0,2,1000.0,5,Fashion,Basic,2025-02-22
+CUST-1290,18.0,Male,Mumbai,Student,120000.0,28,5230.0,8,Electronics,Basic,2021-03-06
+CUST-2412,25.0,Male,Bengaluru,Salaried,656400.0,61,64730.0,10,Groceries,Silver,2021-11-04
+CUST-1359,33.0,M,Bengaluru,Salaried,886900.0,50,60570.0,5,Groceries,Basic,2023-01-23
+CUST-2430,30.0,Male,Hyderabad,Student,105300.0,31,4710.0,6,Fashion,Basic,2024-07-19
+CUST-1364,18.0,Male,Hyderabad,Salaried,738900.0,58,70220.0,10,Groceries,Silver,2023-01-27
+CUST-1524,41.0,Male,Hyderabad,Salaried,689200.0,80,88100.0,15,Groceries,Silver,2022-03-12
+CUST-1574,38.0,Male,Delhi,Salaried,483300.0,52,42970.0,7,Electronics,Basic,2021-08-27
+CUST-2495,30.0,Female,Mumbai,Salaried,1085200.0,47,78550.0,7,Fashion,Silver,2023-07-08
+CUST-1693,23.0,Male,Hyderabad,Student,114200.0,47,11510.0,10,Health & Beauty,Basic,2025-11-23
+CUST-1704,41.0,Female,Bengaluru,Salaried,834900.0,53,70050.0,4,Fashion,Silver,2021-02-06
+CUST-1112,23.0,Male,Visakhapatnam,Student,129400.0,40,7720.0,14,Groceries,Basic,2024-03-21
+CUST-2126,26.0,Female,Bengaluru,Salaried,662600.0,80,93730.0,14,Fashion,Silver,2023-04-02
+CUST-1414,31.0,M,Bengaluru,Salaried,344100.0,72,35440.0,8,Groceries,Basic,2024-01-09
+CUST-1589,35.0,Female,Chennai,Salaried,766200.0,28,38960.0,4,Home & Kitchen,Basic,2022-11-22
+CUST-2214,41.0,Male,Bengaluru,Salaried,1438000.0,80,228220.0,10,Groceries,Gold,2021-11-02
+CUST-2919,37.0,Male,VISAKHAPATNAM ,Salaried,724000.0,30,29860.0,12,Fashion,Basic,2024-05-12
+CUST-1486,18.0,Other,MUMBAI ,Salaried,906800.0,45,67670.0,7,Electronics,Silver,2024-01-19
+CUST-2076,33.0,female ,Vijayawada,Salaried,405200.0,29,16370.0,7,Home & Kitchen,Basic,2025-04-10
+CUST-2052,47.0,Male,Hyderabad,Salaried,973900.0,70,94170.0,9,Health & Beauty,Silver,2024-07-25
+CUST-2089,26.0,female ,Hyderabad,Salaried,782600.0,66,94000.0,4,Fashion,Silver,2022-11-23
+CUST-1874,43.0,Female,HYDERABAD ,Salaried,355000.0,27,18460.0,3,Fashion,Basic,2021-05-16
+CUST-2776,47.0,Female,Chennai,Salaried,1440100.0,74,171150.0,8,Groceries,Gold,2024-06-06
+CUST-2345,26.0,Female,Hyderabad,Salaried,434700.0,44,30410.0,11,Groceries,Basic,2023-09-27
+CUST-1843,32.0,Female,Bengaluru,Salaried,776600.0,44,47160.0,12,Groceries,Basic,2024-03-28
+CUST-1966,42.0,Male,Vijayawada,Self-employed,1046200.0,40,72900.0,8,Health & Beauty,Silver,2024-02-06
+CUST-1594,40.0,Female,Chennai,Homemaker,367900.0,42,17690.0,10,Electronics,Basic,2023-07-22
+CUST-1927,32.0,Female,Bengaluru,Salaried,664500.0,57,72100.0,6,Groceries,Silver,2022-10-17
+CUST-1308,30.0,Male,Visakhapatnam,Business,821600.0,38,42440.0,8,Health & Beauty,Basic,2023-05-06
+CUST-2410,34.0,Male,Visakhapatnam,Salaried,541900.0,45,57500.0,11,Home & Kitchen,Basic,2024-05-29
+CUST-2378,31.0,Male,Delhi,Self-employed,,62,26870.0,11,Home & Kitchen,Basic,2021-04-15
+CUST-1058,50.0,female ,Hyderabad,Salaried,780700.0,48,45450.0,9,Groceries,Basic,2021-05-31
+CUST-1159,27.0,Female,Bengaluru,Salaried,1120700.0,77,183620.0,12,Groceries,Gold,2021-04-06
+CUST-2855,42.0,Male,Mumbai,Business,2116900.0,95,311390.0,10,Home & Kitchen,Gold,2025-03-03
+CUST-1186,47.0,Other,Bengaluru,Salaried,1060900.0,48,94820.0,5,Home & Kitchen,Silver,2021-07-11
+CUST-1244,31.0,Male,Mumbai,Business,1460400.0,78,184780.0,11,Groceries,Gold,2024-11-22
+CUST-2391,18.0,female ,Chennai,Student,108100.0,39,8770.0,7,Electronics,Basic,2022-06-25
+CUST-2926,54.0,M,HYDERABAD ,Salaried,856700.0,67,68780.0,8,Groceries,Silver,2022-11-25
+CUST-1157,25.0,female ,Hyderabad,Salaried,631700.0,65,59490.0,12,Electronics,Basic,2021-09-19
+CUST-1126,18.0,Female,Hyderabad,Student,100100.0,44,6810.0,7,Fashion,Basic,2024-01-13
+CUST-1322,51.0,Male,Hyderabad,Salaried,818700.0,37,48520.0,6,Home & Kitchen,Basic,2022-07-15
+CUST-2083,36.0,Female,Bengaluru,Salaried,716500.0,61,48970.0,14,Fashion,Basic,2025-02-23
+CUST-1804,41.0,Male,Bengaluru,Business,1153100.0,59,117100.0,14,Electronics,Gold,2022-03-05
+CUST-2236,18.0,Male,Mumbai,Student,109200.0,22,3820.0,3,Health & Beauty,Basic,2025-02-18
+CUST-1777,41.0,Male,HYDERABAD ,Salaried,768600.0,93,121320.0,9,Groceries,Gold,2024-03-29
+CUST-2127,29.0,Female,HYDERABAD ,Salaried,648000.0,65,47440.0,10,Home & Kitchen,Basic,2024-10-25
+CUST-2675,22.0,Male,Hyderabad,Student,140200.0,19,4380.0,4,Fashion,Basic,2025-08-15
+CUST-2686,35.0,Female,MUMBAI ,Business,921400.0,55,104280.0,5,Home & Kitchen,Silver,2023-12-12
+CUST-1845,29.0,Male,Bengaluru,Salaried,852000.0,76,121040.0,14,Home & Kitchen,Gold,2025-07-12
+CUST-1796,21.0,Other,Hyderabad,Salaried,671400.0,45,52380.0,2,Health & Beauty,Basic,2024-05-11
+CUST-2544,35.0,Male,Bengaluru,Self-employed,438600.0,48,30890.0,8,Electronics,Basic,2023-04-05
+CUST-2949,42.0,Female,Mumbai,Business,1524700.0,57,173970.0,12,Electronics,Gold,2025-11-16
+CUST-2252,23.0,female ,Chennai,Student,96400.0,47,6800.0,3,Groceries,Basic,2023-06-14
+CUST-1273,50.0,Female,Mumbai,Self-employed,554800.0,26,17520.0,5,Groceries,Basic,2025-11-01
+CUST-1875,22.0,female ,Bengaluru,Student,110000.0,51,10980.0,11,Fashion,Basic,2022-01-14
+CUST-1182,41.0,M,Delhi,Business,1122400.0,27,43670.0,7,Electronics,Basic,2022-03-02
+CUST-2709,46.0,Female,Hyderabad,Self-employed,568200.0,20,19350.0,4,Groceries,Basic,2021-10-28
+CUST-2075,24.0,Male,Hyderabad,Salaried,566400.0,32,26770.0,7,Electronics,Basic,2023-06-13
+CUST-2221,48.0,Female,Visakhapatnam,Homemaker,330300.0,69,35390.0,11,Groceries,Basic,2024-03-04
+CUST-1462,18.0,Male,Vijayawada,Student,125400.0,57,11000.0,12,Fashion,Basic,2023-04-06
+CUST-2475,40.0,Female,CHENNAI ,Salaried,662600.0,39,41410.0,11,Health & Beauty,Basic,2025-11-24
+CUST-1089,41.0,Male,Hyderabad,Homemaker,199300.0,5,1540.0,4,Groceries,Basic,2024-06-25
+CUST-2248,38.0,Male,Hyderabad,Business,904700.0,47,65740.0,9,Electronics,Silver,2024-12-08
+CUST-2844,46.0,Female,Visakhapatnam,Self-employed,580500.0,55,63990.0,5,Health & Beauty,Silver,2025-06-24
+CUST-2510,47.0,female ,Hyderabad,Self-employed,1238300.0,25,65110.0,9,Fashion,Silver,2022-02-28
+CUST-1050,42.0,Male,Vijayawada,Self-employed,878800.0,78,130300.0,13,Groceries,Gold,2023-02-26
+CUST-1853,25.0,Male,Bengaluru,Salaried,579600.0,58,56540.0,8,Groceries,Basic,2023-02-17
+CUST-1415,22.0,Male,Visakhapatnam,Student,120100.0,20,4990.0,6,Groceries,Basic,2025-08-14
+CUST-1676,41.0,Female,Visakhapatnam,Salaried,668600.0,67,72840.0,9,Fashion,Silver,2021-08-11
+CUST-2390,26.0,Male,Hyderabad,Salaried,660000.0,83,71960.0,12,Groceries,Silver,2023-10-12
+CUST-1534,19.0,Male,Vijayawada,Student,114600.0,27,3820.0,8,Electronics,Basic,2021-03-26
+CUST-1234,56.0,Male,Bengaluru,Retired,413900.0,29,18540.0,2,Groceries,Basic,2025-03-26
+CUST-2513,42.0,Female,Hyderabad,Homemaker,660900.0,56,48490.0,9,Groceries,Basic,2025-01-26
+CUST-1680,41.0,Female,Hyderabad,Salaried,737600.0,56,57040.0,10,Groceries,Basic,2022-04-25
+CUST-1581,53.0,Female,Chennai,Homemaker,326100.0,33,21710.0,5,Groceries,Basic,2024-09-16
+CUST-1401,38.0,Male,Bengaluru,Salaried,,69,125320.0,7,Home & Kitchen,Gold,2023-11-02
+CUST-1698,42.0,Male,Hyderabad,Self-employed,680200.0,68,73200.0,12,Groceries,Silver,2022-04-01
+CUST-1438,18.0,Male,Bengaluru,Student,86100.0,27,4840.0,6,Electronics,Basic,2021-10-17
+CUST-1527,32.0,Female,Delhi,Homemaker,304300.0,69,31510.0,13,Fashion,Basic,2022-03-29
+CUST-2767,29.0,Female,Chennai,Salaried,462300.0,38,30660.0,11,Fashion,Basic,2021-12-26
+CUST-2392,65.0,Female,Delhi,Retired,241800.0,20,9750.0,6,Health & Beauty,Basic,2025-03-23
+CUST-1717,38.0,Female,Hyderabad,Self-employed,621300.0,54,76160.0,12,Groceries,Silver,2023-11-09
+CUST-2175,21.0,female ,Chennai,Student,73800.0,37,3960.0,11,Fashion,Basic,2021-11-09
+CUST-2463,27.0,Male,Mumbai,Self-employed,692900.0,92,109340.0,7,Electronics,Silver,2024-03-04
+CUST-1132,35.0,Female,MUMBAI ,Salaried,589900.0,55,72900.0,11,Fashion,Silver,2021-04-03
+CUST-1738,31.0,Female,Chennai,Self-employed,716300.0,66,52320.0,7,Home & Kitchen,Basic,2022-10-20
+CUST-1029,35.0,Male,Vijayawada,Self-employed,803200.0,57,53790.0,10,Fashion,Basic,2025-01-29
+CUST-1639,18.0,Other,Bengaluru,Student,58700.0,17,1090.0,8,Health & Beauty,Basic,2021-04-20
+CUST-1238,34.0,female ,Hyderabad,Salaried,612600.0,45,36790.0,9,Fashion,Basic,2021-11-04
+CUST-2625,39.0,Female,Delhi,Business,637100.0,45,56360.0,9,Groceries,Basic,2024-05-05
+CUST-2359,30.0,Female,Hyderabad,Salaried,808700.0,55,70740.0,9,Home & Kitchen,Silver,2022-11-04
+CUST-2724,18.0,Female,Mumbai,Student,121100.0,32,7290.0,7,Groceries,Basic,2023-12-19
+CUST-1323,31.0,Female,Bengaluru,Salaried,552300.0,40,34730.0,9,Fashion,Basic,2023-04-12
+CUST-1628,32.0,Male,Mumbai,Salaried,660400.0,37,37760.0,4,Home & Kitchen,Basic,2022-03-11
+CUST-2929,44.0,Female,Hyderabad,Salaried,870700.0,58,76340.0,6,Groceries,Silver,2025-06-05
+CUST-1769,27.0,Female,Vijayawada,Salaried,,26,33790.0,10,Home & Kitchen,Basic,2022-01-22
+CUST-2962,51.0,M,Bengaluru,Self-employed,528200.0,41,26920.0,7,Home & Kitchen,Basic,2025-06-09
+CUST-2869,20.0,Male,Vijayawada,Student,110300.0,44,8230.0,6,Fashion,Basic,2022-01-27
+CUST-2020,37.0,Male,Bengaluru,Self-employed,884200.0,69,126880.0,15,Groceries,Gold,2022-04-21
+CUST-1379,33.0,female ,Bengaluru,Salaried,366100.0,29,15280.0,7,Electronics,Basic,2025-08-28
+CUST-2582,43.0,Male,MUMBAI ,Business,722800.0,44,45340.0,4,Electronics,Basic,2021-03-18
+CUST-2539,21.0,Male,Vijayawada,Self-employed,1141700.0,73,141570.0,10,Electronics,Gold,2025-08-18
+CUST-1747,42.0,Male,Vijayawada,Salaried,1351900.0,75,189170.0,11,Electronics,Gold,2024-08-30
+CUST-2054,24.0,Female,BENGALURU ,Salaried,423000.0,62,41240.0,11,Fashion,Basic,2024-07-14
+CUST-2690,27.0,female ,Delhi,Salaried,396600.0,39,24270.0,7,Electronics,Basic,2025-06-26
+CUST-2432,37.0,Female,Hyderabad,Salaried,449000.0,80,54720.0,10,Home & Kitchen,Basic,2024-05-24
+CUST-1350,25.0,Male,Hyderabad,Salaried,680000.0,58,55230.0,7,Fashion,Basic,2025-01-17
+CUST-2272,26.0,Male,Bengaluru,Business,961800.0,76,108380.0,6,Electronics,Silver,2021-11-17
+CUST-2867,56.0,Female,Chennai,Salaried,1404400.0,71,174800.0,8,Fashion,Gold,2024-06-10
+CUST-1051,21.0,Male,Bengaluru,Salaried,,77,68370.0,14,Electronics,Silver,2023-08-26
+CUST-1507,18.0,Female,Delhi,Student,105600.0,23,4540.0,3,Fashion,Basic,2025-12-23
+CUST-2060,44.0,Female,Delhi,Homemaker,223900.0,31,11670.0,4,Fashion,Basic,2023-04-08
+CUST-2633,37.0,female ,Chennai,Business,1564800.0,60,144620.0,11,Home & Kitchen,Gold,2022-11-05
+CUST-2102,43.0,Female,Chennai,Business,537900.0,42,34440.0,7,Groceries,Basic,2023-11-30
+CUST-2037,23.0,Male,Visakhapatnam,Salaried,1355500.0,83,162500.0,8,Fashion,Gold,2022-05-26
+CUST-2699,25.0,Female,Mumbai,Salaried,468900.0,81,40460.0,13,Groceries,Basic,2025-12-21
+CUST-2082,32.0,Male,Mumbai,Business,1267600.0,83,110310.0,9,Fashion,Silver,2024-09-30
+CUST-1575,18.0,Female,Delhi,Salaried,411100.0,72,46690.0,6,Health & Beauty,Basic,2021-02-18
+CUST-1233,38.0,Female,Hyderabad,Self-employed,655100.0,55,64270.0,8,Electronics,Silver,2025-09-16
+CUST-2770,36.0,Female,Vijayawada,Salaried,489500.0,36,34350.0,8,Health & Beauty,Basic,2021-03-20
+CUST-2881,37.0,Male,Bengaluru,Self-employed,732100.0,68,127860.0,11,Electronics,Gold,2023-11-13
+CUST-2436,30.0,Female,Delhi,Self-employed,353300.0,26,13370.0,5,Fashion,Basic,2023-09-05
+CUST-1743,34.0,Male,Mumbai,Salaried,599400.0,35,28580.0,5,Groceries,Basic,2022-11-05
+CUST-1478,54.0,Female,VISAKHAPATNAM ,Salaried,839300.0,39,48540.0,3,Fashion,Basic,2022-05-25
+CUST-1999,25.0,Female,Hyderabad,Salaried,591900.0,53,73170.0,9,Electronics,Silver,2023-09-14
+CUST-1193,32.0,Female,Mumbai,Salaried,596700.0,54,72790.0,9,Fashion,Silver,2024-06-22
+CUST-2408,55.0,Female,Bengaluru,Homemaker,474700.0,33,22010.0,9,Health & Beauty,Basic,2021-03-08
+CUST-1404,36.0,Male,Hyderabad,Homemaker,347000.0,69,30160.0,10,Home & Kitchen,Basic,2021-05-30
+CUST-2614,37.0,Female,Hyderabad,Salaried,535400.0,50,57780.0,5,Health & Beauty,Basic,2022-07-18
+CUST-2069,55.0,Female,Hyderabad,Salaried,958600.0,53,68300.0,5,Health & Beauty,Silver,2024-04-27
+CUST-1883,33.0,Male,Hyderabad,Salaried,706900.0,75,100090.0,8,Groceries,Silver,2021-01-09
+CUST-1487,23.0,Male,Hyderabad,Student,170800.0,3,1000.0,4,Groceries,Basic,2022-02-22
+CUST-2693,-5.0,Female,Hyderabad,Salaried,635600.0,88,83740.0,10,Home & Kitchen,Silver,2022-09-11
+CUST-2048,31.0,female ,Mumbai,Salaried,804700.0,56,92130.0,6,Home & Kitchen,Silver,2024-08-08
+CUST-2798,21.0,M,Hyderabad,Student,127600.0,53,14490.0,7,Health & Beauty,Basic,2025-12-04
+CUST-1471,26.0,Male,Bengaluru,Self-employed,867000.0,62,68870.0,12,Electronics,Silver,2024-04-14
+CUST-1256,46.0,Male,Visakhapatnam,Business,1218200.0,62,123660.0,8,Groceries,Gold,2021-12-20
+CUST-1894,23.0,Male,DELHI ,Student,125900.0,24,5160.0,3,Home & Kitchen,Basic,2023-08-28
+CUST-2584,38.0,Female,Bengaluru,Salaried,656800.0,53,42860.0,6,Groceries,Basic,2024-05-03
+CUST-2838,27.0,Female,Visakhapatnam,Salaried,587800.0,51,68990.0,6,Health & Beauty,Silver,2021-07-09
+CUST-1138,32.0,Female,Hyderabad,Self-employed,692100.0,89,87150.0,13,Electronics,Silver,2021-01-26
+CUST-1491,23.0,Male,Mumbai,Salaried,622200.0,77,63510.0,6,Electronics,Silver,2021-10-25
+CUST-2571,56.0,Male,Visakhapatnam,Retired,589100.0,36,21990.0,6,Fashion,Basic,2021-12-12
+CUST-2270,33.0,Male,Bengaluru,Salaried,653200.0,29,26260.0,6,Health & Beauty,Basic,2025-12-01
+CUST-2146,48.0,Female,Hyderabad,Self-employed,969100.0,57,63070.0,8,Groceries,Silver,2023-10-19
+CUST-1578,48.0,Female,HYDERABAD ,Homemaker,338900.0,23,12010.0,9,Home & Kitchen,Basic,2021-02-22
+CUST-1706,55.0,Female,DELHI ,Homemaker,364700.0,41,25740.0,11,Health & Beauty,Basic,2023-01-17
+CUST-2713,33.0,female ,Bengaluru,Salaried,811500.0,63,103380.0,6,Fashion,Silver,2022-11-07
+CUST-1206,21.0,Male,Bengaluru,Student,103100.0,41,4340.0,7,Electronics,Basic,2024-08-04
+CUST-2663,31.0,Female,Mumbai,Salaried,382800.0,68,44750.0,10,Health & Beauty,Basic,2023-02-18
+CUST-2200,19.0,M,Hyderabad,Salaried,399500.0,55,42510.0,10,Groceries,Basic,2024-09-27
+CUST-1848,33.0,Male,Bengaluru,Salaried,429600.0,56,47760.0,7,Groceries,Basic,2021-06-15
+CUST-2782,45.0,Female,Bengaluru,Salaried,1384000.0,53,114680.0,10,Health & Beauty,Silver,2025-03-10
+CUST-2833,31.0,Female,Bengaluru,Homemaker,371100.0,11,6560.0,3,Fashion,Basic,2022-05-31
+CUST-1000,34.0,Female,Hyderabad,Salaried,844100.0,66,61190.0,13,Fashion,Basic,2024-10-30
+CUST-1226,23.0,Male,VIJAYAWADA ,Student,114000.0,26,5480.0,6,Electronics,Basic,2025-09-15
+CUST-2977,30.0,Male,VIJAYAWADA ,Salaried,265300.0,45,17240.0,12,Electronics,Basic,2023-05-05
+CUST-1249,18.0,Female,Hyderabad,Salaried,1168000.0,74,172030.0,14,Fashion,Gold,2024-09-21
+CUST-2493,24.0,Male,Hyderabad,Homemaker,399600.0,53,37710.0,13,Groceries,Basic,2022-10-16
+CUST-1889,35.0,Female,Visakhapatnam,Salaried,807900.0,52,72820.0,6,Home & Kitchen,Silver,2025-11-11
+CUST-2132,25.0,Male,Mumbai,Student,118900.0,26,4550.0,9,Electronics,Basic,2025-04-18
+CUST-2450,30.0,Female,Hyderabad,Salaried,536100.0,48,41870.0,7,Home & Kitchen,Basic,2024-09-16
+CUST-1705,28.0,Female,Hyderabad,Homemaker,416100.0,51,30460.0,8,Health & Beauty,Basic,2024-12-28
+CUST-1979,24.0,M,Chennai,Salaried,900900.0,60,91800.0,8,Electronics,Silver,2021-07-20
+CUST-2029,19.0,Male,Mumbai,Student,149400.0,49,14030.0,14,Electronics,Basic,2024-04-18
+CUST-2284,49.0,Female,Chennai,Business,991400.0,51,49620.0,7,Groceries,Basic,2025-04-24
+CUST-1283,32.0,Female,Hyderabad,Salaried,1754200.0,68,224270.0,14,Electronics,Gold,2021-02-18
+CUST-1313,32.0,M,HYDERABAD ,Salaried,833500.0,67,83190.0,13,Electronics,Silver,2023-07-05
+CUST-1596,38.0,Male,Bengaluru,Self-employed,873100.0,35,51760.0,13,Groceries,Basic,2022-03-07
+CUST-2763,39.0,Male,Hyderabad,Business,844500.0,45,54610.0,8,Electronics,Basic,2023-01-27
+CUST-1059,27.0,Male,Bengaluru,Salaried,578600.0,55,47820.0,7,Fashion,Basic,2024-01-29
+CUST-2369,40.0,M,Visakhapatnam,Salaried,783800.0,52,82120.0,4,Home & Kitchen,Silver,2025-12-03
+CUST-1047,35.0,Male,Bengaluru,Homemaker,253500.0,19,9040.0,5,Electronics,Basic,2025-09-04
+CUST-2896,31.0,Male,Hyderabad,Salaried,583700.0,69,69310.0,8,Groceries,Silver,2022-12-15
+CUST-2326,34.0,Male,Bengaluru,Salaried,627000.0,36,36070.0,5,Fashion,Basic,2021-08-28
+CUST-2826,36.0,Female,BENGALURU ,Homemaker,338700.0,40,20580.0,5,Groceries,Basic,2022-08-01
+CUST-1986,46.0,Male,Mumbai,Self-employed,444500.0,49,27510.0,5,Electronics,Basic,2025-05-14
+CUST-1969,41.0,Female,Hyderabad,Self-employed,370000.0,60,33960.0,5,Home & Kitchen,Basic,2022-03-29
+CUST-2656,33.0,Female,Visakhapatnam,Salaried,736900.0,58,69430.0,9,Groceries,Silver,2022-06-21
+CUST-2310,33.0,Male,Hyderabad,Business,1232900.0,76,168360.0,9,Fashion,Gold,2023-06-21
+CUST-2946,24.0,Female,Vijayawada,Self-employed,1023400.0,45,67170.0,7,Fashion,Silver,2023-05-12
+CUST-2930,48.0,Female,Hyderabad,Salaried,859900.0,25,31820.0,3,Home & Kitchen,Basic,2025-11-26
+CUST-1758,59.0,Male,Delhi,Business,,39,77890.0,6,Groceries,Silver,2025-12-12
+CUST-1978,38.0,Female,Vijayawada,Homemaker,205900.0,38,11310.0,5,Electronics,Basic,2021-10-09
+CUST-2877,41.0,Female,Hyderabad,Salaried,1041100.0,53,84690.0,10,Fashion,Silver,2021-01-24
+CUST-2702,18.0,Female,Mumbai,Student,128500.0,6,1010.0,1,Groceries,Basic,2024-07-30
+CUST-1312,30.0,Male,BENGALURU ,Student,151800.0,45,13850.0,12,Electronics,Basic,2023-08-19
+CUST-1091,41.0,Male,Chennai,Salaried,757900.0,16,26620.0,5,Electronics,Basic,2023-06-20
+CUST-1721,30.0,Male,Chennai,Self-employed,771700.0,63,81340.0,15,Home & Kitchen,Silver,2021-12-27
+CUST-2528,33.0,Female,Hyderabad,Salaried,1102100.0,66,144770.0,9,Fashion,Gold,2025-04-20
+CUST-2265,24.0,Female,Chennai,Salaried,514300.0,13,9220.0,5,Electronics,Basic,2025-04-20
+CUST-1734,38.0,Female,Vijayawada,Homemaker,364900.0,41,28870.0,6,Groceries,Basic,2021-03-07
+CUST-1811,32.0,Male,Visakhapatnam,Homemaker,382300.0,46,28730.0,5,Home & Kitchen,Basic,2022-11-16
+CUST-2749,46.0,Male,Hyderabad,Business,1283200.0,33,73970.0,9,Health & Beauty,Silver,2022-09-23
+CUST-1459,18.0,Female,Visakhapatnam,Student,,42,5300.0,4,Health & Beauty,Basic,2023-03-15
+CUST-2900,46.0,Male,Hyderabad,Business,1665500.0,69,167950.0,10,Electronics,Gold,2025-12-01
+CUST-2484,24.0,Male,Hyderabad,Salaried,418800.0,30,19370.0,2,Electronics,Basic,2023-03-22
+CUST-1849,24.0,Male,HYDERABAD ,Salaried,533400.0,61,63890.0,4,Electronics,Silver,2025-06-28
+CUST-1383,21.0,Male,Visakhapatnam,Student,137400.0,31,4400.0,8,Electronics,Basic,2024-01-31
+CUST-1017,29.0,Male,Bengaluru,Salaried,918700.0,65,82310.0,9,Health & Beauty,Silver,2024-10-06
+CUST-1955,40.0,Female,VIJAYAWADA ,Business,700800.0,57,36730.0,7,Home & Kitchen,Basic,2023-10-20
+CUST-2822,46.0,Female,Chennai,Homemaker,362500.0,25,15980.0,6,Home & Kitchen,Basic,2022-05-28
+CUST-2066,42.0,Female,Hyderabad,Homemaker,548600.0,48,28800.0,10,Health & Beauty,Basic,2024-07-18
+CUST-2209,33.0,Male,Chennai,Salaried,569300.0,77,60500.0,11,Electronics,Basic,2021-09-09
+CUST-1987,34.0,Female,Mumbai,Self-employed,626300.0,60,58570.0,11,Electronics,Basic,2021-01-15
+CUST-2014,32.0,Male,Vijayawada,Salaried,750500.0,46,62300.0,8,Health & Beauty,Silver,2023-08-22
+CUST-2953,31.0,Male,Visakhapatnam,Self-employed,492700.0,41,30430.0,8,Home & Kitchen,Basic,2022-01-24
+CUST-2917,33.0,Female,Vijayawada,Salaried,821900.0,23,24450.0,5,Groceries,Basic,2022-01-31
+CUST-1125,38.0,Male,Bengaluru,Business,1287000.0,83,155350.0,13,Health & Beauty,Gold,2023-10-12
+CUST-1511,33.0,Female,Chennai,Homemaker,308500.0,26,15370.0,5,Health & Beauty,Basic,2024-09-22
+CUST-1076,,Male,Bengaluru,Salaried,821000.0,64,74810.0,11,Groceries,Silver,2021-07-11
+CUST-1930,47.0,Male,Visakhapatnam,Self-employed,599100.0,37,37120.0,10,Groceries,Basic,2025-11-18
+CUST-1141,999.0,Male,HYDERABAD ,Salaried,1034400.0,49,77480.0,4,Groceries,Silver,2024-10-18
+CUST-1903,32.0,Male,Delhi,Salaried,467000.0,46,37580.0,4,Groceries,Basic,2025-03-21
+CUST-1585,20.0,Female,Mumbai,Student,145400.0,44,7780.0,11,Groceries,Basic,2025-07-26
+CUST-1818,18.0,Female,Chennai,Student,83000.0,32,3770.0,5,Electronics,Basic,2021-12-31
+CUST-2957,32.0,Female,Hyderabad,Salaried,529100.0,27,22860.0,3,Fashion,Basic,2021-12-12
+CUST-1787,18.0,Female,Mumbai,Self-employed,447200.0,84,79310.0,12,Electronics,Silver,2021-11-26
+CUST-1555,18.0,Male,Bengaluru,Salaried,689100.0,30,29640.0,5,Electronics,Basic,2022-02-24
+CUST-2176,52.0,Male,Bengaluru,Salaried,1012600.0,48,68760.0,4,Fashion,Silver,2021-09-11
+CUST-2056,45.0,M,Chennai,Salaried,729100.0,62,78900.0,10,Health & Beauty,Silver,2023-08-30
+CUST-1015,42.0,female ,Mumbai,Self-employed,1045500.0,67,119770.0,10,Fashion,Gold,2025-07-19
+CUST-1435,20.0,Female,Hyderabad,Salaried,405300.0,57,35280.0,6,Health & Beauty,Basic,2025-01-02
+CUST-1498,45.0,Male,Chennai,Homemaker,,26,15680.0,3,Home & Kitchen,Basic,2024-10-14
+CUST-1619,53.0,Female,Mumbai,Homemaker,375200.0,42,27510.0,13,Groceries,Basic,2025-06-14
+CUST-2529,40.0,Female,Delhi,Self-employed,660900.0,63,53930.0,10,Electronics,Basic,2025-05-24
+CUST-2712,48.0,Female,Hyderabad,Business,1199200.0,47,89620.0,10,Health & Beauty,Silver,2025-03-12
+CUST-2427,39.0,Female,Vijayawada,Self-employed,764600.0,63,68590.0,13,Electronics,Silver,2021-05-17
+CUST-2683,29.0,female ,Hyderabad,Salaried,416700.0,29,20040.0,4,Home & Kitchen,Basic,2023-07-17
+CUST-1450,32.0,Male,Mumbai,Salaried,684500.0,48,51570.0,9,Fashion,Basic,2025-10-28
+CUST-1766,37.0,female ,BENGALURU ,Business,1385400.0,98,207870.0,14,Health & Beauty,Gold,2025-12-06
+CUST-1035,25.0,Female,Delhi,Salaried,,20,19540.0,3,Groceries,Basic,2024-09-25
+CUST-1947,35.0,female ,Visakhapatnam,Self-employed,612300.0,66,73130.0,8,Fashion,Silver,2024-04-10
+CUST-2249,18.0,Female,Mumbai,Student,105700.0,24,3940.0,4,Fashion,Basic,2025-09-16
+CUST-2196,49.0,Female,Visakhapatnam,Self-employed,443300.0,17,13340.0,3,Groceries,Basic,2022-08-29
+CUST-1981,18.0,M,HYDERABAD ,Student,169400.0,39,10080.0,5,Electronics,Basic,2022-10-29
+CUST-1241,42.0,Male,Bengaluru,Salaried,860400.0,48,73100.0,4,Health & Beauty,Silver,2025-06-26
+CUST-1529,24.0,Male,Bengaluru,Salaried,606100.0,61,59380.0,9,Electronics,Basic,2023-04-13
+CUST-1343,32.0,Male,Bengaluru,Salaried,1005200.0,78,146030.0,17,Electronics,Gold,2021-01-04
+CUST-2180,30.0,Female,Chennai,Self-employed,693100.0,45,37760.0,5,Fashion,Basic,2023-02-07
+CUST-2442,35.0,Female,Delhi,Salaried,620100.0,48,50350.0,5,Health & Beauty,Basic,2024-01-07
+CUST-2772,,Female,Chennai,Salaried,613800.0,42,42340.0,6,Home & Kitchen,Basic,2021-12-02
+CUST-2907,33.0,Male,Hyderabad,Business,977100.0,56,83630.0,8,Electronics,Silver,2023-12-24
+CUST-2914,33.0,Male,Hyderabad,Salaried,476200.0,51,40030.0,8,Home & Kitchen,Basic,2025-08-14
+CUST-1886,29.0,Male,Mumbai,Salaried,778600.0,60,62330.0,9,Groceries,Silver,2022-12-10
+CUST-1506,24.0,Female,Bengaluru,Business,2132700.0,100,441950.0,14,Fashion,Gold,2021-04-12
+CUST-1805,34.0,Male,Mumbai,Student,122400.0,11,3040.0,5,Fashion,Basic,2025-10-25
+CUST-2579,34.0,Male,Hyderabad,Student,100700.0,3,1000.0,3,Electronics,Basic,2025-06-24
+CUST-1215,34.0,Male,Delhi,Homemaker,245400.0,42,13780.0,4,Electronics,Basic,2022-01-02
+CUST-1208,43.0,Male,Hyderabad,Homemaker,375600.0,36,25360.0,7,Electronics,Basic,2024-11-29
+CUST-1945,28.0,Male,Vijayawada,Salaried,597800.0,46,47130.0,6,Fashion,Basic,2023-11-30
+CUST-1064,28.0,female ,Chennai,Salaried,489200.0,67,65610.0,8,Health & Beauty,Silver,2025-01-15
+CUST-1010,39.0,Male,Visakhapatnam,Homemaker,461200.0,42,25180.0,9,Electronics,Basic,2024-08-26
+CUST-2751,47.0,Other,Chennai,Homemaker,418300.0,53,35730.0,7,Groceries,Basic,2021-11-25
+CUST-2647,32.0,Female,Bengaluru,Salaried,677700.0,36,33050.0,8,Fashion,Basic,2023-10-05
+CUST-2661,30.0,female ,Mumbai,Salaried,600000.0,55,54390.0,5,Fashion,Basic,2025-10-06
+CUST-2202,28.0,Male,Delhi,Business,1577200.0,65,286190.0,10,Groceries,Gold,2021-01-06
+CUST-1252,49.0,Male,Chennai,Salaried,1233200.0,62,105230.0,11,Fashion,Silver,2025-06-30
+CUST-2629,38.0,Female,Visakhapatnam,Business,838200.0,64,67110.0,7,Electronics,Silver,2021-02-12
+CUST-1603,37.0,Female,Hyderabad,Salaried,478300.0,58,35650.0,7,Fashion,Basic,2021-06-18
+CUST-1805,34.0,Male,Mumbai,Student,122400.0,11,3040.0,5,Fashion,Basic,2025-10-25
+CUST-2285,39.0,Female,Chennai,Salaried,996700.0,37,65900.0,5,Fashion,Silver,2023-03-22
+CUST-2124,49.0,female ,Hyderabad,Salaried,778200.0,34,56740.0,4,Home & Kitchen,Basic,2024-03-21
+CUST-2191,44.0,Male,Bengaluru,Salaried,,71,61030.0,11,Home & Kitchen,Basic,2023-06-22
+CUST-2601,30.0,Female,Delhi,Salaried,361800.0,21,9720.0,2,Electronics,Basic,2023-02-20
+CUST-1314,32.0,Female,Hyderabad,Salaried,1232700.0,71,147130.0,5,Groceries,Gold,2025-06-03
+CUST-2777,42.0,Female,Chennai,Salaried,1065400.0,72,110250.0,10,Fashion,Silver,2021-07-28
+CUST-1518,26.0,female ,Chennai,Salaried,472600.0,53,27670.0,8,Electronics,Basic,2024-04-09
+CUST-1465,18.0,Female,Bengaluru,Student,101800.0,7,1330.0,3,Groceries,Basic,2021-11-24
+CUST-1931,27.0,Female,Hyderabad,Salaried,742900.0,51,92130.0,4,Electronics,Silver,2023-04-18
+CUST-1963,23.0,Male,Mumbai,Student,169000.0,38,15980.0,11,Electronics,Basic,2021-07-02
+CUST-2685,28.0,Female,DELHI ,Student,131700.0,26,4180.0,6,Groceries,Basic,2024-07-28
+CUST-1842,36.0,Female,Hyderabad,Salaried,466200.0,41,36280.0,7,Health & Beauty,Basic,2021-07-20
+CUST-2668,37.0,Female,Chennai,Homemaker,209800.0,57,13320.0,6,Fashion,Basic,2021-01-07
+CUST-2470,37.0,M,Vijayawada,Salaried,550300.0,44,40080.0,4,Home & Kitchen,Basic,2022-02-22
+CUST-2956,37.0,Male,Hyderabad,Business,1151400.0,58,126470.0,11,Groceries,Gold,2024-11-15
+CUST-1367,19.0,Female,Chennai,Self-employed,852100.0,65,113750.0,11,Health & Beauty,Silver,2021-11-13
+CUST-1145,20.0,Male,VISAKHAPATNAM ,Salaried,576000.0,50,37190.0,9,Health & Beauty,Basic,2025-08-30
+CUST-1362,41.0,Female,BENGALURU ,Self-employed,763700.0,56,82880.0,10,Home & Kitchen,Silver,2024-05-29
+CUST-2684,30.0,Female,Bengaluru,Salaried,758800.0,43,65650.0,8,Fashion,Silver,2022-06-13
+CUST-1630,36.0,Male,Bengaluru,Salaried,1094400.0,54,102910.0,12,Electronics,Silver,2024-05-04
+CUST-1090,34.0,Male,Visakhapatnam,Salaried,874100.0,62,87380.0,12,Electronics,Silver,2024-09-24
+CUST-2788,45.0,Female,Delhi,Business,1178500.0,55,149620.0,11,Health & Beauty,Gold,2024-12-18
+CUST-1321,40.0,Female,Hyderabad,Salaried,729000.0,34,36000.0,6,Home & Kitchen,Basic,2024-04-22
+CUST-1185,34.0,Male,Hyderabad,Homemaker,384900.0,64,35560.0,5,Home & Kitchen,Basic,2022-01-15
+CUST-2677,43.0,Female,Delhi,Self-employed,742900.0,55,74800.0,9,Health & Beauty,Silver,2022-08-01
+CUST-1924,45.0,Female,CHENNAI ,Homemaker,263800.0,34,14060.0,4,Home & Kitchen,Basic,2021-12-01
+CUST-2156,60.0,Female,VISAKHAPATNAM ,Retired,653000.0,11,12190.0,2,Groceries,Basic,2023-07-23
+CUST-1868,18.0,Female,DELHI ,Student,,47,15380.0,7,Electronics,Basic,2021-05-06
+CUST-2654,41.0,Female,Visakhapatnam,Homemaker,423600.0,53,41080.0,8,Groceries,Basic,2024-11-30
+CUST-1756,22.0,Female,Bengaluru,Salaried,526500.0,56,40660.0,8,Groceries,Basic,2021-05-20
+CUST-2823,47.0,Male,Bengaluru,Homemaker,476100.0,54,30200.0,8,Home & Kitchen,Basic,2021-07-21
+CUST-2910,27.0,Female,Bengaluru,Business,1174300.0,48,103470.0,11,Groceries,Silver,2025-03-08
+CUST-1119,36.0,Male,Mumbai,Salaried,800700.0,55,56030.0,8,Electronics,Basic,2023-02-04
+CUST-2570,27.0,Male,Delhi,Salaried,739500.0,81,104730.0,16,Electronics,Silver,2022-01-08
+CUST-2062,22.0,Female,Vijayawada,Student,132600.0,46,8400.0,8,Electronics,Basic,2024-11-21
+CUST-1840,18.0,female ,Bengaluru,Student,83200.0,45,5940.0,8,Health & Beauty,Basic,2022-06-04
+CUST-1493,30.0,Male,Visakhapatnam,Self-employed,874500.0,79,93730.0,10,Electronics,Silver,2021-04-28
+CUST-1443,28.0,Female,Visakhapatnam,Homemaker,142900.0,31,6180.0,8,Fashion,Basic,2024-11-13
+CUST-1338,46.0,Female,Visakhapatnam,Self-employed,1015000.0,66,134950.0,9,Fashion,Gold,2021-07-16
+CUST-2842,23.0,Female,Hyderabad,Self-employed,640500.0,48,46860.0,7,Fashion,Basic,2025-06-20
+CUST-2108,42.0,Female,CHENNAI ,Self-employed,460600.0,41,33290.0,14,Groceries,Basic,2024-02-06
+CUST-1224,33.0,female ,Mumbai,Self-employed,674400.0,48,64710.0,4,Health & Beauty,Silver,2025-03-31
+CUST-1019,20.0,Male,VISAKHAPATNAM ,Self-employed,452900.0,42,34880.0,4,Fashion,Basic,2024-03-16
+CUST-2096,27.0,Male,Hyderabad,Salaried,415100.0,51,38260.0,8,Electronics,Basic,2025-09-08
+CUST-1418,51.0,Male,MUMBAI ,Salaried,1099800.0,37,58200.0,9,Groceries,Basic,2025-12-15
+CUST-2099,18.0,Female,Mumbai,Student,126400.0,16,2100.0,4,Fashion,Basic,2023-11-18
+CUST-2404,35.0,Male,Chennai,Salaried,893800.0,53,46210.0,11,Home & Kitchen,Basic,2023-09-19
+CUST-2897,33.0,Other,Bengaluru,Self-employed,770800.0,71,107880.0,4,Fashion,Silver,2023-08-21
+CUST-1991,30.0,Female,Hyderabad,Salaried,684000.0,55,89740.0,10,Home & Kitchen,Silver,2021-06-12
+CUST-1385,46.0,female ,Bengaluru,Self-employed,909400.0,55,90460.0,3,Home & Kitchen,Silver,2022-08-21
+CUST-1929,19.0,Female,Chennai,Salaried,323200.0,41,21000.0,5,Health & Beauty,Basic,2022-04-08
+CUST-1452,33.0,Female,Bengaluru,Self-employed,915000.0,90,132740.0,14,Fashion,Gold,2022-09-20
+CUST-1264,23.0,M,Hyderabad,Salaried,770600.0,57,61110.0,15,Electronics,Basic,2022-08-22
+CUST-2064,26.0,Female,BENGALURU ,Salaried,571200.0,49,53700.0,9,Fashion,Basic,2025-01-06
+CUST-2452,18.0,Female,Chennai,Salaried,967500.0,40,65640.0,11,Electronics,Silver,2022-09-09
+CUST-1160,22.0,female ,Chennai,Student,102000.0,30,6170.0,3,Fashion,Basic,2023-05-10
+CUST-1110,42.0,Female,Vijayawada,Salaried,800700.0,61,75260.0,6,Fashion,Silver,2023-08-25
+CUST-1303,28.0,Female,MUMBAI ,Salaried,773400.0,52,46660.0,7,Electronics,Basic,2023-02-09
+CUST-2981,41.0,Female,Delhi,Self-employed,544700.0,40,31440.0,10,Groceries,Basic,2023-08-28
+CUST-1048,27.0,Other,Hyderabad,Salaried,604400.0,43,35170.0,12,Fashion,Basic,2023-06-06
+CUST-1509,34.0,female ,Hyderabad,Homemaker,507100.0,78,44990.0,11,Fashion,Basic,2024-04-12
+CUST-1018,18.0,Female,VIJAYAWADA ,Salaried,635300.0,71,69950.0,11,Electronics,Silver,2023-02-08
+CUST-2067,27.0,Male,Hyderabad,Salaried,350200.0,49,21020.0,8,Fashion,Basic,2024-01-07
+CUST-2297,45.0,Male,Delhi,Business,922100.0,48,72310.0,5,Electronics,Silver,2021-11-02
+CUST-2467,35.0,Male,Visakhapatnam,Salaried,464500.0,70,57330.0,6,Electronics,Basic,2025-06-20
+CUST-1934,33.0,Female,Hyderabad,Self-employed,256300.0,62,30650.0,15,Groceries,Basic,2022-09-15
+CUST-2114,32.0,Female,Vijayawada,Salaried,572000.0,60,54290.0,14,Health & Beauty,Basic,2024-05-21
+CUST-1885,42.0,Male,Visakhapatnam,Salaried,596500.0,66,57050.0,9,Electronics,Basic,2024-08-20
+CUST-2416,31.0,Female,VIJAYAWADA ,Business,1242500.0,56,130500.0,6,Fashion,Gold,2024-05-14
+CUST-1275,42.0,Female,Visakhapatnam,Salaried,1377200.0,74,173810.0,6,Groceries,Gold,2021-07-22
+CUST-2870,26.0,Female,Hyderabad,Business,1421800.0,88,213830.0,10,Fashion,Gold,2022-10-29
+CUST-2696,40.0,Female,Hyderabad,Homemaker,407600.0,30,23340.0,4,Groceries,Basic,2025-02-26
+CUST-1114,34.0,female ,Delhi,Homemaker,258600.0,10,5240.0,3,Health & Beauty,Basic,2023-03-20
+CUST-2352,36.0,Female,Hyderabad,Business,1673100.0,72,144800.0,14,Fashion,Gold,2024-11-20
+CUST-2604,21.0,Male,DELHI ,Student,81900.0,26,3430.0,4,Electronics,Basic,2023-05-24
+CUST-2489,43.0,Female,Vijayawada,Salaried,1029000.0,33,67820.0,8,Electronics,Silver,2024-08-02
+CUST-1727,34.0,Female,Visakhapatnam,Salaried,538300.0,29,31420.0,5,Fashion,Basic,2023-11-16
+CUST-2928,33.0,Female,Delhi,Salaried,409300.0,75,61370.0,12,Electronics,Basic,2024-02-18
+CUST-2155,35.0,Male,Chennai,Salaried,902200.0,46,53930.0,7,Groceries,Basic,2021-11-01
+CUST-1001,37.0,Male,Mumbai,Salaried,555700.0,69,65610.0,10,Groceries,Silver,2021-07-23
+CUST-2723,37.0,Male,Chennai,Salaried,807200.0,54,47830.0,11,Groceries,Basic,2025-03-06
+CUST-1227,27.0,Female,Mumbai,Salaried,484100.0,65,41560.0,9,Fashion,Basic,2025-11-10
+CUST-2714,50.0,Female,Chennai,Salaried,1292100.0,57,128830.0,9,Health & Beauty,Gold,2021-03-23
+CUST-2863,33.0,Male,Visakhapatnam,Self-employed,678700.0,60,79210.0,12,Groceries,Silver,2022-06-15
+CUST-2717,24.0,Female,Hyderabad,Salaried,829500.0,49,65500.0,6,Electronics,Silver,2023-06-01
+CUST-1133,18.0,Other,Mumbai,Salaried,415500.0,71,51980.0,9,Groceries,Basic,2024-04-20
+CUST-2759,35.0,Male,Hyderabad,Salaried,616800.0,39,38150.0,7,Fashion,Basic,2025-11-07
+CUST-1248,26.0,Male,Bengaluru,Salaried,511800.0,38,27700.0,7,Fashion,Basic,2022-12-24
+CUST-2307,24.0,Female,Chennai,Student,84000.0,17,2770.0,7,Home & Kitchen,Basic,2021-05-20
+CUST-1496,40.0,Male,Hyderabad,Homemaker,332600.0,60,34400.0,5,Electronics,Basic,2021-12-26
+CUST-2704,29.0,Female,Delhi,Salaried,713000.0,59,62970.0,11,Groceries,Silver,2021-11-26
+CUST-1960,54.0,Female,Bengaluru,Salaried,715700.0,39,51570.0,6,Home & Kitchen,Basic,2023-06-18
+CUST-1335,22.0,Male,Bengaluru,Student,150000.0,4,1610.0,5,Electronics,Basic,2022-05-10
+CUST-1439,34.0,Female,Hyderabad,Salaried,469900.0,45,36990.0,9,Groceries,Basic,2022-07-24
+CUST-2287,51.0,Female,Bengaluru,Salaried,1225800.0,62,130580.0,11,Health & Beauty,Gold,2025-02-28
+CUST-2166,40.0,Female,Hyderabad,Salaried,691000.0,58,69180.0,7,Groceries,Silver,2025-01-16
+CUST-2269,38.0,female ,Bengaluru,Self-employed,531800.0,55,38110.0,8,Fashion,Basic,2022-01-24
+CUST-1812,31.0,Female,Vijayawada,Salaried,773700.0,67,94280.0,12,Home & Kitchen,Silver,2024-04-07
+CUST-2051,61.0,M,Mumbai,Homemaker,180400.0,21,5600.0,5,Groceries,Basic,2022-08-28
+CUST-1441,200.0,Male,VIJAYAWADA ,Self-employed,632900.0,56,52470.0,14,Health & Beauty,Basic,2022-11-11
+CUST-2162,29.0,Male,Visakhapatnam,Student,95100.0,54,6200.0,10,Groceries,Basic,2022-03-12
+CUST-2387,36.0,Male,Vijayawada,Salaried,901300.0,77,147930.0,9,Electronics,Gold,2025-07-30
+CUST-2113,24.0,Male,Visakhapatnam,Student,113200.0,51,9450.0,8,Electronics,Basic,2024-11-08
+CUST-1838,29.0,Female,BENGALURU ,Self-employed,924200.0,56,66530.0,15,Fashion,Silver,2024-05-18
+CUST-2947,32.0,Female,BENGALURU ,Salaried,1022100.0,64,116490.0,9,Health & Beauty,Gold,2024-02-27
+CUST-2047,25.0,Male,Vijayawada,Salaried,875500.0,60,98590.0,9,Electronics,Silver,2023-10-07
+CUST-2632,24.0,Female,Delhi,Salaried,633100.0,55,59990.0,13,Home & Kitchen,Basic,2022-03-03
+CUST-2103,36.0,Female,Vijayawada,Business,1794600.0,73,191440.0,9,Groceries,Gold,2023-06-20
+CUST-2149,41.0,Male,Bengaluru,Salaried,1042500.0,46,83770.0,6,Home & Kitchen,Silver,2022-05-25
+CUST-2728,35.0,Female,HYDERABAD ,Business,1405900.0,100,240630.0,16,Electronics,Gold,2023-07-21
+CUST-1242,33.0,Female,Bengaluru,Salaried,927000.0,79,176100.0,9,Fashion,Gold,2021-02-19
+CUST-2394,54.0,female ,Hyderabad,Business,756800.0,46,58030.0,14,Home & Kitchen,Basic,2021-10-06
+CUST-1683,24.0,Other,Bengaluru,Salaried,576400.0,82,87930.0,14,Electronics,Silver,2023-01-03
+CUST-2350,19.0,Female,Vijayawada,Self-employed,560200.0,49,45620.0,7,Groceries,Basic,2024-02-15
+CUST-2603,35.0,Male,Bengaluru,Salaried,845400.0,64,104470.0,7,Fashion,Silver,2022-11-21
+CUST-1657,24.0,Male,Bengaluru,Salaried,520700.0,65,55150.0,13,Health & Beauty,Basic,2024-05-16
+CUST-1504,43.0,Male,Vijayawada,Homemaker,319000.0,48,24710.0,12,Health & Beauty,Basic,2022-04-29
+CUST-1408,39.0,female ,Bengaluru,Homemaker,201100.0,36,15190.0,3,Fashion,Basic,2022-09-01
+CUST-2043,18.0,Female,Hyderabad,Student,105500.0,35,6840.0,3,Fashion,Basic,2024-09-17
+CUST-2105,28.0,Female,Bengaluru,Salaried,526300.0,44,33700.0,5,Groceries,Basic,2021-07-21
+CUST-2492,25.0,Female,Hyderabad,Salaried,598000.0,41,32630.0,7,Electronics,Basic,2024-08-09
+CUST-2255,29.0,Female,Hyderabad,Salaried,513500.0,20,18410.0,2,Groceries,Basic,2024-05-27
+CUST-2525,47.0,female ,Visakhapatnam,Salaried,987500.0,52,90480.0,13,Home & Kitchen,Silver,2021-03-21
+CUST-2061,30.0,Male,Vijayawada,Self-employed,,63,88890.0,10,Electronics,Silver,2024-11-10
+CUST-2866,31.0,female ,Chennai,Homemaker,280100.0,67,17810.0,10,Home & Kitchen,Basic,2024-10-17
+CUST-2921,34.0,Female,Vijayawada,Self-employed,1148700.0,80,98010.0,10,Health & Beauty,Silver,2021-10-03
+CUST-1140,46.0,Male,Hyderabad,Self-employed,470800.0,48,36100.0,6,Groceries,Basic,2024-06-15
+CUST-1546,31.0,Female,Chennai,Salaried,1010500.0,53,91970.0,9,Health & Beauty,Silver,2022-10-22
+CUST-1900,46.0,Male,Vijayawada,Salaried,920100.0,61,82980.0,7,Electronics,Silver,2021-02-02
+CUST-1637,43.0,Female,Hyderabad,Self-employed,582000.0,60,67170.0,12,Electronics,Silver,2022-11-29
+CUST-2260,37.0,Male,Chennai,Salaried,407900.0,57,32690.0,13,Fashion,Basic,2024-09-26
+CUST-2837,32.0,M,Bengaluru,Salaried,534300.0,71,50260.0,9,Electronics,Basic,2024-09-28
+CUST-2440,32.0,Male,Hyderabad,Self-employed,856100.0,80,93140.0,9,Fashion,Silver,2024-02-14
+CUST-2789,26.0,Female,Visakhapatnam,Salaried,666200.0,57,72530.0,10,Home & Kitchen,Silver,2023-12-19
+CUST-1688,26.0,Male,Bengaluru,Salaried,692000.0,49,49450.0,8,Electronics,Basic,2025-01-05
+CUST-2628,52.0,Male,DELHI ,Homemaker,337200.0,54,26600.0,7,Home & Kitchen,Basic,2021-04-10
+CUST-1621,37.0,Male,Hyderabad,Salaried,620600.0,38,36020.0,4,Home & Kitchen,Basic,2022-05-05
+CUST-2816,35.0,Female,Bengaluru,Salaried,939700.0,52,83450.0,9,Fashion,Silver,2022-07-21
+CUST-1850,41.0,Female,Hyderabad,Salaried,1002800.0,57,82850.0,11,Electronics,Silver,2025-12-05
+CUST-1583,33.0,Female,Bengaluru,Homemaker,278100.0,39,23040.0,7,Fashion,Basic,2023-12-10
+CUST-2697,40.0,Male,Bengaluru,Self-employed,917500.0,61,68480.0,7,Electronics,Silver,2023-07-07
+CUST-1332,23.0,female ,Bengaluru,Self-employed,673300.0,67,78520.0,9,Fashion,Silver,2023-10-30
+CUST-2293,25.0,Male,Bengaluru,Salaried,786300.0,69,69980.0,13,Fashion,Silver,2023-04-11
+CUST-2975,41.0,Male,Hyderabad,Salaried,525900.0,32,28870.0,4,Electronics,Basic,2023-04-11
+CUST-2361,30.0,Female,Hyderabad,Salaried,549400.0,62,45940.0,10,Health & Beauty,Basic,2021-03-26
+CUST-2115,45.0,Female,MUMBAI ,Salaried,1260300.0,44,71620.0,6,Home & Kitchen,Silver,2022-09-04
+CUST-2104,32.0,Male,Chennai,Salaried,567000.0,48,75130.0,7,Electronics,Silver,2024-12-15
+CUST-2727,26.0,Male,Visakhapatnam,Salaried,588300.0,28,22280.0,6,Electronics,Basic,2021-04-21
+CUST-2945,39.0,Female,Vijayawada,Salaried,636500.0,45,62200.0,10,Health & Beauty,Silver,2022-08-03
